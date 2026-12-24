@@ -1,0 +1,30 @@
+
+lag 0
+engines agree: True
+  all 45 | lock, LNG future - TTF: real +0.216, fair mean +0.001, fair at least as high 0.040, as low 0.960 | spread 0.19 against 0.67, ratio 0.29, fair median 0.83, fair at least as low 0.014 | better on 21 of 45
+  all 45 | weekly, LNG future - TTF: real +0.157, fair mean +0.000, fair at least as high 0.037, as low 0.963 | spread 0.16 against 0.46, ratio 0.33, fair median 0.54, fair at least as low 0.120 | better on 27 of 45
+  all 45 | lock with LNG future - weekly with TTF: real +0.121, fair mean +0.041, fair at least as high 0.305, as low 0.695 | spread 0.19 against 0.46, ratio 0.42, fair median 1.27, fair at least as low 0.040 | better on 22 of 45
+  all 45 | weekly - lock, both LNG future: real +0.035, fair mean -0.041, fair at least as high 0.366, as low 0.634 | spread 0.16 against 0.19, ratio 0.80, fair median 0.42, fair at least as low 0.909 | better on 26 of 45
+  without May 2023 | lock, LNG future - TTF: real +0.123, fair mean +0.000, fair at least as high 0.064, as low 0.936 | spread 0.19 against 0.31, ratio 0.62, fair median 0.94, fair at least as low 0.030 | better on 20 of 44
+  without May 2023 | weekly, LNG future - TTF: real +0.096, fair mean -0.000, fair at least as high 0.056, as low 0.944 | spread 0.16 against 0.18, ratio 0.88, fair median 0.74, fair at least as low 0.844 | better on 26 of 44
+  without May 2023 | lock with LNG future - weekly with TTF: real +0.053, fair mean +0.041, fair at least as high 0.423, as low 0.577 | spread 0.19 against 0.18, ratio 1.10, fair median 1.78, fair at least as low 0.169 | better on 21 of 44
+  without May 2023 | weekly - lock, both LNG future: real +0.044, fair mean -0.042, fair at least as high 0.320, as low 0.680 | spread 0.16 against 0.19, ratio 0.80, fair median 0.41, fair at least as low 0.926 | better on 26 of 44
+  2024 on | lock, LNG future - TTF: real +0.066, fair mean -0.000, fair at least as high 0.082, as low 0.918 | spread 0.20 against 0.25, ratio 0.80, fair median 0.98, fair at least as low 0.051 | better on 13 of 37
+  2024 on | weekly, LNG future - TTF: real +0.044, fair mean -0.000, fair at least as high 0.184, as low 0.816 | spread 0.12 against 0.15, ratio 0.82, fair median 0.81, fair at least as low 0.534 | better on 19 of 37
+  2024 on | lock with LNG future - weekly with TTF: real +0.055, fair mean +0.046, fair at least as high 0.430, as low 0.570 | spread 0.20 against 0.15, ratio 1.35, fair median 1.91, fair at least as low 0.206 | better on 19 of 37
+  2024 on | weekly - lock, both LNG future: real -0.011, fair mean -0.046, fair at least as high 0.418, as low 0.582 | spread 0.12 against 0.20, ratio 0.61, fair median 0.41, fair at least as low 0.813 | better on 19 of 37
+
+lag 1
+engines agree: True
+  all 45 | lock, LNG future - TTF: real +0.221, fair mean +0.001, fair at least as high 0.037, as low 0.963 | spread 0.21 against 0.75, ratio 0.29, fair median 0.84, fair at least as low 0.010 | better on 21 of 45
+  all 45 | weekly, LNG future - TTF: real +0.154, fair mean +0.000, fair at least as high 0.039, as low 0.961 | spread 0.23 against 0.56, ratio 0.40, fair median 0.58, fair at least as low 0.171 | better on 31 of 45
+  all 45 | lock with LNG future - weekly with TTF: real +0.162, fair mean +0.040, fair at least as high 0.240, as low 0.760 | spread 0.21 against 0.56, ratio 0.38, fair median 1.24, fair at least as low 0.025 | better on 30 of 45
+  all 45 | weekly - lock, both LNG future: real -0.008, fair mean -0.040, fair at least as high 0.491, as low 0.509 | spread 0.23 against 0.21, ratio 1.06, fair median 0.46, fair at least as low 0.962 | better on 21 of 45
+  without May 2023 | lock, LNG future - TTF: real +0.126, fair mean +0.000, fair at least as high 0.059, as low 0.941 | spread 0.21 against 0.33, ratio 0.64, fair median 0.94, fair at least as low 0.031 | better on 20 of 44
+  without May 2023 | weekly, LNG future - TTF: real +0.095, fair mean -0.000, fair at least as high 0.056, as low 0.944 | spread 0.19 against 0.21, ratio 0.89, fair median 0.77, fair at least as low 0.816 | better on 30 of 44
+  without May 2023 | lock with LNG future - weekly with TTF: real +0.091, fair mean +0.041, fair at least as high 0.332, as low 0.668 | spread 0.21 against 0.21, ratio 1.01, fair median 1.71, fair at least as low 0.140 | better on 29 of 44
+  without May 2023 | weekly - lock, both LNG future: real +0.004, fair mean -0.041, fair at least as high 0.440, as low 0.560 | spread 0.19 against 0.21, ratio 0.89, fair median 0.44, fair at least as low 0.937 | better on 21 of 44
+  2024 on | lock, LNG future - TTF: real +0.068, fair mean -0.000, fair at least as high 0.070, as low 0.930 | spread 0.21 against 0.27, ratio 0.79, fair median 0.98, fair at least as low 0.044 | better on 13 of 37
+  2024 on | weekly, LNG future - TTF: real +0.044, fair mean -0.000, fair at least as high 0.178, as low 0.822 | spread 0.14 against 0.17, ratio 0.80, fair median 0.83, fair at least as low 0.405 | better on 23 of 37
+  2024 on | lock with LNG future - weekly with TTF: real +0.099, fair mean +0.045, fair at least as high 0.304, as low 0.696 | spread 0.21 against 0.17, ratio 1.24, fair median 1.83, fair at least as low 0.177 | better on 25 of 37
+  2024 on | weekly - lock, both LNG future: real -0.054, fair mean -0.045, fair at least as high 0.574, as low 0.426 | spread 0.14 against 0.21, ratio 0.64, fair median 0.44, fair at least as low 0.807 | better on 14 of 37

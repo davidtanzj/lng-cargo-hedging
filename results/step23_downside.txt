@@ -1,0 +1,42 @@
+1. $1 rule, 94 cargoes at TTF
+  all (94): lock downside 0.10, average +0.12; weekly downside 0.11, average +0.29; rule downside 0.10, average +0.33 | rule - lock downside +0.00 [-0.07, +0.10], average +0.22 [+0.04, +0.46] | weekly - lock downside +0.01 [-0.06, +0.11], average +0.17 [-0.05, +0.45]
+  without the crisis twelve (82): lock downside 0.11, average +0.13; weekly downside 0.07, average +0.10; rule downside 0.06, average +0.17 | rule - lock downside -0.05 [-0.09, -0.00], average +0.04 [+0.01, +0.07] | weekly - lock downside -0.03 [-0.08, +0.03], average -0.03 [-0.12, +0.07]
+  where the rule says weekly (38): lock downside 0.15, average +0.03; weekly downside 0.15, average +0.57; rule downside 0.15, average +0.57 | rule - lock downside +0.01 [-0.11, +0.16], average +0.54 [+0.12, +1.03] | weekly - lock downside +0.01 [-0.11, +0.16], average +0.54 [+0.12, +1.03]
+  where it says lock (56): lock downside 0.04, average +0.17; weekly downside 0.07, average +0.09; rule downside 0.04, average +0.17 | rule - lock downside +0.00 [+0.00, +0.00], average +0.00 [+0.00, +0.00] | weekly - lock downside +0.03 [+0.00, +0.07], average -0.08 [-0.20, +0.04]
+  rule says weekly, outside the crisis (28): lock downside 0.17, average +0.05; weekly downside 0.08, average +0.16; rule downside 0.08, average +0.16 | rule - lock downside -0.09 [-0.15, -0.03], average +0.11 [+0.03, +0.20] | weekly - lock downside -0.09 [-0.15, -0.03], average +0.11 [+0.03, +0.20]
+  45 cargoes, European LNG future, weekly on 18: lock downside 0.11, average +0.00; weekly downside 0.17, average -0.01; rule downside 0.15, average +0.05 | rule - lock downside +0.04 [-0.04, +0.11], average +0.04 [-0.00, +0.11]
+
+2. other assumptions, 94 cargoes: weekly model - lock, weekly - once, half lock - lock
+  main             lock 0.10, weekly 0.11 | downside +0.01 [-0.06, +0.11], average +0.17 [-0.05, +0.45] | downside -0.12 [-0.23, -0.01], average +0.09 [-0.01, +0.24] | half downside +0.00 [-0.02, +0.04], average -0.01 [-0.03, +0.01]
+  same close       lock 0.04, weekly 0.07 | downside +0.03 [-0.02, +0.08], average +0.24 [-0.01, +0.54] | downside -0.13 [-0.24, -0.04], average +0.16 [+0.03, +0.33] | half downside +0.05 [+0.01, +0.07], average -0.02 [-0.04, +0.01]
+  two days later   lock 0.09, weekly 0.10 | downside +0.01 [-0.04, +0.06], average +0.16 [-0.05, +0.41] | downside -0.10 [-0.19, -0.02], average +0.06 [-0.03, +0.19] | half downside +0.01 [-0.01, +0.03], average -0.01 [-0.04, +0.01]
+  one month        lock 0.10, weekly 0.07 | downside -0.03 [-0.08, +0.01], average +0.03 [-0.05, +0.12] | downside -0.04 [-0.08, -0.00], average -0.00 [-0.04, +0.03] | half downside +0.05 [-0.03, +0.13], average -0.01 [-0.04, +0.02]
+  two months       lock 0.07, weekly 0.07 | downside -0.01 [-0.04, +0.03], average +0.14 [-0.02, +0.32] | downside -0.08 [-0.11, -0.03], average +0.11 [+0.01, +0.23] | half downside +0.02 [-0.03, +0.05], average -0.00 [-0.03, +0.03]
+  six months       lock 0.03, weekly 0.11 | downside +0.08 [+0.04, +0.12], average +0.24 [-0.07, +0.61] | downside -0.10 [-0.19, +0.02], average +0.12 [-0.04, +0.33] | half downside +0.02 [-0.00, +0.04], average -0.07 [-0.17, +0.00]
+  Panama           lock 0.03, weekly 0.12 | downside +0.09 [+0.05, +0.13], average +0.10 [-0.11, +0.35] | downside -0.13 [-0.21, -0.04], average +0.06 [-0.04, +0.19] | half downside +0.01 [-0.01, +0.03], average -0.06 [-0.13, -0.01]
+  shipping 0.60    lock 0.13, weekly 0.13 | downside +0.01 [-0.05, +0.07], average +0.21 [+0.06, +0.40] | downside -0.12 [-0.24, -0.00], average +0.12 [-0.01, +0.30] | half downside +0.02 [-0.02, +0.06], average +0.02 [-0.09, +0.11]
+  shipping 2.00    lock 0.08, weekly 0.09 | downside +0.01 [-0.07, +0.12], average +0.19 [+0.04, +0.39] | downside -0.11 [-0.21, -0.01], average +0.09 [+0.01, +0.20] | half downside -0.03 [-0.05, +0.00], average +0.00 [-0.01, +0.01]
+  fee 0.10         lock 0.19, weekly 0.26 | downside +0.07 [+0.00, +0.15], average +0.01 [-0.21, +0.29] | downside -0.02 [-0.13, +0.07], average -0.03 [-0.14, +0.12] | half downside -0.05 [-0.08, -0.01], average +0.02 [-0.01, +0.05]
+  half-year window lock 0.10, weekly 0.10 | downside -0.00 [-0.04, +0.07], average +0.18 [-0.05, +0.46] | downside -0.26 [-0.47, -0.04], average +0.11 [-0.01, +0.29] | half downside +0.00 [-0.02, +0.04], average -0.01 [-0.03, +0.01]
+
+3. sliding scale, 94 cargoes
+  width 10%: downside 0.09, average +0.27
+  width 20%: downside 0.26, average +0.30
+  width 30%: downside 0.44, average +0.24
+  width 40%: downside 0.57, average +0.20
+
+4. crisis twelve at ACER prices
+  told nothing, shipping 1.2: none downside 2.00, average -0.04; lock downside 2.00, average -0.04; once downside 0.91, average +0.87; weekly downside 1.12, average +1.49; half downside 2.00, average -0.04
+  told nothing, shipping 3.62: none downside 1.28, average -0.11; lock downside 1.28, average -0.11; once downside 0.30, average +0.53; weekly downside 0.60, average +0.73; half downside 1.28, average -0.11
+  told last month, shipping 1.2: none downside 2.00, average -0.04; lock downside 4.55, average +0.26; once downside 2.00, average +0.58; weekly downside 2.93, average +1.41; half downside 2.71, average +0.11
+  told last month, shipping 3.62: none downside 1.28, average -0.11; lock downside 1.28, average +1.09; once downside 1.43, average +0.35; weekly downside 2.02, average +0.69; half downside 1.28, average +0.49
+  told same month, shipping 1.2: none downside 2.00, average -0.04; lock downside 3.33, average +1.22; once downside 1.68, average +0.69; weekly downside 1.26, average +2.31; half downside 2.30, average +0.59
+  told same month, shipping 3.62: none downside 1.28, average -0.11; lock downside 0.60, average +0.08; once downside 1.16, average +0.37; weekly downside 0.84, average +1.60; half downside 0.94, average -0.02
+
+5. early 2023: gap model once, two-market once
+   {'gap once': 'downside 1.49, average -1.47', 'two once': 'downside 0.46, average -0.13', 'two weekly': 'downside 0.43, average +0.15'} | without the four: {'gap once': 'downside 0.11, average +0.23', 'gap weekly': 'downside 0.07, average +0.32', 'two once': 'downside 0.21, average +0.21', 'two weekly': 'downside 0.07, average +0.29', 'lock': 'downside 0.10, average +0.12'}
+
+6. TTF as a stand-in for European LNG
+  all 45: share of variance of the LNG gap's three-month change removed by TTF one for one: 0.41
+  without May 2023: share of variance of the LNG gap's three-month change removed by TTF one for one: 0.84
+  from 2024: share of variance of the LNG gap's three-month change removed by TTF one for one: 0.91

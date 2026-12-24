@@ -1,0 +1,16 @@
+
+lag 0; mean day-one time value 0.287, from 2024 0.173
+lock: LNG future minus TTF +0.216 [0.062 0.416] n=45 | 2024 on +0.066 [0.021 0.12 ] n=37 | without May 2023 +0.123 [0.049 0.212] n=44
+   collected 0.10 of day-one value; 2024 on 0.27; no fee: 0.26
+two weekly: LNG future minus TTF +0.157 [0.045 0.295] n=45 | 2024 on +0.044 [0.009 0.087] n=37 | without May 2023 +0.096 [0.033 0.175] n=44
+   collected 0.22 of day-one value; 2024 on 0.20; no fee: 0.51
+  best model with TTF minus lock with TTF +0.095 [-0.005  0.213] n=45
+  lock with LNG future minus weekly with TTF +0.121 [0.032 0.238] n=45 | 2024 on +0.055 [0.002 0.11 ] n=37
+
+lag 1; mean day-one time value 0.287, from 2024 0.173
+lock: LNG future minus TTF +0.221 [0.065 0.422] n=45 | 2024 on +0.068 [0.023 0.122] n=37 | without May 2023 +0.126 [0.052 0.216] n=44
+   collected 0.01 of day-one value; 2024 on 0.18; no fee: 0.17
+two weekly: LNG future minus TTF +0.154 [0.045 0.288] n=45 | 2024 on +0.044 [0.01  0.086] n=37 | without May 2023 +0.095 [0.032 0.173] n=44
+   collected -0.02 of day-one value; 2024 on -0.13; no fee: 0.27
+  best model with TTF minus lock with TTF +0.059 [-0.042  0.178] n=45
+  lock with LNG future minus weekly with TTF +0.162 [0.062 0.291] n=45 | 2024 on +0.099 [0.046 0.154] n=37

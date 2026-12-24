@@ -1,0 +1,20 @@
+crisis: real P +0.03, day-one position +0.58, later changes +0.48
+   P: fair mean +1.52, 90% [-0.01  4.37], at least as high as real 0.938
+   day-one position: fair mean +0.00, 90% [-1.7   1.57], at least as high as real 0.270
+   later changes: fair mean -0.00, 90% [-1.5   1.12], at least as high as real 0.274
+   F: fair mean +0.00, 90% [-2.58  1.5 ], at least as high as real 0.184
+   corr of average P with average F across histories -0.95, with day-one position -0.77
+   histories where P was no higher than real + 0.05 (8.0%): day-one position +1.23, later changes +0.13, N before fees +1.30, above zero 100%
+calm: real P +0.12, day-one position -0.01, later changes +0.03
+   P: fair mean +0.24, 90% [0.07 0.44], at least as high as real 0.859
+   day-one position: fair mean +0.00, 90% [-0.16  0.18], at least as high as real 0.537
+   later changes: fair mean -0.00, 90% [-0.1   0.08], at least as high as real 0.293
+   F: fair mean +0.00, 90% [-0.2   0.17], at least as high as real 0.463
+   corr of average P with average F across histories -0.96, with day-one position -0.84
+   histories where P was no higher than real + 0.05 (27.9%): day-one position +0.11, later changes +0.02, N before fees +0.23, above zero 100%
+1 calm median 0.17, at or below real 0.0000
+1 crisis median 1.37, at or below real 0.1492
+1 LNG median 0.24, at or below real 0.0000
+5 calm median 0.10, at or below real 0.0420
+5 crisis median 1.15, at or below real 0.3273
+5 LNG median 0.10, at or below real 0.0035

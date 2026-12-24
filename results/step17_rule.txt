@@ -1,0 +1,18 @@
+lag 0 | lock: avg 0.13 worst5 -0.10 | always weekly: avg 0.37 worst5 -0.23
+  X=0.5: weekly on 53 cargoes (40 outside Oct 2021 to Jun 2023); rule avg 0.37, worst5 -0.20; minus lock 0.24 [0.03 0.51]; minus always weekly 0.00 [-0.06  0.07]; outside crisis minus lock 0.01 [-0.03  0.06], minus always weekly 0.05 [-0.01  0.13]
+  X=0.75: weekly on 46 cargoes (33 outside Oct 2021 to Jun 2023); rule avg 0.37, worst5 -0.20; minus lock 0.25 [0.03 0.52]; minus always weekly 0.01 [-0.06  0.08]; outside crisis minus lock 0.02 [-0.03  0.06], minus always weekly 0.06 [-0.01  0.14]
+  X=1: weekly on 38 cargoes (25 outside Oct 2021 to Jun 2023); rule avg 0.39, worst5 -0.20; minus lock 0.26 [0.05 0.52]; minus always weekly 0.02 [-0.05  0.09]; outside crisis minus lock 0.03 [0.   0.06], minus always weekly 0.07 [0.   0.15]
+  X=1.5: weekly on 23 cargoes (10 outside Oct 2021 to Jun 2023); rule avg 0.37, worst5 -0.20; minus lock 0.25 [0.03 0.51]; minus always weekly 0.01 [-0.06  0.08]; outside crisis minus lock 0.02 [-0.    0.04], minus always weekly 0.06 [-0.02  0.14]
+  X=2: weekly on 23 cargoes (10 outside Oct 2021 to Jun 2023); rule avg 0.37, worst5 -0.20; minus lock 0.25 [0.03 0.51]; minus always weekly 0.01 [-0.06  0.08]; outside crisis minus lock 0.02 [-0.    0.04], minus always weekly 0.06 [-0.02  0.14]
+  X=3: weekly on 21 cargoes (9 outside Oct 2021 to Jun 2023); rule avg 0.35, worst5 -0.20; minus lock 0.22 [0.02 0.47]; minus always weekly -0.02 [-0.11  0.08]; outside crisis minus lock 0.02 [-0.    0.04], minus always weekly 0.05 [-0.02  0.14]
+  gain where rule says weekly 0.64 (32 better of 38), where it says lock -0.03 (30 better of 56)
+  outside crisis: on 0.09 (20 of 25), off -0.11 | off, dropping the worst cargo 0.03
+lag 1 | lock: avg 0.12 worst5 -0.34 | always weekly: avg 0.29 worst5 -0.38
+  X=0.5: weekly on 53 cargoes (40 outside Oct 2021 to Jun 2023); rule avg 0.30, worst5 -0.40; minus lock 0.19 [0.   0.44]; minus always weekly 0.02 [-0.04  0.09]; outside crisis minus lock -0.01 [-0.06  0.04], minus always weekly 0.06 [-0.    0.13]
+  X=0.75: weekly on 46 cargoes (33 outside Oct 2021 to Jun 2023); rule avg 0.32, worst5 -0.40; minus lock 0.20 [0.02 0.45]; minus always weekly 0.03 [-0.03  0.1 ]; outside crisis minus lock 0.00 [-0.04  0.05], minus always weekly 0.07 [0.01 0.15]
+  X=1: weekly on 38 cargoes (25 outside Oct 2021 to Jun 2023); rule avg 0.33, worst5 -0.35; minus lock 0.22 [0.04 0.46]; minus always weekly 0.05 [-0.02  0.12]; outside crisis minus lock 0.03 [0.   0.05], minus always weekly 0.09 [0.02 0.17]
+  X=1.5: weekly on 23 cargoes (10 outside Oct 2021 to Jun 2023); rule avg 0.32, worst5 -0.36; minus lock 0.21 [0.02 0.45]; minus always weekly 0.04 [-0.03  0.11]; outside crisis minus lock 0.01 [0.   0.04], minus always weekly 0.08 [0.   0.17]
+  X=2: weekly on 23 cargoes (10 outside Oct 2021 to Jun 2023); rule avg 0.32, worst5 -0.36; minus lock 0.21 [0.02 0.45]; minus always weekly 0.04 [-0.03  0.11]; outside crisis minus lock 0.01 [0.   0.04], minus always weekly 0.08 [0.   0.17]
+  X=3: weekly on 21 cargoes (9 outside Oct 2021 to Jun 2023); rule avg 0.30, worst5 -0.36; minus lock 0.19 [0.02 0.4 ]; minus always weekly 0.02 [-0.08  0.1 ]; outside crisis minus lock 0.01 [0.   0.04], minus always weekly 0.08 [0.   0.17]
+  gain where rule says weekly 0.54 (31 better of 38), where it says lock -0.08 (24 better of 56)
+  outside crisis: on 0.08 (19 of 25), off -0.14 | off, dropping the worst cargo -0.02

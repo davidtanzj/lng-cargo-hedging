@@ -1,0 +1,54 @@
+
+LNG price, lag 0: lock 0.028 / -0.10, weekly 0.063 / -0.17; none -0.081
+  weekly - lock +0.035 [-0.036  0.12 ] n=45
+  2023 +0.250 [0.101 0.4  ] n=8
+  2024 on -0.011 [-0.057  0.035] n=37
+  2024 on, worst5: lock -0.10 weekly -0.17; spread lock 0.20 weekly 0.12
+  rule on 18: rule - lock +0.064 [0.008 0.134] n=45
+  on the cargoes it picks +0.159 [0.052 0.271] n=18
+  2024 on, rule - lock +0.023 [0.001 0.053] n=37, on for 10
+
+LNG price, lag 1: lock 0.003 / -0.32, weekly -0.006 / -0.62; none -0.081
+  weekly - lock -0.008 [-0.084  0.082] n=45
+  2023 +0.204 [0.012 0.397] n=8
+  2024 on -0.054 [-0.1  -0.01] n=37
+  2024 on, worst5: lock -0.24 weekly -0.32; spread lock 0.21 weekly 0.14
+  rule on 18: rule - lock +0.045 [-0.003  0.112] n=45
+  on the cargoes it picks +0.112 [-0.007  0.242] n=18
+  2024 on, rule - lock +0.010 [0.    0.024] n=37, on for 10
+
+TTF price, lag 0: two weekly - lock, without Apr 2022 to Mar 2023 +0.013 [-0.087  0.111] n=82 | those twelve +1.790 [1.512 2.068] n=12 | share of the total 95%
+  gap weekly - once without them +0.031 [-0.024  0.082] n=82
+  share of day-one value, all, two weekly: 0.98 [0.52 1.59] (value 0.375)
+  share of day-one value, all, lock: 0.34 [0.13 0.84] (value 0.375)
+  share of day-one value, outside Oct 2021 to Jun 2023, two weekly: 0.53 [0.33 0.89] (value 0.204)
+  share of day-one value, outside Oct 2021 to Jun 2023, lock: 0.71 [0.28 1.55] (value 0.204)
+  share of day-one value, outside, no fees, two weekly: 0.89 [0.63 1.41] (value 0.204)
+  share of day-one value, outside, no fees, lock: 0.81 [0.37 1.66] (value 0.204)
+  share of day-one value, all, no fees, two weekly: 1.17 [0.74 1.86] (value 0.375)
+  share of day-one value, all, no fees, lock: 0.39 [0.17 0.93] (value 0.375)
+
+TTF price, lag 1: two weekly - lock, without Apr 2022 to Mar 2023 -0.027 [-0.123  0.068] n=82 | those twelve +1.525 [1.054 1.996] n=12 | share of the total 114%
+  gap weekly - once without them -0.007 [-0.057  0.039] n=82
+  share of day-one value, all, two weekly: 0.76 [0.33 1.36] (value 0.375)
+  share of day-one value, all, lock: 0.31 [0.11 0.8 ] (value 0.375)
+  share of day-one value, outside Oct 2021 to Jun 2023, two weekly: 0.33 [0.14 0.63] (value 0.204)
+  share of day-one value, outside Oct 2021 to Jun 2023, lock: 0.66 [0.22 1.55] (value 0.204)
+  share of day-one value, outside, no fees, two weekly: 0.68 [0.45 1.13] (value 0.204)
+  share of day-one value, outside, no fees, lock: 0.76 [0.31 1.64] (value 0.204)
+  share of day-one value, all, no fees, two weekly: 0.95 [0.55 1.65] (value 0.375)
+  share of day-one value, all, no fees, lock: 0.36 [0.15 0.89] (value 0.375)
+
+fees as a share of price, lag 0
+  JKM 0.00%, TTF 0.00%: weekly 0.44, lock 0.15, difference +0.292 [0.047 0.588] n=94
+  JKM 0.25%, TTF 0.25%: weekly 0.33, lock 0.12, difference +0.210 [-0.017  0.484] n=94
+  JKM 0.50%, TTF 0.50%: weekly 0.22, lock 0.09, difference +0.128 [-0.084  0.383] n=94
+  JKM 1.00%, TTF 0.50%: weekly 0.10, lock 0.06, difference +0.042 [-0.161  0.278] n=94
+  JKM 1.00%, TTF 1.00%: weekly -0.00, lock 0.03, difference -0.036 [-0.231  0.192] n=94
+
+fees as a share of price, lag 1
+  JKM 0.00%, TTF 0.00%: weekly 0.36, lock 0.13, difference +0.223 [0.006 0.5  ] n=94
+  JKM 0.25%, TTF 0.25%: weekly 0.25, lock 0.11, difference +0.142 [-0.062  0.402] n=94
+  JKM 0.50%, TTF 0.50%: weekly 0.14, lock 0.08, difference +0.062 [-0.132  0.302] n=94
+  JKM 1.00%, TTF 0.50%: weekly 0.03, lock 0.05, difference -0.023 [-0.211  0.201] n=94
+  JKM 1.00%, TTF 1.00%: weekly -0.08, lock 0.02, difference -0.100 [-0.284  0.112] n=94

@@ -1,0 +1,65 @@
+\clearpage
+\appendix
+\section{Sources}\label{app:sources}
+\subsection{Bloomberg price series}
+Twenty-five series were pulled and 23 were used. Every series runs to December 2026, and month 1 is the nearest contract. Months 1 and 6 of the JKM curve have gaps before late May 2017. The series marked ``Expiry-date check'' helped to confirm when each contract expires, and no hedge was priced on them.
+
+{\small\begin{longtable}{P{7.4cm}P{2cm}rP{3.4cm}}
+\toprule Series & From & Observations & Used for \\ \midrule \endhead
+\bottomrule \endfoot
+Asian LNG futures (JKM, NYMEX), month 1 & Dec 2015 & 2,645 & Expiry-date check \\
+Asian LNG futures (JKM, NYMEX), month 2 & Aug 2017 & 2,349 & All hedge tests \\
+Asian LNG futures (JKM, NYMEX), month 3 & May 2017 & 2,414 & All hedge tests \\
+Asian LNG futures (JKM, NYMEX), month 4 & May 2017 & 2,414 & All hedge tests \\
+Asian LNG futures (JKM, NYMEX), month 5 & May 2017 & 2,414 & All hedge tests \\
+Asian LNG futures (JKM, NYMEX), month 6 & Dec 2015 & 2,552 & Six-month hedge \\
+Asian LNG futures (JKM, NYMEX), month 7 & Jun 2016 & 2,541 & Six-month hedge \\
+Asian LNG futures (JKM, NYMEX), month 8 & Jun 2016 & 2,541 & Six-month hedge \\
+European gas futures (TTF, ICE), month 1 & Dec 2015 & 2,835 & All hedge tests \\
+European gas futures (TTF, ICE), month 2 & Dec 2015 & 2,836 & All hedge tests \\
+European gas futures (TTF, ICE), month 3 & Dec 2015 & 2,836 & All hedge tests \\
+European gas futures (TTF, ICE), month 4 & Dec 2015 & 2,836 & All hedge tests \\
+European gas futures (TTF, ICE), month 5 & Dec 2015 & 2,836 & Six-month hedge \\
+European gas futures (TTF, ICE), month 6 & Dec 2015 & 2,836 & Six-month hedge \\
+European gas futures (TTF, ICE), month 7 & Dec 2015 & 2,836 & Six-month hedge \\
+European gas futures (TTF, ICE), month 8 & Dec 2015 & 2,836 & Expiry-date check \\
+European LNG futures (ICE, Spark), month 1 & Dec 2022 & 1,034 & Expiry-date check \\
+European LNG futures (ICE, Spark), month 2 & Dec 2022 & 1,034 & European LNG tests \\
+European LNG futures (ICE, Spark), month 3 & Dec 2022 & 1,034 & European LNG tests \\
+European LNG futures (ICE, Spark), month 4 & Dec 2022 & 1,034 & European LNG tests \\
+European LNG futures (ICE, Spark), month 5 & Dec 2022 & 1,034 & European LNG tests \\
+European LNG futures (ICE, Spark), month 6 & Dec 2022 & 1,034 & Six-month hedge \\
+European LNG futures (Platts), month 1 & Oct 2022 & 1,047 & Not used \\
+European delivered LNG price, EU benchmark & Mar 2023 & 923 & Not used \\
+One-year LNG ship hire, weekly & Jan 2018 & 463 & Shipping cost \\
+\end{longtable}}
+
+\subsection{News and reports}\label{app:news}
+Eleven items were read and all were used. All of them are public, and no news stories were pulled from the terminal. Headlines are quoted as published.
+
+{\small\begin{longtable}{P{2cm}P{2.6cm}P{6.3cm}P{3.4cm}}
+\toprule Date & Source & Headline & Used for \\ \midrule \endhead
+\bottomrule \endfoot
+7 Jan 2021 & S\&P Global & Platts JKM hits all-time high at \$20.705/MMBtu on cold snap, shipping constraints & January 2021 price spike \\
+22 Dec 2021 & S\&P Global & Asia loses LNG flows to Europe as JKM-NWE spread nears \$15/MMBtu & Diversions to Europe \\
+24 Jan 2022 & S\&P Global & Trade flows flip again as Atlantic-bound cargoes said to be diverted to East Asia & Diversions back to Asia \\
+27 Jul 2022 & S\&P Global & DES Northwest Europe LNG assessed at record \$17.05/MMBtu discount to TTF hub & Stress test \\
+6 Sep 2022 & Euronews & Europe power firms need 1.5 trillion euros in margin calls, Equinor says & Cash calls on hedgers \\
+30 Sep 2022 & S\&P Global & European LNG, natural gas divergence widens on Atlantic cargo overhang & Stress test, freight check \\
+24 Sep 2025 & S\&P Global & Platts clarifies boil-off rates used for LNG freight route cost calculations & Gas burned on the voyage \\
+5 Jan 2026 & S\&P Global & 2025 JKM futures traded volumes hit annual record; end-Dec OI reaches new high & Where JKM trades \\
+6 Apr 2026 & S\&P Global & JKM March futures volume jumps 97\% on year as US-Iran war upends seasonal norms & March 2026 price peak \\
+Q2 2026 & Int.\ Energy Agency & Gas Market Report & Hormuz closure \\
+Q3 2026 & Int.\ Energy Agency & Gas Market Report & Diversions to Asia in 2026 \\
+\end{longtable}}
+
+\subsection{Public data and reference pages}
+{\small\begin{longtable}{P{4.2cm}P{7.4cm}P{3.4cm}}
+\toprule Source & Data or page & Used for \\ \midrule \endhead
+\bottomrule \endfoot
+European Central Bank & EUR/USD daily reference rate, December 2015 to December 2026, 2,833 days & Converting TTF to dollars \\
+EU energy regulator (ACER) & Average monthly gap between European LNG and TTF, January 2022 to December 2023, 24 months, based on ICIS prices \cite{acer} & Crisis at LNG prices \\
+US Department of Energy & LNG export cargo records, 2016 to October 2026, 12,889 records, of which 9,482 were used & Cargo size \\
+US Energy Information Administration & \emph{Today in Energy}, voyage times from the US Gulf Coast to Japan \cite{eia} & Voyage to Asia \\
+Intercontinental Exchange (ICE) & Contract page for the European LNG future (Spark) & How the contract settles \\
+\end{longtable}}

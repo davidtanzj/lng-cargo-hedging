@@ -1,0 +1,504 @@
+
+lag 1 | A, all 94: 94
+                downside  average  spread  fees  cash  below
+none                0.21     0.10    0.54  0.00  0.00     11
+full lock TTF       0.10     0.12    0.44  0.02  0.53     13
+half lock TTF       0.10     0.11    0.42  0.01  0.27     10
+gap once TTF        0.33     0.16    0.88  0.03  0.68     49
+gap weekly TTF      0.33     0.25    1.00  0.07  0.88     41
+two once TTF        0.23     0.19    0.79  0.03  0.79     43
+two weekly TTF      0.11     0.29    0.75  0.07  0.82     33
+  size                     downside +0.00 [-0.02, +0.04] | average -0.01 [-0.03, +0.01]
+  model sizing             downside +0.13 [+0.02, +0.26] | average +0.08 [-0.06, +0.25]
+  trading                  downside -0.12 [-0.23, -0.01] | average +0.09 [-0.01, +0.24]
+  trading, gap model       downside +0.01 [-0.07, +0.04] | average +0.09 [-0.02, +0.25]
+  model, once              downside -0.09 [-0.28, +0.14] | average +0.04 [-0.10, +0.20]
+  model, weekly            downside -0.22 [-0.39, +0.02] | average +0.04 [-0.09, +0.18]
+  whole package            downside +0.01 [-0.06, +0.11] | average +0.17 [-0.05, +0.45]
+  model against half       downside +0.01 [-0.05, +0.08] | average +0.18 [-0.04, +0.46]
+  model once against half  downside +0.13 [+0.02, +0.24] | average +0.09 [-0.06, +0.25]
+
+lag 1 | A, without the crisis twelve: 82
+                downside  average  spread  fees  cash  below
+none                0.22     0.11    0.58  0.00  0.00     11
+full lock TTF       0.11     0.13    0.47  0.02  0.57     13
+half lock TTF       0.11     0.12    0.45  0.01  0.29     10
+gap once TTF        0.18     0.05    0.38  0.03  0.59     45
+gap weekly TTF      0.18     0.05    0.30  0.07  0.79     38
+two once TTF        0.13     0.09    0.34  0.03  0.57     39
+two weekly TTF      0.07     0.10    0.27  0.07  0.77     31
+  size                     downside +0.00 [-0.03, +0.05] | average -0.01 [-0.04, +0.01]
+  model sizing             downside +0.03 [-0.00, +0.08] | average -0.05 [-0.11, +0.02]
+  trading                  downside -0.06 [-0.09, -0.03] | average +0.02 [-0.03, +0.08]
+  trading, gap model       downside -0.00 [-0.05, +0.02] | average -0.01 [-0.06, +0.04]
+  model, once              downside -0.05 [-0.16, +0.05] | average +0.03 [-0.04, +0.12]
+  model, weekly            downside -0.11 [-0.23, +0.02] | average +0.06 [-0.00, +0.14]
+  whole package            downside -0.03 [-0.08, +0.03] | average -0.03 [-0.12, +0.07]
+  model against half       downside -0.04 [-0.07, +0.01] | average -0.02 [-0.11, +0.08]
+  model once against half  downside +0.02 [+0.00, +0.05] | average -0.04 [-0.11, +0.04]
+
+lag 1 | A, crisis twelve: 12
+                downside  average  spread  fees  cash  below
+none                0.00     0.00    0.00  0.00  0.00      0
+full lock TTF       0.00     0.00    0.00  0.00  0.00      0
+half lock TTF       0.00     0.00    0.00  0.00  0.00      0
+gap once TTF        0.77     0.86    2.19  0.03  1.10      4
+gap weekly TTF      0.81     1.65    2.32  0.06  1.34      3
+two once TTF        0.55     0.91    1.95  0.02  1.63      4
+two weekly TTF      0.25     1.52    1.50  0.05  1.13      2
+
+lag 1 | B, all 45: 45
+                downside  average  spread  fees  cash  below
+none                0.65    -0.08    0.71  0.00  0.00     14
+full lock TTF       0.75    -0.22    0.75  0.05  0.66     20
+half lock TTF       0.68    -0.15    0.69  0.02  0.33     18
+gap once TTF        0.69    -0.17    0.69  0.04  0.40     30
+gap weekly TTF      0.69    -0.20    0.67  0.07  0.47     33
+two once TTF        0.54    -0.10    0.57  0.04  0.41     25
+two weekly TTF      0.57    -0.16    0.56  0.08  0.51     31
+full lock LNG       0.11     0.00    0.21  0.05  0.52     15
+half lock LNG       0.35    -0.04    0.41  0.02  0.26     15
+gap once LNG        0.28    -0.04    0.33  0.04  0.32     29
+gap weekly LNG      0.30    -0.06    0.32  0.07  0.39     29
+two once LNG        0.16     0.03    0.29  0.04  0.34     26
+two weekly LNG      0.17    -0.01    0.23  0.08  0.42     25
+  TTF  size                     downside -0.08 [-0.15, -0.04] | average +0.07 [-0.00, +0.15]
+  TTF  model sizing             downside -0.21 [-0.35, -0.04] | average +0.12 [+0.02, +0.23]
+  TTF  trading                  downside +0.03 [-0.03, +0.06] | average -0.06 [-0.10, -0.02]
+  TTF  trading, gap model       downside -0.00 [-0.01, +0.00] | average -0.03 [-0.05, -0.00]
+  TTF  model, once              downside -0.15 [-0.28, +0.05] | average +0.07 [-0.01, +0.16]
+  TTF  model, weekly            downside -0.12 [-0.21, +0.03] | average +0.04 [-0.01, +0.10]
+  TTF  whole package            downside -0.18 [-0.29, -0.05] | average +0.06 [-0.03, +0.16]
+  TTF  model against half       downside -0.11 [-0.19, +0.04] | average -0.01 [-0.08, +0.06]
+  TTF  model once against half  downside -0.14 [-0.26, +0.06] | average +0.05 [-0.03, +0.14]
+  TTF  full lock against none   downside +0.10 [-0.03, +0.20]
+  TTF  half lock against none   downside +0.03 [-0.08, +0.07]
+  TTF  two once against none    downside -0.11 [-0.20, +0.11]
+  TTF  two weekly against none  downside -0.08 [-0.15, +0.08]
+  LNG  size                     downside +0.24 [-0.01, +0.45] | average -0.04 [-0.14, +0.04]
+  LNG  model sizing             downside +0.05 [-0.00, +0.09] | average +0.02 [-0.04, +0.10]
+  LNG  trading                  downside +0.01 [-0.03, +0.04] | average -0.03 [-0.07, +0.00]
+  LNG  trading, gap model       downside +0.01 [-0.02, +0.03] | average -0.02 [-0.04, +0.01]
+  LNG  model, once              downside -0.12 [-0.25, +0.04] | average +0.07 [-0.00, +0.15]
+  LNG  model, weekly            downside -0.13 [-0.24, +0.03] | average +0.05 [-0.00, +0.12]
+  LNG  whole package            downside +0.05 [-0.03, +0.13] | average -0.01 [-0.08, +0.07]
+  LNG  model against half       downside -0.18 [-0.33, +0.01] | average +0.03 [-0.05, +0.13]
+  LNG  model once against half  downside -0.19 [-0.37, +0.03] | average +0.07 [-0.02, +0.17]
+  LNG  full lock against none   downside -0.54 [-0.95, -0.01]
+  LNG  half lock against none   downside -0.30 [-0.50, -0.03]
+  LNG  two once against none    downside -0.49 [-0.87, +0.00]
+  LNG  two weekly against none  downside -0.48 [-0.83, -0.03]
+  contract, full lock      downside -0.64 [-1.11, -0.13] | average +0.22 [+0.08, +0.41]
+  contract, half lock      downside -0.33 [-0.56, -0.05] | average +0.11 [+0.04, +0.20]
+  contract, gap once       downside -0.41 [-0.70, -0.06] | average +0.13 [+0.04, +0.24]
+  contract, gap weekly     downside -0.39 [-0.67, -0.07] | average +0.14 [+0.05, +0.25]
+  contract, two once       downside -0.38 [-0.67, -0.05] | average +0.13 [+0.04, +0.24]
+  contract, two weekly     downside -0.40 [-0.70, -0.05] | average +0.15 [+0.05, +0.28]
+  matching full lock against TTF weekly model, spread -0.34 [-0.69, +0.06]
+  size curve {'TTF': [0.65, 0.65, 0.66, 0.66, 0.67, 0.68, 0.69, 0.7, 0.72, 0.73, 0.75], 'LNG': [0.65, 0.59, 0.53, 0.47, 0.41, 0.35, 0.29, 0.24, 0.18, 0.14, 0.11]}
+
+lag 1 | B, without May 2023: 44
+                downside  average  spread  fees  cash  below
+none                0.27     0.01    0.40  0.00  0.00     13
+full lock TTF       0.30    -0.12    0.33  0.05  0.63     19
+half lock TTF       0.22    -0.05    0.28  0.02  0.31     17
+gap once TTF        0.21    -0.07    0.24  0.04  0.38     29
+gap weekly TTF      0.21    -0.10    0.20  0.07  0.45     32
+two once TTF        0.22    -0.03    0.30  0.04  0.40     24
+two weekly TTF      0.21    -0.08    0.21  0.08  0.50     30
+full lock LNG       0.11     0.01    0.21  0.05  0.52     14
+half lock LNG       0.15     0.01    0.25  0.02  0.26     14
+gap once LNG        0.13    -0.01    0.21  0.04  0.32     28
+gap weekly LNG      0.12    -0.02    0.17  0.07  0.39     28
+two once LNG        0.13     0.04    0.28  0.04  0.34     25
+two weekly LNG      0.11     0.01    0.19  0.08  0.43     24
+  TTF  size                     downside -0.09 [-0.16, +0.01] | average +0.06 [-0.01, +0.14]
+  TTF  model sizing             downside -0.08 [-0.14, -0.02] | average +0.09 [+0.00, +0.19]
+  TTF  trading                  downside -0.02 [-0.03, -0.00] | average -0.05 [-0.10, -0.02]
+  TTF  trading, gap model       downside -0.00 [-0.02, +0.01] | average -0.03 [-0.05, -0.00]
+  TTF  model, once              downside +0.01 [-0.05, +0.05] | average +0.05 [-0.01, +0.11]
+  TTF  model, weekly            downside -0.00 [-0.06, +0.04] | average +0.02 [-0.02, +0.06]
+  TTF  whole package            downside -0.09 [-0.15, -0.02] | average +0.04 [-0.05, +0.12]
+  TTF  model against half       downside -0.01 [-0.07, +0.04] | average -0.03 [-0.09, +0.03]
+  TTF  model once against half  downside +0.01 [-0.06, +0.06] | average +0.03 [-0.04, +0.10]
+  TTF  full lock against none   downside +0.03 [-0.13, +0.21]
+  TTF  half lock against none   downside -0.05 [-0.13, +0.06]
+  TTF  two once against none    downside -0.04 [-0.19, +0.12]
+  TTF  two weekly against none  downside -0.06 [-0.20, +0.10]
+  LNG  size                     downside +0.04 [-0.02, +0.10] | average -0.00 [-0.06, +0.05]
+  LNG  model sizing             downside +0.02 [-0.01, +0.06] | average +0.03 [-0.03, +0.11]
+  LNG  trading                  downside -0.02 [-0.04, -0.00] | average -0.03 [-0.07, +0.01]
+  LNG  trading, gap model       downside -0.01 [-0.03, +0.00] | average -0.01 [-0.04, +0.01]
+  LNG  model, once              downside +0.00 [-0.04, +0.05] | average +0.05 [-0.01, +0.11]
+  LNG  model, weekly            downside -0.01 [-0.04, +0.03] | average +0.03 [-0.01, +0.08]
+  LNG  whole package            downside +0.00 [-0.03, +0.05] | average +0.00 [-0.07, +0.08]
+  LNG  model against half       downside -0.04 [-0.08, +0.02] | average +0.01 [-0.06, +0.07]
+  LNG  model once against half  downside -0.02 [-0.07, +0.04] | average +0.03 [-0.03, +0.10]
+  LNG  full lock against none   downside -0.16 [-0.28, -0.00]
+  LNG  half lock against none   downside -0.12 [-0.18, -0.02]
+  LNG  two once against none    downside -0.14 [-0.25, +0.02]
+  LNG  two weekly against none  downside -0.16 [-0.26, -0.01]
+  contract, full lock      downside -0.19 [-0.27, -0.10] | average +0.13 [+0.06, +0.20]
+  contract, half lock      downside -0.07 [-0.10, -0.04] | average +0.06 [+0.03, +0.10]
+  contract, gap once       downside -0.09 [-0.13, -0.05] | average +0.07 [+0.03, +0.11]
+  contract, gap weekly     downside -0.09 [-0.14, -0.05] | average +0.08 [+0.04, +0.14]
+  contract, two once       downside -0.09 [-0.15, -0.02] | average +0.07 [+0.03, +0.12]
+  contract, two weekly     downside -0.10 [-0.16, -0.03] | average +0.10 [+0.04, +0.16]
+  matching full lock against TTF weekly model, spread +0.00 [-0.09, +0.09]
+  size curve {'TTF': [0.27, 0.25, 0.24, 0.23, 0.22, 0.22, 0.22, 0.23, 0.24, 0.27, 0.3], 'LNG': [0.27, 0.24, 0.22, 0.19, 0.17, 0.15, 0.13, 0.11, 0.1, 0.1, 0.11]}
+
+lag 1 | B, from 2024: 37
+                downside  average  spread  fees  cash  below
+none                0.21     0.00    0.29  0.00  0.00      9
+full lock TTF       0.19    -0.04    0.27  0.04  0.32     12
+half lock TTF       0.15    -0.02    0.24  0.02  0.16     12
+gap once TTF        0.15    -0.04    0.20  0.04  0.25     24
+gap weekly TTF      0.16    -0.07    0.16  0.07  0.34     26
+two once TTF        0.17    -0.02    0.23  0.04  0.28     20
+two weekly TTF      0.16    -0.07    0.17  0.07  0.36     25
+full lock LNG       0.08     0.03    0.21  0.04  0.27      9
+half lock LNG       0.11     0.02    0.22  0.02  0.14      9
+gap once LNG        0.08     0.00    0.17  0.04  0.22     23
+gap weekly LNG      0.09    -0.02    0.11  0.07  0.30     24
+two once LNG        0.12     0.01    0.21  0.04  0.25     22
+two weekly LNG      0.11    -0.02    0.14  0.07  0.32     23
+  TTF  size                     downside -0.04 [-0.10, +0.04] | average +0.02 [-0.04, +0.07]
+  TTF  model sizing             downside -0.02 [-0.06, +0.02] | average +0.01 [-0.03, +0.06]
+  TTF  trading                  downside -0.00 [-0.02, +0.01] | average -0.04 [-0.09, -0.01]
+  TTF  trading, gap model       downside +0.01 [-0.00, +0.02] | average -0.03 [-0.07, -0.01]
+  TTF  model, once              downside +0.02 [-0.01, +0.05] | average +0.01 [-0.03, +0.06]
+  TTF  model, weekly            downside +0.01 [-0.01, +0.03] | average +0.00 [-0.03, +0.03]
+  TTF  whole package            downside -0.03 [-0.06, +0.02] | average -0.03 [-0.09, +0.02]
+  TTF  model against half       downside +0.01 [-0.04, +0.06] | average -0.05 [-0.12, +0.01]
+  TTF  model once against half  downside +0.01 [-0.04, +0.07] | average -0.01 [-0.05, +0.04]
+  TTF  full lock against none   downside -0.02 [-0.16, +0.15]
+  TTF  half lock against none   downside -0.05 [-0.12, +0.06]
+  TTF  two once against none    downside -0.04 [-0.16, +0.12]
+  TTF  two weekly against none  downside -0.04 [-0.16, +0.11]
+  LNG  size                     downside +0.02 [-0.03, +0.08] | average -0.01 [-0.07, +0.03]
+  LNG  model sizing             downside +0.04 [-0.00, +0.08] | average -0.02 [-0.06, +0.02]
+  LNG  trading                  downside -0.01 [-0.02, +0.00] | average -0.04 [-0.08, -0.00]
+  LNG  trading, gap model       downside +0.00 [-0.01, +0.02] | average -0.03 [-0.06, +0.00]
+  LNG  model, once              downside +0.04 [-0.00, +0.07] | average +0.01 [-0.03, +0.06]
+  LNG  model, weekly            downside +0.02 [-0.01, +0.05] | average +0.00 [-0.03, +0.03]
+  LNG  whole package            downside +0.02 [-0.01, +0.07] | average -0.05 [-0.11, -0.01]
+  LNG  model against half       downside -0.00 [-0.05, +0.07] | average -0.04 [-0.10, +0.02]
+  LNG  model once against half  downside +0.01 [-0.05, +0.09] | average -0.00 [-0.05, +0.05]
+  LNG  full lock against none   downside -0.12 [-0.25, +0.04]
+  LNG  half lock against none   downside -0.10 [-0.17, +0.01]
+  LNG  two once against none    downside -0.09 [-0.21, +0.08]
+  LNG  two weekly against none  downside -0.10 [-0.21, +0.06]
+  contract, full lock      downside -0.11 [-0.15, -0.06] | average +0.07 [+0.03, +0.11]
+  contract, half lock      downside -0.04 [-0.07, -0.02] | average +0.03 [+0.01, +0.06]
+  contract, gap once       downside -0.06 [-0.09, -0.03] | average +0.04 [+0.01, +0.07]
+  contract, gap weekly     downside -0.07 [-0.10, -0.03] | average +0.04 [+0.01, +0.08]
+  contract, two once       downside -0.05 [-0.08, -0.00] | average +0.04 [+0.01, +0.07]
+  contract, two weekly     downside -0.05 [-0.09, -0.01] | average +0.04 [+0.01, +0.08]
+  matching full lock against TTF weekly model, spread +0.04 [-0.05, +0.11]
+  size curve {'TTF': [0.21, 0.19, 0.18, 0.17, 0.16, 0.15, 0.15, 0.16, 0.17, 0.18, 0.19], 'LNG': [0.21, 0.19, 0.16, 0.14, 0.13, 0.11, 0.1, 0.09, 0.08, 0.08, 0.08]}
+
+lag 0 | A, all 94: 94
+                downside  average  spread  fees  cash  below
+none                0.21     0.10    0.54  0.00  0.00     11
+full lock TTF       0.04     0.13    0.43  0.02  0.49     13
+half lock TTF       0.08     0.11    0.42  0.01  0.24     11
+gap once TTF        0.37     0.14    0.94  0.03  0.70     52
+gap weekly TTF      0.37     0.28    1.02  0.07  0.88     30
+two once TTF        0.20     0.20    0.81  0.03  0.75     42
+two weekly TTF      0.07     0.37    0.82  0.07  0.78     24
+  size                     downside +0.05 [+0.01, +0.07] | average -0.02 [-0.04, +0.01]
+  model sizing             downside +0.17 [+0.06, +0.26] | average +0.08 [-0.06, +0.25]
+  trading                  downside -0.13 [-0.24, -0.04] | average +0.16 [+0.03, +0.33]
+  trading, gap model       downside +0.00 [-0.09, +0.04] | average +0.14 [+0.02, +0.30]
+  model, once              downside -0.16 [-0.36, +0.10] | average +0.06 [-0.09, +0.24]
+  model, weekly            downside -0.30 [-0.49, -0.00] | average +0.08 [-0.04, +0.24]
+  whole package            downside +0.03 [-0.02, +0.08] | average +0.24 [-0.01, +0.54]
+  model against half       downside -0.01 [-0.08, +0.05] | average +0.25 [+0.01, +0.55]
+  model once against half  downside +0.12 [+0.01, +0.22] | average +0.09 [-0.05, +0.26]
+
+lag 0 | A, without the crisis twelve: 82
+                downside  average  spread  fees  cash  below
+none                0.22     0.11    0.58  0.00  0.00     11
+full lock TTF       0.04     0.15    0.46  0.02  0.52     13
+half lock TTF       0.09     0.13    0.45  0.01  0.26     11
+gap once TTF        0.21     0.05    0.40  0.03  0.59     47
+gap weekly TTF      0.21     0.08    0.34  0.07  0.76     27
+two once TTF        0.10     0.10    0.33  0.03  0.53     37
+two weekly TTF      0.02     0.16    0.29  0.07  0.72     22
+  size                     downside +0.05 [+0.02, +0.08] | average -0.02 [-0.05, +0.01]
+  model sizing             downside +0.07 [+0.03, +0.09] | average -0.04 [-0.11, +0.02]
+  trading                  downside -0.08 [-0.11, -0.04] | average +0.06 [-0.00, +0.12]
+  trading, gap model       downside +0.00 [-0.06, +0.02] | average +0.03 [-0.02, +0.08]
+  model, once              downside -0.11 [-0.25, +0.05] | average +0.05 [-0.03, +0.15]
+  model, weekly            downside -0.19 [-0.34, +0.01] | average +0.08 [-0.00, +0.18]
+  whole package            downside -0.01 [-0.03, +0.00] | average +0.01 [-0.09, +0.11]
+  model against half       downside -0.06 [-0.10, -0.02] | average +0.03 [-0.07, +0.13]
+  model once against half  downside +0.02 [-0.01, +0.04] | average -0.03 [-0.10, +0.05]
+
+lag 0 | A, crisis twelve: 12
+                downside  average  spread  fees  cash  below
+none                0.00     0.00    0.00  0.00  0.00      0
+full lock TTF       0.00     0.00    0.00  0.00  0.00      0
+half lock TTF       0.00     0.00    0.00  0.00  0.00      0
+gap once TTF        0.86     0.77    2.40  0.03  1.20      5
+gap weekly TTF      0.86     1.66    2.38  0.06  1.46      3
+two once TTF        0.50     0.90    2.03  0.02  1.57      5
+two weekly TTF      0.19     1.79    1.59  0.05  1.08      2
+
+lag 0 | B, all 45: 45
+                downside  average  spread  fees  cash  below
+none                0.65    -0.08    0.71  0.00  0.00     14
+full lock TTF       0.67    -0.19    0.67  0.05  0.61     20
+half lock TTF       0.64    -0.13    0.65  0.02  0.31     17
+gap once TTF        0.64    -0.16    0.64  0.04  0.37     31
+gap weekly TTF      0.62    -0.14    0.62  0.08  0.43     23
+two once TTF        0.45    -0.08    0.49  0.04  0.37     22
+two weekly TTF      0.46    -0.09    0.46  0.08  0.47     22
+full lock LNG       0.06     0.03    0.19  0.05  0.49     17
+half lock LNG       0.31    -0.03    0.37  0.02  0.25     15
+gap once LNG        0.24    -0.03    0.29  0.04  0.31     29
+gap weekly LNG      0.23    -0.00    0.27  0.08  0.36     23
+two once LNG        0.11     0.04    0.25  0.04  0.32     25
+two weekly LNG      0.05     0.06    0.16  0.08  0.39     21
+  TTF  size                     downside -0.03 [-0.12, -0.01] | average +0.05 [-0.01, +0.13]
+  TTF  model sizing             downside -0.21 [-0.35, -0.02] | average +0.11 [+0.01, +0.23]
+  TTF  trading                  downside +0.01 [-0.06, +0.03] | average -0.01 [-0.06, +0.03]
+  TTF  trading, gap model       downside -0.01 [-0.03, -0.01] | average +0.02 [-0.01, +0.05]
+  TTF  model, once              downside -0.18 [-0.33, +0.04] | average +0.08 [-0.00, +0.17]
+  TTF  model, weekly            downside -0.16 [-0.29, +0.02] | average +0.04 [-0.01, +0.11]
+  TTF  whole package            downside -0.21 [-0.32, -0.06] | average +0.10 [+0.00, +0.19]
+  TTF  model against half       downside -0.18 [-0.30, +0.00] | average +0.04 [-0.03, +0.12]
+  TTF  model once against half  downside -0.18 [-0.33, +0.05] | average +0.05 [-0.03, +0.15]
+  TTF  full lock against none   downside +0.02 [-0.06, +0.14]
+  TTF  half lock against none   downside -0.02 [-0.09, +0.03]
+  TTF  two once against none    downside -0.20 [-0.34, +0.08]
+  TTF  two weekly against none  downside -0.19 [-0.31, +0.03]
+  LNG  size                     downside +0.25 [+0.02, +0.45] | average -0.05 [-0.16, +0.03]
+  LNG  model sizing             downside +0.05 [+0.01, +0.09] | average +0.02 [-0.05, +0.09]
+  LNG  trading                  downside -0.06 [-0.08, -0.03] | average +0.02 [-0.02, +0.06]
+  LNG  trading, gap model       downside -0.01 [-0.04, +0.00] | average +0.03 [-0.00, +0.07]
+  LNG  model, once              downside -0.13 [-0.27, +0.04] | average +0.08 [+0.00, +0.16]
+  LNG  model, weekly            downside -0.18 [-0.33, +0.01] | average +0.06 [-0.00, +0.14]
+  LNG  whole package            downside -0.01 [-0.03, +0.02] | average +0.04 [-0.04, +0.11]
+  LNG  model against half       downside -0.26 [-0.45, -0.03] | average +0.09 [+0.00, +0.19]
+  LNG  model once against half  downside -0.20 [-0.39, +0.03] | average +0.07 [-0.02, +0.18]
+  LNG  full lock against none   downside -0.59 [-1.02, -0.07]
+  LNG  half lock against none   downside -0.34 [-0.56, -0.05]
+  LNG  two once against none    downside -0.54 [-0.96, -0.03]
+  LNG  two weekly against none  downside -0.60 [-1.02, -0.09]
+  contract, full lock      downside -0.61 [-1.03, -0.14] | average +0.22 [+0.08, +0.40]
+  contract, half lock      downside -0.32 [-0.55, -0.05] | average +0.11 [+0.04, +0.20]
+  contract, gap once       downside -0.40 [-0.68, -0.06] | average +0.12 [+0.04, +0.24]
+  contract, gap weekly     downside -0.39 [-0.67, -0.07] | average +0.14 [+0.05, +0.25]
+  contract, two once       downside -0.35 [-0.62, -0.05] | average +0.12 [+0.04, +0.24]
+  contract, two weekly     downside -0.41 [-0.71, -0.06] | average +0.16 [+0.06, +0.28]
+  matching full lock against TTF weekly model, spread -0.27 [-0.55, +0.07]
+  size curve {'TTF': [0.65, 0.65, 0.64, 0.64, 0.64, 0.64, 0.64, 0.64, 0.65, 0.65, 0.67], 'LNG': [0.65, 0.58, 0.51, 0.45, 0.38, 0.31, 0.25, 0.18, 0.12, 0.07, 0.06]}
+
+lag 0 | B, without May 2023: 44
+                downside  average  spread  fees  cash  below
+none                0.27     0.01    0.40  0.00  0.00     13
+full lock TTF       0.27    -0.10    0.31  0.05  0.60     19
+half lock TTF       0.20    -0.05    0.27  0.02  0.30     16
+gap once TTF        0.20    -0.07    0.23  0.04  0.36     30
+gap weekly TTF      0.18    -0.05    0.19  0.08  0.43     22
+two once TTF        0.20    -0.02    0.28  0.04  0.37     21
+two weekly TTF      0.15    -0.03    0.18  0.08  0.47     21
+full lock LNG       0.06     0.02    0.19  0.05  0.50     17
+half lock LNG       0.14     0.02    0.24  0.02  0.25     14
+gap once LNG        0.12    -0.00    0.20  0.04  0.31     28
+gap weekly LNG      0.09     0.03    0.16  0.08  0.36     22
+two once LNG        0.11     0.05    0.25  0.04  0.32     24
+two weekly LNG      0.05     0.07    0.16  0.08  0.40     20
+  TTF  size                     downside -0.07 [-0.13, +0.01] | average +0.05 [-0.02, +0.13]
+  TTF  model sizing             downside -0.07 [-0.14, -0.00] | average +0.08 [-0.01, +0.18]
+  TTF  trading                  downside -0.05 [-0.06, -0.03] | average -0.01 [-0.06, +0.04]
+  TTF  trading, gap model       downside -0.02 [-0.04, -0.01] | average +0.02 [-0.02, +0.05]
+  TTF  model, once              downside +0.00 [-0.06, +0.05] | average +0.05 [-0.01, +0.11]
+  TTF  model, weekly            downside -0.02 [-0.09, +0.02] | average +0.02 [-0.02, +0.06]
+  TTF  whole package            downside -0.11 [-0.18, -0.05] | average +0.07 [-0.01, +0.15]
+  TTF  model against half       downside -0.05 [-0.12, +0.01] | average +0.02 [-0.04, +0.07]
+  TTF  model once against half  downside -0.00 [-0.07, +0.06] | average +0.03 [-0.03, +0.09]
+  TTF  full lock against none   downside +0.00 [-0.14, +0.15]
+  TTF  half lock against none   downside -0.06 [-0.13, +0.04]
+  TTF  two once against none    downside -0.07 [-0.20, +0.09]
+  TTF  two weekly against none  downside -0.11 [-0.24, +0.04]
+  LNG  size                     downside +0.08 [+0.01, +0.13] | average -0.01 [-0.06, +0.04]
+  LNG  model sizing             downside +0.05 [+0.01, +0.09] | average +0.02 [-0.04, +0.10]
+  LNG  trading                  downside -0.06 [-0.08, -0.03] | average +0.02 [-0.02, +0.06]
+  LNG  trading, gap model       downside -0.03 [-0.04, -0.02] | average +0.03 [-0.00, +0.07]
+  LNG  model, once              downside -0.01 [-0.07, +0.05] | average +0.05 [-0.00, +0.11]
+  LNG  model, weekly            downside -0.04 [-0.09, +0.01] | average +0.03 [-0.01, +0.08]
+  LNG  whole package            downside -0.01 [-0.04, +0.01] | average +0.04 [-0.03, +0.12]
+  LNG  model against half       downside -0.09 [-0.14, -0.02] | average +0.05 [-0.01, +0.11]
+  LNG  model once against half  downside -0.03 [-0.09, +0.04] | average +0.03 [-0.03, +0.10]
+  LNG  full lock against none   downside -0.21 [-0.31, -0.06]
+  LNG  half lock against none   downside -0.13 [-0.19, -0.05]
+  LNG  two once against none    downside -0.16 [-0.27, -0.01]
+  LNG  two weekly against none  downside -0.22 [-0.32, -0.07]
+  contract, full lock      downside -0.21 [-0.29, -0.11] | average +0.12 [+0.06, +0.20]
+  contract, half lock      downside -0.07 [-0.10, -0.04] | average +0.06 [+0.03, +0.10]
+  contract, gap once       downside -0.08 [-0.13, -0.04] | average +0.07 [+0.03, +0.11]
+  contract, gap weekly     downside -0.09 [-0.13, -0.05] | average +0.08 [+0.04, +0.13]
+  contract, two once       downside -0.09 [-0.16, -0.02] | average +0.07 [+0.02, +0.12]
+  contract, two weekly     downside -0.10 [-0.17, -0.03] | average +0.10 [+0.04, +0.16]
+  matching full lock against TTF weekly model, spread +0.02 [-0.10, +0.11]
+  size curve {'TTF': [0.27, 0.25, 0.23, 0.22, 0.21, 0.2, 0.2, 0.2, 0.22, 0.24, 0.27], 'LNG': [0.27, 0.24, 0.21, 0.19, 0.16, 0.14, 0.11, 0.09, 0.08, 0.06, 0.06]}
+
+lag 0 | B, from 2024: 37
+                downside  average  spread  fees  cash  below
+none                0.21     0.00    0.29  0.00  0.00      9
+full lock TTF       0.16    -0.02    0.25  0.04  0.29     12
+half lock TTF       0.14    -0.01    0.23  0.02  0.15     11
+gap once TTF        0.13    -0.03    0.19  0.04  0.24     25
+gap weekly TTF      0.11    -0.01    0.15  0.07  0.30     17
+two once TTF        0.16    -0.01    0.23  0.04  0.27     17
+two weekly TTF      0.12    -0.01    0.15  0.08  0.33     16
+full lock LNG       0.05     0.05    0.20  0.04  0.25     10
+half lock LNG       0.09     0.02    0.21  0.02  0.13     10
+gap once LNG        0.07     0.01    0.16  0.04  0.21     24
+gap weekly LNG      0.05     0.03    0.12  0.07  0.27     18
+two once LNG        0.11     0.02    0.20  0.04  0.24     22
+two weekly LNG      0.05     0.04    0.12  0.08  0.29     19
+  TTF  size                     downside -0.02 [-0.08, +0.04] | average +0.01 [-0.04, +0.06]
+  TTF  model sizing             downside -0.00 [-0.04, +0.04] | average +0.01 [-0.04, +0.05]
+  TTF  trading                  downside -0.04 [-0.07, -0.02] | average +0.00 [-0.04, +0.05]
+  TTF  trading, gap model       downside -0.02 [-0.03, -0.01] | average +0.02 [-0.02, +0.05]
+  TTF  model, once              downside +0.03 [-0.01, +0.06] | average +0.02 [-0.03, +0.07]
+  TTF  model, weekly            downside +0.00 [-0.02, +0.02] | average +0.00 [-0.03, +0.04]
+  TTF  whole package            downside -0.04 [-0.07, -0.01] | average +0.01 [-0.05, +0.07]
+  TTF  model against half       downside -0.02 [-0.07, +0.02] | average -0.00 [-0.07, +0.06]
+  TTF  model once against half  downside +0.02 [-0.04, +0.07] | average -0.00 [-0.06, +0.05]
+  TTF  full lock against none   downside -0.05 [-0.18, +0.11]
+  TTF  half lock against none   downside -0.07 [-0.14, +0.04]
+  TTF  two once against none    downside -0.05 [-0.17, +0.10]
+  TTF  two weekly against none  downside -0.09 [-0.20, +0.06]
+  LNG  size                     downside +0.04 [-0.02, +0.09] | average -0.02 [-0.08, +0.02]
+  LNG  model sizing             downside +0.06 [+0.01, +0.11] | average -0.03 [-0.07, +0.02]
+  LNG  trading                  downside -0.06 [-0.08, -0.02] | average +0.01 [-0.03, +0.06]
+  LNG  trading, gap model       downside -0.03 [-0.04, -0.02] | average +0.02 [-0.01, +0.06]
+  LNG  model, once              downside +0.03 [-0.01, +0.08] | average +0.01 [-0.03, +0.06]
+  LNG  model, weekly            downside +0.01 [-0.02, +0.03] | average +0.01 [-0.03, +0.05]
+  LNG  whole package            downside +0.00 [-0.02, +0.03] | average -0.01 [-0.07, +0.04]
+  LNG  model against half       downside -0.04 [-0.09, +0.02] | average +0.01 [-0.05, +0.07]
+  LNG  model once against half  downside +0.01 [-0.05, +0.10] | average -0.00 [-0.06, +0.05]
+  LNG  full lock against none   downside -0.16 [-0.28, -0.00]
+  LNG  half lock against none   downside -0.11 [-0.18, -0.01]
+  LNG  two once against none    downside -0.10 [-0.23, +0.07]
+  LNG  two weekly against none  downside -0.15 [-0.27, +0.00]
+  contract, full lock      downside -0.11 [-0.15, -0.06] | average +0.07 [+0.03, +0.11]
+  contract, half lock      downside -0.04 [-0.07, -0.03] | average +0.03 [+0.01, +0.06]
+  contract, gap once       downside -0.06 [-0.09, -0.02] | average +0.03 [+0.01, +0.07]
+  contract, gap weekly     downside -0.07 [-0.10, -0.03] | average +0.04 [+0.01, +0.08]
+  contract, two once       downside -0.05 [-0.09, -0.01] | average +0.03 [+0.00, +0.07]
+  contract, two weekly     downside -0.06 [-0.10, -0.01] | average +0.04 [+0.01, +0.08]
+  matching full lock against TTF weekly model, spread +0.05 [-0.06, +0.13]
+  size curve {'TTF': [0.21, 0.19, 0.17, 0.16, 0.15, 0.14, 0.13, 0.14, 0.14, 0.15, 0.16], 'LNG': [0.21, 0.18, 0.16, 0.14, 0.11, 0.09, 0.08, 0.06, 0.05, 0.05, 0.05]}
+
+locked on day one: 21 of 45 | ended in Asia: 20
+
+Other assumptions, next close: downside
+  shipping 0.60  all          45 {'none': np.float64(0.72), 'full lock TTF': np.float64(0.81), 'half lock TTF': np.float64(0.74), 'two weekly TTF': np.float64(0.62), 'full lock LNG': np.float64(0.17), 'half lock LNG': np.float64(0.41), 'two weekly LNG': np.float64(0.18)}
+  shipping 0.60  no May 2023  44 {'none': np.float64(0.32), 'full lock TTF': np.float64(0.34), 'half lock TTF': np.float64(0.26), 'two weekly TTF': np.float64(0.24), 'full lock LNG': np.float64(0.14), 'half lock LNG': np.float64(0.19), 'two weekly LNG': np.float64(0.11)}
+  shipping 2.00  all          45 {'none': np.float64(0.48), 'full lock TTF': np.float64(0.62), 'half lock TTF': np.float64(0.54), 'two weekly TTF': np.float64(0.45), 'full lock LNG': np.float64(0.08), 'half lock LNG': np.float64(0.21), 'two weekly LNG': np.float64(0.09)}
+  shipping 2.00  no May 2023  44 {'none': np.float64(0.09), 'full lock TTF': np.float64(0.22), 'half lock TTF': np.float64(0.12), 'two weekly TTF': np.float64(0.15), 'full lock LNG': np.float64(0.08), 'half lock LNG': np.float64(0.06), 'two weekly LNG': np.float64(0.07)}
+  shipping 3.00  all          45 {'none': np.float64(0.33), 'full lock TTF': np.float64(0.45), 'half lock TTF': np.float64(0.39), 'two weekly TTF': np.float64(0.31), 'full lock LNG': np.float64(0.05), 'half lock LNG': np.float64(0.08), 'two weekly LNG': np.float64(0.05)}
+  shipping 3.00  no May 2023  44 {'none': np.float64(0.06), 'full lock TTF': np.float64(0.15), 'half lock TTF': np.float64(0.11), 'two weekly TTF': np.float64(0.12), 'full lock LNG': np.float64(0.05), 'half lock LNG': np.float64(0.06), 'two weekly LNG': np.float64(0.05)}
+  fee 0.10       all          45 {'none': np.float64(0.65), 'full lock TTF': np.float64(0.88), 'half lock TTF': np.float64(0.73), 'two weekly TTF': np.float64(0.72), 'full lock LNG': np.float64(0.29), 'half lock LNG': np.float64(0.41), 'two weekly LNG': np.float64(0.36)}
+  fee 0.10       no May 2023  44 {'none': np.float64(0.27), 'full lock TTF': np.float64(0.48), 'half lock TTF': np.float64(0.3), 'two weekly TTF': np.float64(0.43), 'full lock LNG': np.float64(0.28), 'half lock LNG': np.float64(0.22), 'two weekly LNG': np.float64(0.32)}
+  two months     all          46 {'none': np.float64(0.41), 'full lock TTF': np.float64(0.67), 'half lock TTF': np.float64(0.51), 'two weekly TTF': np.float64(0.39), 'full lock LNG': np.float64(0.1), 'half lock LNG': np.float64(0.23), 'two weekly LNG': np.float64(0.11)}
+  two months     no May 2023  45 {'none': np.float64(0.35), 'full lock TTF': np.float64(0.65), 'half lock TTF': np.float64(0.48), 'two weekly TTF': np.float64(0.37), 'full lock LNG': np.float64(0.1), 'half lock LNG': np.float64(0.2), 'two weekly LNG': np.float64(0.1)}
+  one month      all          47 {'none': np.float64(0.4), 'full lock TTF': np.float64(0.56), 'half lock TTF': np.float64(0.45), 'two weekly TTF': np.float64(0.44), 'full lock LNG': np.float64(0.16), 'half lock LNG': np.float64(0.25), 'two weekly LNG': np.float64(0.16)}
+  one month      no May 2023  46 {'none': np.float64(0.39), 'full lock TTF': np.float64(0.56), 'half lock TTF': np.float64(0.45), 'two weekly TTF': np.float64(0.45), 'full lock LNG': np.float64(0.16), 'half lock LNG': np.float64(0.25), 'two weekly LNG': np.float64(0.16)}
+
+Extra cost of the thin contract, $ per MMBtu for each trade of the European leg, full lock: downside
+  0.000 {'all': (np.float64(0.11), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.11), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.08), np.float64(0.15), np.float64(0.16))}
+  0.025 {'all': (np.float64(0.14), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.13), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.11), np.float64(0.15), np.float64(0.16))}
+  0.050 {'all': (np.float64(0.17), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.16), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.13), np.float64(0.15), np.float64(0.16))}
+  0.100 {'all': (np.float64(0.23), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.22), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.18), np.float64(0.15), np.float64(0.16))}
+  0.150 {'all': (np.float64(0.29), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.28), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.24), np.float64(0.15), np.float64(0.16))}
+  0.200 {'all': (np.float64(0.35), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.34), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.29), np.float64(0.15), np.float64(0.16))}
+  0.250 {'all': (np.float64(0.42), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.41), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.35), np.float64(0.15), np.float64(0.16))}
+  0.300 {'all': (np.float64(0.49), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.47), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.41), np.float64(0.15), np.float64(0.16))}
+  0.400 {'all': (np.float64(0.62), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.6), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.52), np.float64(0.15), np.float64(0.16))}
+  0.500 {'all': (np.float64(0.75), np.float64(0.68), np.float64(0.57)), 'no May 2023': (np.float64(0.74), np.float64(0.22), np.float64(0.21)), '2024': (np.float64(0.64), np.float64(0.15), np.float64(0.16))}
+
+engines agree: True
+
+Fair histories | all 45: share in which the first hedge has the lower downside, median gap, real gap, share of histories with a gap at least as favourable
+  half lock TTF    - full lock TTF    lower in  67%, median -0.04, real -0.08, as favourable  38% | spread lower in  67%, real -0.06
+  two weekly TTF   - full lock TTF    lower in  83%, median -0.09, real -0.18, as favourable  21% | spread lower in  91%, real -0.19
+  two weekly TTF   - half lock TTF    lower in  72%, median -0.05, real -0.11, as favourable  23% | spread lower in  88%, real -0.13
+  two weekly TTF   - two once TTF     lower in  74%, median -0.04, real +0.03, as favourable  86% | spread lower in  87%, real -0.01
+  two weekly TTF   - gap weekly TTF   lower in  60%, median -0.01, real -0.12, as favourable   8% | spread lower in  63%, real -0.11
+  half lock LNG    - full lock LNG    lower in  28%, median +0.04, real +0.24, as favourable  98% | spread lower in  59%, real +0.19
+  two weekly LNG   - full lock LNG    lower in  91%, median -0.05, real +0.05, as favourable  97% | spread lower in  95%, real +0.01
+  two weekly LNG   - half lock LNG    lower in  96%, median -0.09, real -0.18, as favourable  16% | spread lower in  98%, real -0.18
+  two weekly LNG   - two once LNG     lower in  97%, median -0.06, real +0.01, as favourable  98% | spread lower in  97%, real -0.06
+  two weekly LNG   - gap weekly LNG   lower in  74%, median -0.01, real -0.13, as favourable   4% | spread lower in  82%, real -0.09
+  full lock TTF    - none             lower in  68%, median -0.10, real +0.10, as favourable  81% | spread lower in  69%, real +0.04
+  half lock TTF    - none             lower in  86%, median -0.14, real +0.03, as favourable  90% | spread lower in  94%, real -0.02
+  two weekly TTF   - none             lower in  88%, median -0.19, real -0.08, as favourable  76% | spread lower in  97%, real -0.15
+  full lock LNG    - none             lower in  97%, median -0.29, real -0.54, as favourable  23% | spread lower in  79%, real -0.49
+  half lock LNG    - none             lower in 100%, median -0.23, real -0.30, as favourable  35% | spread lower in  98%, real -0.30
+  two weekly LNG   - none             lower in 100%, median -0.34, real -0.48, as favourable  32% | spread lower in 100%, real -0.48
+  full lock LNG    - full lock TTF    lower in  92%, median -0.16, real -0.64, as favourable   7% | spread lower in  82%, real -0.53
+  half lock LNG    - half lock TTF    lower in  85%, median -0.07, real -0.33, as favourable  11% | spread lower in  91%, real -0.28
+  gap once LNG     - gap once TTF     lower in  90%, median -0.09, real -0.41, as favourable   9% | spread lower in  92%, real -0.36
+  gap weekly LNG   - gap weekly TTF   lower in  95%, median -0.11, real -0.39, as favourable  11% | spread lower in  97%, real -0.35
+  two once LNG     - two once TTF     lower in  88%, median -0.09, real -0.38, as favourable  11% | spread lower in  90%, real -0.28
+  two weekly LNG   - two weekly TTF   lower in  96%, median -0.12, real -0.40, as favourable  13% | spread lower in  97%, real -0.33
+  full lock LNG    - two weekly TTF   lower in  72%, median -0.07, real -0.46, as favourable   8% | spread lower in  35%, real -0.34
+  model helps more with TTF than with LNG:  67% of histories; real -0.24
+
+Fair histories | without May 2023: share in which the first hedge has the lower downside, median gap, real gap, share of histories with a gap at least as favourable
+  half lock TTF    - full lock TTF    lower in  72%, median -0.04, real -0.09, as favourable  29% | spread lower in  69%, real -0.06
+  two weekly TTF   - full lock TTF    lower in  94%, median -0.08, real -0.09, as favourable  44% | spread lower in  94%, real -0.12
+  two weekly TTF   - half lock TTF    lower in  79%, median -0.04, real -0.01, as favourable  74% | spread lower in  96%, real -0.06
+  two weekly TTF   - two once TTF     lower in  85%, median -0.04, real -0.02, as favourable  72% | spread lower in  95%, real -0.09
+  two weekly TTF   - gap weekly TTF   lower in  65%, median -0.01, real -0.00, as favourable  60% | spread lower in  74%, real +0.01
+  half lock LNG    - full lock LNG    lower in  28%, median +0.03, real +0.04, as favourable  60% | spread lower in  66%, real +0.04
+  two weekly LNG   - full lock LNG    lower in  95%, median -0.05, real +0.00, as favourable  95% | spread lower in  96%, real -0.02
+  two weekly LNG   - half lock LNG    lower in  95%, median -0.07, real -0.04, as favourable  79% | spread lower in  98%, real -0.06
+  two weekly LNG   - two once LNG     lower in  97%, median -0.05, real -0.02, as favourable  84% | spread lower in  97%, real -0.09
+  two weekly LNG   - gap weekly LNG   lower in  72%, median -0.01, real -0.01, as favourable  58% | spread lower in  81%, real +0.02
+  full lock TTF    - none             lower in  77%, median -0.11, real +0.03, as favourable  83% | spread lower in  71%, real -0.07
+  half lock TTF    - none             lower in  96%, median -0.15, real -0.05, as favourable  87% | spread lower in  96%, real -0.12
+  two weekly TTF   - none             lower in  96%, median -0.19, real -0.06, as favourable  88% | spread lower in 100%, real -0.18
+  full lock LNG    - none             lower in  98%, median -0.22, real -0.16, as favourable  69% | spread lower in  73%, real -0.18
+  half lock LNG    - none             lower in 100%, median -0.19, real -0.12, as favourable  80% | spread lower in  96%, real -0.14
+  two weekly LNG   - none             lower in 100%, median -0.26, real -0.16, as favourable  84% | spread lower in 100%, real -0.21
+  full lock LNG    - full lock TTF    lower in  93%, median -0.11, real -0.19, as favourable  19% | spread lower in  72%, real -0.12
+  half lock LNG    - half lock TTF    lower in  82%, median -0.04, real -0.07, as favourable  24% | spread lower in  86%, real -0.02
+  gap once LNG     - gap once TTF     lower in  88%, median -0.05, real -0.09, as favourable  25% | spread lower in  86%, real -0.03
+  gap weekly LNG   - gap weekly TTF   lower in  93%, median -0.06, real -0.09, as favourable  26% | spread lower in  92%, real -0.04
+  two once LNG     - two once TTF     lower in  86%, median -0.05, real -0.09, as favourable  24% | spread lower in  85%, real -0.02
+  two weekly LNG   - two weekly TTF   lower in  94%, median -0.06, real -0.10, as favourable  27% | spread lower in  94%, real -0.02
+  full lock LNG    - two weekly TTF   lower in  65%, median -0.02, real -0.10, as favourable  11% | spread lower in  14%, real +0.00
+  model helps more with TTF than with LNG:  78% of histories; real -0.10
+
+Fair histories | 2024 on: share in which the first hedge has the lower downside, median gap, real gap, share of histories with a gap at least as favourable
+  half lock TTF    - full lock TTF    lower in  71%, median -0.03, real -0.04, as favourable  43% | spread lower in  69%, real -0.03
+  two weekly TTF   - full lock TTF    lower in  89%, median -0.05, real -0.03, as favourable  68% | spread lower in  95%, real -0.10
+  two weekly TTF   - half lock TTF    lower in  66%, median -0.02, real +0.01, as favourable  74% | spread lower in  93%, real -0.07
+  two weekly TTF   - two once TTF     lower in  75%, median -0.02, real -0.00, as favourable  71% | spread lower in  90%, real -0.06
+  two weekly TTF   - gap weekly TTF   lower in  62%, median -0.00, real +0.01, as favourable  85% | spread lower in  70%, real +0.01
+  half lock LNG    - full lock LNG    lower in  39%, median +0.01, real +0.02, as favourable  63% | spread lower in  66%, real +0.00
+  two weekly LNG   - full lock LNG    lower in  96%, median -0.03, real +0.02, as favourable 100% | spread lower in  95%, real -0.08
+  two weekly LNG   - half lock LNG    lower in  89%, median -0.04, real -0.00, as favourable  89% | spread lower in  95%, real -0.08
+  two weekly LNG   - two once LNG     lower in  95%, median -0.03, real -0.01, as favourable  82% | spread lower in  92%, real -0.07
+  two weekly LNG   - gap weekly LNG   lower in  68%, median -0.00, real +0.02, as favourable  99% | spread lower in  73%, real +0.02
+  full lock TTF    - none             lower in  74%, median -0.07, real -0.02, as favourable  69% | spread lower in  71%, real -0.02
+  half lock TTF    - none             lower in  94%, median -0.09, real -0.05, as favourable  72% | spread lower in  94%, real -0.05
+  two weekly TTF   - none             lower in  90%, median -0.12, real -0.04, as favourable  79% | spread lower in  99%, real -0.12
+  full lock LNG    - none             lower in  92%, median -0.14, real -0.12, as favourable  56% | spread lower in  73%, real -0.08
+  half lock LNG    - none             lower in  99%, median -0.12, real -0.10, as favourable  60% | spread lower in  95%, real -0.07
+  two weekly LNG   - none             lower in  98%, median -0.17, real -0.10, as favourable  78% | spread lower in 100%, real -0.15
+  full lock LNG    - full lock TTF    lower in  86%, median -0.06, real -0.11, as favourable  22% | spread lower in  66%, real -0.06
+  half lock LNG    - half lock TTF    lower in  74%, median -0.02, real -0.04, as favourable  22% | spread lower in  79%, real -0.02
+  gap once LNG     - gap once TTF     lower in  84%, median -0.03, real -0.06, as favourable  25% | spread lower in  79%, real -0.03
+  gap weekly LNG   - gap weekly TTF   lower in  90%, median -0.04, real -0.07, as favourable  28% | spread lower in  87%, real -0.05
+  two once LNG     - two once TTF     lower in  83%, median -0.03, real -0.05, as favourable  37% | spread lower in  79%, real -0.02
+  two weekly LNG   - two weekly TTF   lower in  90%, median -0.04, real -0.05, as favourable  40% | spread lower in  89%, real -0.03
+  full lock LNG    - two weekly TTF   lower in  60%, median -0.01, real -0.08, as favourable   9% | spread lower in   8%, real +0.04
+  model helps more with TTF than with LNG:  64% of histories; real -0.05

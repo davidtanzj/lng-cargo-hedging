@@ -1,0 +1,27 @@
+undone ratio 1: smallest expected swing with a gain above 5 cents when the gap equals shipping: never
+undone ratio 0.5: smallest expected swing with a gain above 5 cents when the gap equals shipping: 1.06
+undone ratio 0.36: smallest expected swing with a gain above 5 cents when the gap equals shipping: 0.96
+               size  mean  median   min   max  <lambda_0>
+swing   near                                             
+(0, 1]  False    32  0.01   -0.00 -0.41  0.68        0.47
+        True     20 -0.38   -0.19 -3.23  0.22        0.30
+(1, 3]  False     2  0.84    0.84  0.56  1.12        1.00
+        True     17  0.17    0.10 -0.43  2.00        0.82
+(3, 30] False     2  0.49    0.49 -0.09  1.06        0.50
+        True     21  0.84    0.40 -0.85  4.35        0.81
+              size  mean  median  <lambda_0>
+tv                                          
+(-1.0, 0.05]    34  0.03   -0.00        0.41
+(0.05, 0.25]    19 -0.32   -0.02        0.47
+(0.25, 1.0]     21  0.19    0.13        0.76
+(1.0, 9.0]      20  0.85    0.39        0.80
+           m  swing      d     tv
+count  94.00  94.00  94.00  94.00
+mean   -1.47   3.04   0.17   0.67
+std     3.18   4.21   0.86   1.13
+min   -15.96   0.37  -3.23   0.00
+25%    -1.17   0.63  -0.08   0.02
+50%    -0.66   0.89   0.01   0.14
+75%    -0.17   2.84   0.21   0.67
+max     2.16  13.90   4.35   4.36
+gain in $ for a $3 expected swing by distance: {-3.0: np.float64(0.0), -2.0: np.float64(0.02), -1.0: np.float64(0.17), 0.0: np.float64(0.37), 1.0: np.float64(0.19), 2.0: np.float64(0.02), 3.0: np.float64(0.0)}

@@ -1,0 +1,18 @@
+h=3 all n=94 gap: whole/daily 0.27, whole/weekly 0.36; fair median 0.77, 90% [0.33 1.96], share of fair at or below real 0.074
+h=3 all n=94 jkm: whole/daily 0.65, whole/weekly 0.65; fair median 0.83, 90% [0.42 1.84], share of fair at or below real 0.282
+h=3 all n=94 ttf: whole/daily 0.66, whole/weekly 0.62; fair median 0.79, 90% [0.37 1.83], share of fair at or below real 0.307
+h=3 2021-10 to 2023-06 n=21 gap: whole/daily 0.27, whole/weekly 0.36; fair median 0.76, 90% [0.3  2.01], share of fair at or below real 0.107
+h=3 2021-10 to 2023-06 n=21 jkm: whole/daily 0.59, whole/weekly 0.59; fair median 0.79, 90% [0.34 1.89], share of fair at or below real 0.281
+h=3 2021-10 to 2023-06 n=21 ttf: whole/daily 0.64, whole/weekly 0.58; fair median 0.77, 90% [0.31 1.89], share of fair at or below real 0.318
+h=3 other n=73 gap: whole/daily 0.31, whole/weekly 0.48; fair median 0.90, 90% [0.55 1.63], share of fair at or below real 0.021
+h=3 other n=73 jkm: whole/daily 1.20, whole/weekly 1.18; fair median 0.93, 90% [0.55 1.67], share of fair at or below real 0.765
+h=3 other n=73 ttf: whole/daily 1.01, whole/weekly 1.09; fair median 0.91, 90% [0.54 1.63], share of fair at or below real 0.701
+h=6 all n=94 gap: whole/daily 0.20, whole/weekly 0.30; fair median 0.66, 90% [0.25 1.9 ], share of fair at or below real 0.108
+h=6 all n=94 jkm: whole/daily 0.68, whole/weekly 0.69; fair median 0.72, 90% [0.32 1.88], share of fair at or below real 0.467
+h=6 all n=94 ttf: whole/daily 0.76, whole/weekly 0.71; fair median 0.68, 90% [0.27 1.8 ], share of fair at or below real 0.510
+h=6 2021-10 to 2023-06 n=21 gap: whole/daily 0.20, whole/weekly 0.29; fair median 0.62, 90% [0.18 1.92], share of fair at or below real 0.164
+h=6 2021-10 to 2023-06 n=21 jkm: whole/daily 0.58, whole/weekly 0.59; fair median 0.66, 90% [0.23 2.03], share of fair at or below real 0.450
+h=6 2021-10 to 2023-06 n=21 ttf: whole/daily 0.69, whole/weekly 0.64; fair median 0.64, 90% [0.2  1.93], share of fair at or below real 0.507
+h=6 other n=73 gap: whole/daily 0.35, whole/weekly 0.65; fair median 0.77, 90% [0.31 1.99], share of fair at or below real 0.377
+h=6 other n=73 jkm: whole/daily 1.60, whole/weekly 1.57; fair median 0.78, 90% [0.37 1.9 ], share of fair at or below real 0.895
+h=6 other n=73 ttf: whole/daily 1.57, whole/weekly 1.63; fair median 0.75, 90% [0.3  1.96], share of fair at or below real 0.906

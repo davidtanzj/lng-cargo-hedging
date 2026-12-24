@@ -1,0 +1,55 @@
+cash built both ways equals N, largest difference: 1.0e-14
+crisis cargoes 2021-10 to 2023-07
+
+all 94 (94)
+  W 0.375 | P +0.096 F +0.262 C 0.071 N +0.286 range [0.09 0.55] P range [0.02 0.18] | median N +0.019, above zero 65%, best 4.35, worst -0.85, five best cargoes give 54% of the total
+  steps: W 0.37, daily same close +0.25, weekly -0.19, a day late -0.08, fees -0.07, N +0.29
+  tied to the option: corr(P, F) -0.60 | spread P 0.54 F 0.94 N 0.75 | downside P 0.21 N 0.11 | F = day-one position +0.13 + later changes +0.14 (corr with P -0.45, -0.27) | prices Asia +0.43 Europe +0.26 | day-one shares 0.32 0.29 | switched region 22, to Asia 15 | cash -3.41
+
+calm (72)
+  W 0.194 | P +0.115 F +0.019 C 0.072 N +0.062 range [0.03 0.1 ] P range [0.02 0.22] | median N +0.005, above zero 60%, best 0.98, worst -0.38, five best cargoes give 78% of the total
+  steps: W 0.19, daily same close +0.10, weekly -0.11, a day late -0.04, fees -0.07, N +0.06
+  tied to the option: corr(P, F) -0.88 | spread P 0.48 F 0.48 N 0.22 | downside P 0.16 N 0.07 | F = day-one position -0.01 + later changes +0.03 (corr with P -0.75, -0.58) | prices Asia +0.51 Europe +0.33 | day-one shares 0.30 0.28 | switched region 20, to Asia 15 | cash -3.41
+
+crisis (22)
+  W 0.966 | P +0.031 F +1.058 C 0.070 N +1.019 range [0.4  1.65] P range [-0.08  0.15] | median N +0.612, above zero 82%, best 4.35, worst -0.85, five best cargoes give 65% of the total
+  steps: W 0.97, daily same close +0.75, weekly -0.42, a day late -0.21, fees -0.07, N +1.02
+  tied to the option: corr(P, F) -0.56 | spread P 0.70 F 1.50 N 1.25 | downside P 0.31 N 0.19 | F = day-one position +0.58 + later changes +0.48 (corr with P -0.45, -0.09) | prices Asia +0.18 Europe +0.00 | day-one shares 0.39 0.33 | switched region 2, to Asia 0 | cash -3.00
+
+LNG 45 (45)
+  W 0.287 | P -0.081 F +0.157 C 0.082 N -0.006 range [-0.07  0.06] P range [-0.29  0.09] | median N -0.002, above zero 44%, best 0.62, worst -0.85, five best cargoes give -794% of the total
+  steps: W 0.29, daily same close +0.05, weekly -0.19, a day late -0.07, fees -0.08, N -0.01
+  tied to the option: corr(P, F) -0.95 | spread P 0.71 F 0.58 N 0.23 | downside P 0.65 N 0.17 | F = day-one position +0.15 + later changes +0.01 (corr with P -0.92, -0.08) | prices Asia +0.07 Europe +0.14 | day-one shares 0.43 0.40 | switched region 9, to Asia 4 | cash -1.12
+  hedged with TTF: N -0.159, range [-0.31 -0.04], spread 0.56
+
+LNG without May 2023 (44)
+  W 0.274 | P +0.008 F +0.087 C 0.081 N +0.014 range [-0.04  0.08] P range [-0.1   0.11] | median N -0.002, above zero 45%, best 0.62, worst -0.38, five best cargoes give 338% of the total
+  steps: W 0.27, daily same close +0.06, weekly -0.18, a day late -0.05, fees -0.08, N +0.01
+  tied to the option: corr(P, F) -0.86 | spread P 0.40 F 0.35 N 0.19 | downside P 0.27 N 0.11 | F = day-one position +0.07 + later changes +0.01 (corr with P -0.73, -0.47) | prices Asia +0.32 Europe +0.29 | day-one shares 0.42 0.39 | switched region 8, to Asia 4 | cash -1.12
+  hedged with TTF: N -0.082, range [-0.15 -0.02], spread 0.21
+
+LNG 2023-24 (20)
+  W 0.532 | P -0.260 F +0.371 C 0.116 N -0.005 range [-0.13  0.13] P range [-0.73  0.1 ] | median N -0.004, above zero 50%, best 0.62, worst -0.85, five best cargoes give -1804% of the total
+  steps: W 0.53, daily same close -0.14, weekly -0.19, a day late -0.10, fees -0.12, N -0.01
+  tied to the option: corr(P, F) -0.97 | spread P 1.02 F 0.81 N 0.31 | downside P 0.97 N 0.23 | F = day-one position +0.35 + later changes +0.02 (corr with P -0.94, 0.02) | prices Asia -2.04 Europe -1.77 | day-one shares 0.69 0.64 | switched region 5, to Asia 1 | cash -1.12
+  hedged with TTF: N -0.344, range [-0.65 -0.11], spread 0.80
+
+LNG from 2025 (25)
+  W 0.091 | P +0.062 F -0.013 C 0.055 N -0.006 range [-0.06  0.05] P range [-0.04  0.18] | median N -0.002, above zero 40%, best 0.35, worst -0.38, five best cargoes give -504% of the total
+  steps: W 0.09, daily same close +0.20, weekly -0.20, a day late -0.05, fees -0.05, N -0.01
+  tied to the option: corr(P, F) -0.83 | spread P 0.25 F 0.20 N 0.13 | downside P 0.11 N 0.09 | F = day-one position -0.01 + later changes -0.00 (corr with P -0.55, -0.50) | prices Asia +1.76 Europe +1.67 | day-one shares 0.21 0.20 | switched region 4, to Asia 3 | cash -0.85
+  hedged with TTF: N -0.012, range [-0.06  0.04], spread 0.13
+
+the twelve: {'W': 1.28, 'P': 0.0, 'F': 1.58, 'held': 0.94, 'N': 1.52}
+
+fair engine matches: True True True True
+all 94 {'P': 'real +0.10, fair median +0.46 [+0.14, +1.22], fair at or below 0.024', 'N': 'real +0.29, fair median +0.45 [+0.32, +0.66], fair at or below 0.014', 'step': 'real -0.19, fair median -0.00 [-0.11, +0.12], fair at or below 0.007'}
+calm {'P': 'real +0.12, fair median +0.23 [+0.07, +0.44], fair at or below 0.141', 'N': 'real +0.06, fair median +0.17 [+0.12, +0.22], fair at or below 0.000', 'step': 'real -0.11, fair median +0.00 [-0.03, +0.04], fair at or below 0.000'}
+crisis {'P': 'real +0.03, fair median +1.12 [-0.01, +4.37], fair at or below 0.062', 'N': 'real +1.02, fair median +1.37 [+0.84, +2.24], fair at or below 0.149', 'step': 'real -0.42, fair median -0.00 [-0.47, +0.50], fair at or below 0.070'}
+LNG {'P': 'real -0.08, fair median +0.32 [-0.04, +0.74], fair at or below 0.033', 'N': 'real -0.01, fair median +0.24 [+0.17, +0.32], fair at or below 0.000', 'step': 'real -0.19, fair median +0.00 [-0.05, +0.05], fair at or below 0.000'}
+LNG without May 2023 {'P': 'real +0.01, fair median +0.30 [-0.01, +0.68], fair at or below 0.065', 'N': 'real +0.01, fair median +0.23 [+0.17, +0.30], fair at or below 0.000', 'step': 'real -0.18, fair median -0.00 [-0.05, +0.05], fair at or below 0.000'}
+LNG from 2025 {'P': 'real +0.06, fair median +0.21 [+0.01, +0.57], fair at or below 0.135', 'N': 'real -0.01, fair median +0.17 [+0.11, +0.26], fair at or below 0.000', 'step': 'real -0.20, fair median +0.00 [-0.06, +0.06], fair at or below 0.000'}
+flipping 5 days together: {'calm': 'fair median N +0.10 [+0.06, +0.15], at or below real 0.047', 'crisis': 'fair median N +1.15 [+0.75, +1.93], at or below real 0.324', 'LNG': 'fair median N +0.10 [+0.04, +0.17], at or below real 0.004'}
+flipping 10 days together: {'calm': 'fair median N +0.09 [+0.05, +0.14], at or below real 0.096', 'crisis': 'fair median N +1.10 [+0.75, +1.70], at or below real 0.367', 'LNG': 'fair median N +0.08 [+0.02, +0.14], at or below real 0.011'}
+flipping 21 days together: {'calm': 'fair median N +0.09 [+0.05, +0.13], at or below real 0.157', 'crisis': 'fair median N +1.06 [+0.74, +1.53], at or below real 0.435', 'LNG': 'fair median N +0.06 [+0.00, +0.12], at or below real 0.030'}
+flipping 42 days together: {'calm': 'fair median N +0.08 [+0.04, +0.12], at or below real 0.231', 'crisis': 'fair median N +1.07 [+0.72, +1.51], at or below real 0.420', 'LNG': 'fair median N +0.06 [-0.00, +0.11], at or below real 0.043'}

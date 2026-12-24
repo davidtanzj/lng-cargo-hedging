@@ -1,0 +1,122 @@
+
+LAG 0. engines agree: True
+mean time value 0.375
+real:
+                      average  spread  worst5  loss size  miss
+none                    0.10    0.54   -0.81       0.21  0.85
+lock                    0.13    0.43   -0.10       0.04  0.78
+gap once                0.14    0.94   -1.46       0.37  0.97
+gap weekly              0.28    1.02   -1.31       0.37  0.95
+two once                0.20    0.81   -0.72       0.20  0.62
+two weekly              0.37    0.82   -0.23       0.07  0.58
+two daily               0.48    1.05   -0.24       0.07  0.72
+gap weekly, one day     0.38    1.35   -1.40       0.38  1.21
+two weekly, one day     0.43    1.12   -0.23       0.07  0.85
+fair market, mean over histories:
+                      average  spread  worst5  loss size  miss
+none                    0.54    2.02   -0.81       0.22  1.99
+lock                    0.52    1.97   -0.10       0.04  1.95
+gap once                0.51    1.79   -0.85       0.23  1.70
+gap weekly              0.47    1.20   -0.42       0.13  0.99
+two once                0.51    1.62   -0.82       0.24  1.49
+two weekly              0.46    1.07   -0.18       0.06  0.81
+two daily               0.41    1.02   -0.20       0.06  0.73
+gap weekly, one day     0.47    1.24   -0.44       0.13  1.04
+two weekly, one day     0.47    1.11   -0.22       0.07  0.86
+fair market, standard error of the average: {'none': np.float64(0.004), 'lock': np.float64(0.004), 'gap once': np.float64(0.003), 'gap weekly': np.float64(0.001), 'two once': np.float64(0.002), 'two weekly': np.float64(0.001), 'two daily': np.float64(0.001), 'gap weekly, one day': np.float64(0.001), 'two weekly, one day': np.float64(0.001)}
+gap weekly - gap once | average: real 0.14; fair mean -0.04, 90% [-0.49  0.26], fair histories with a value at least as high 0.190
+gap weekly - gap once | spread: real 0.09; fair mean -0.59, 90% [-2.71  0.7 ], fair histories with a value at least as high 0.238
+gap weekly - gap once | loss size: real 0.00; fair mean -0.10, 90% [-0.2  0. ], fair histories with a value at least as high 0.050
+gap weekly - gap once | worst5: real 0.15; fair mean 0.44, 90% [0.08 0.82], fair histories with a value at least as high 0.903
+gap weekly - gap once | miss: real -0.02; fair mean -0.71, 90% [-2.74  0.49], fair histories with a value at least as high 0.186
+gap weekly, one day - gap once | average: real 0.23; fair mean -0.04, 90% [-0.49  0.26], fair histories with a value at least as high 0.073
+gap weekly, one day - gap once | spread: real 0.42; fair mean -0.55, 90% [-2.7  0.8], fair histories with a value at least as high 0.124
+gap weekly, one day - gap once | loss size: real 0.01; fair mean -0.09, 90% [-0.2   0.01], fair histories with a value at least as high 0.048
+gap weekly, one day - gap once | worst5: real 0.06; fair mean 0.41, 90% [0.06 0.81], fair histories with a value at least as high 0.949
+gap weekly, one day - gap once | miss: real 0.24; fair mean -0.67, 90% [-2.71  0.6 ], fair histories with a value at least as high 0.115
+gap weekly - lock | average: real 0.16; fair mean -0.05, 90% [-0.66  0.33], fair histories with a value at least as high 0.251
+gap weekly - lock | spread: real 0.59; fair mean -0.77, 90% [-3.58  0.76], fair histories with a value at least as high 0.080
+gap weekly - lock | loss size: real 0.33; fair mean 0.09, 90% [-0.01  0.26], fair histories with a value at least as high 0.012
+gap weekly - lock | worst5: real -1.21; fair mean -0.32, 90% [-0.93  0.01], fair histories with a value at least as high 0.987
+gap weekly - lock | miss: real 0.17; fair mean -0.95, 90% [-3.64  0.42], fair histories with a value at least as high 0.097
+two weekly - lock | average: real 0.24; fair mean -0.05, 90% [-0.68  0.31], fair histories with a value at least as high 0.129
+two weekly - lock | spread: real 0.38; fair mean -0.90, 90% [-3.79  0.57], fair histories with a value at least as high 0.106
+two weekly - lock | loss size: real 0.03; fair mean 0.02, 90% [-0.03  0.16], fair histories with a value at least as high 0.287
+two weekly - lock | worst5: real -0.13; fair mean -0.08, 90% [-0.44  0.06], fair histories with a value at least as high 0.747
+two weekly - lock | miss: real -0.20; fair mean -1.14, 90% [-3.87  0.14], fair histories with a value at least as high 0.183
+two weekly, one day - lock | average: real 0.31; fair mean -0.05, 90% [-0.68  0.32], fair histories with a value at least as high 0.059
+two weekly, one day - lock | spread: real 0.68; fair mean -0.86, 90% [-3.76  0.63], fair histories with a value at least as high 0.041
+two weekly, one day - lock | loss size: real 0.03; fair mean 0.03, 90% [-0.02  0.18], fair histories with a value at least as high 0.338
+two weekly, one day - lock | worst5: real -0.13; fair mean -0.12, 90% [-0.52  0.05], fair histories with a value at least as high 0.684
+two weekly, one day - lock | miss: real 0.07; fair mean -1.08, 90% [-3.83  0.23], fair histories with a value at least as high 0.088
+two weekly - two once | average: real 0.16; fair mean -0.04, 90% [-0.42  0.23], fair histories with a value at least as high 0.120
+two weekly - two once | spread: real 0.01; fair mean -0.55, 90% [-2.23  0.47], fair histories with a value at least as high 0.254
+two weekly - two once | loss size: real -0.13; fair mean -0.18, 90% [-0.49 -0.02], fair histories with a value at least as high 0.482
+two weekly - two once | worst5: real 0.49; fair mean 0.64, 90% [0.1  1.62], fair histories with a value at least as high 0.512
+two weekly - two once | miss: real -0.04; fair mean -0.68, 90% [-2.28  0.27], fair histories with a value at least as high 0.165
+two weekly - gap weekly | average: real 0.08; fair mean -0.00, 90% [-0.13  0.11], fair histories with a value at least as high 0.112
+two weekly - gap weekly | spread: real -0.21; fair mean -0.13, 90% [-0.63  0.15], fair histories with a value at least as high 0.740
+two weekly - gap weekly | loss size: real -0.30; fair mean -0.06, 90% [-0.23  0.08], fair histories with a value at least as high 0.984
+two weekly - gap weekly | worst5: real 1.08; fair mean 0.23, 90% [-0.19  0.82], fair histories with a value at least as high 0.016
+two weekly - gap weekly | miss: real -0.37; fair mean -0.18, 90% [-0.61  0.06], fair histories with a value at least as high 0.871
+
+LAG 1. engines agree: True
+mean time value 0.375
+real:
+                      average  spread  worst5  loss size  miss
+none                    0.10    0.54   -0.81       0.21  0.85
+lock                    0.12    0.44   -0.34       0.10  0.79
+gap once                0.16    0.88   -1.28       0.33  0.91
+gap weekly              0.25    1.00   -1.21       0.33  0.96
+two once                0.19    0.79   -0.82       0.23  0.61
+two weekly              0.29    0.75   -0.38       0.11  0.60
+two daily               0.24    0.73   -0.46       0.15  0.58
+gap weekly, one day     0.33    1.32   -1.26       0.34  1.26
+two weekly, one day     0.35    0.99   -0.41       0.12  0.85
+fair market, mean over histories:
+                      average  spread  worst5  loss size  miss
+none                    0.54    2.02   -0.81       0.22  1.99
+lock                    0.52    1.97   -0.25       0.07  1.94
+gap once                0.50    1.76   -0.90       0.24  1.67
+gap weekly              0.47    1.25   -0.47       0.14  1.06
+two once                0.50    1.60   -0.86       0.25  1.47
+two weekly              0.46    1.12   -0.25       0.08  0.88
+two daily               0.42    1.10   -0.29       0.09  0.85
+gap weekly, one day     0.47    1.30   -0.51       0.15  1.11
+two weekly, one day     0.47    1.16   -0.29       0.09  0.93
+fair market, standard error of the average: {'none': np.float64(0.004), 'lock': np.float64(0.004), 'gap once': np.float64(0.003), 'gap weekly': np.float64(0.001), 'two once': np.float64(0.002), 'two weekly': np.float64(0.001), 'two daily': np.float64(0.001), 'gap weekly, one day': np.float64(0.002), 'two weekly, one day': np.float64(0.001)}
+gap weekly - gap once | average: real 0.09; fair mean -0.03, 90% [-0.43  0.26], fair histories with a value at least as high 0.279
+gap weekly - gap once | spread: real 0.12; fair mean -0.51, 90% [-2.51  0.77], fair histories with a value at least as high 0.229
+gap weekly - gap once | loss size: real 0.01; fair mean -0.10, 90% [-0.21  0.  ], fair histories with a value at least as high 0.041
+gap weekly - gap once | worst5: real 0.07; fair mean 0.42, 90% [0.07 0.83], fair histories with a value at least as high 0.948
+gap weekly - gap once | miss: real 0.06; fair mean -0.61, 90% [-2.53  0.59], fair histories with a value at least as high 0.178
+gap weekly, one day - gap once | average: real 0.18; fair mean -0.03, 90% [-0.44  0.26], fair histories with a value at least as high 0.131
+gap weekly, one day - gap once | spread: real 0.45; fair mean -0.47, 90% [-2.47  0.86], fair histories with a value at least as high 0.124
+gap weekly, one day - gap once | loss size: real 0.02; fair mean -0.09, 90% [-0.2   0.01], fair histories with a value at least as high 0.045
+gap weekly, one day - gap once | worst5: real 0.01; fair mean 0.39, 90% [0.02 0.8 ], fair histories with a value at least as high 0.952
+gap weekly, one day - gap once | miss: real 0.35; fair mean -0.56, 90% [-2.51  0.69], fair histories with a value at least as high 0.104
+gap weekly - lock | average: real 0.14; fair mean -0.05, 90% [-0.63  0.33], fair histories with a value at least as high 0.279
+gap weekly - lock | spread: real 0.56; fair mean -0.72, 90% [-3.47  0.82], fair histories with a value at least as high 0.095
+gap weekly - lock | loss size: real 0.24; fair mean 0.07, 90% [-0.05  0.24], fair histories with a value at least as high 0.052
+gap weekly - lock | worst5: real -0.86; fair mean -0.22, 90% [-0.83  0.16], fair histories with a value at least as high 0.957
+gap weekly - lock | miss: real 0.17; fair mean -0.88, 90% [-3.53  0.5 ], fair histories with a value at least as high 0.112
+two weekly - lock | average: real 0.17; fair mean -0.05, 90% [-0.66  0.31], fair histories with a value at least as high 0.230
+two weekly - lock | spread: real 0.31; fair mean -0.85, 90% [-3.7   0.63], fair histories with a value at least as high 0.149
+two weekly - lock | loss size: real 0.01; fair mean 0.01, 90% [-0.07  0.16], fair histories with a value at least as high 0.337
+two weekly - lock | worst5: real -0.04; fair mean -0.00, 90% [-0.42  0.23], fair histories with a value at least as high 0.697
+two weekly - lock | miss: real -0.19; fair mean -1.06, 90% [-3.78  0.23], fair histories with a value at least as high 0.208
+two weekly, one day - lock | average: real 0.24; fair mean -0.05, 90% [-0.66  0.32], fair histories with a value at least as high 0.127
+two weekly, one day - lock | spread: real 0.55; fair mean -0.81, 90% [-3.65  0.69], fair histories with a value at least as high 0.079
+two weekly, one day - lock | loss size: real 0.02; fair mean 0.02, 90% [-0.06  0.18], fair histories with a value at least as high 0.366
+two weekly, one day - lock | worst5: real -0.07; fair mean -0.04, 90% [-0.5   0.22], fair histories with a value at least as high 0.679
+two weekly, one day - lock | miss: real 0.06; fair mean -1.01, 90% [-3.75  0.31], fair histories with a value at least as high 0.113
+two weekly - two once | average: real 0.09; fair mean -0.04, 90% [-0.39  0.23], fair histories with a value at least as high 0.235
+two weekly - two once | spread: real -0.05; fair mean -0.47, 90% [-2.1   0.54], fair histories with a value at least as high 0.314
+two weekly - two once | loss size: real -0.12; fair mean -0.17, 90% [-0.47 -0.02], fair histories with a value at least as high 0.462
+two weekly - two once | worst5: real 0.44; fair mean 0.61, 90% [0.08 1.56], fair histories with a value at least as high 0.533
+two weekly - two once | miss: real -0.01; fair mean -0.59, 90% [-2.15  0.37], fair histories with a value at least as high 0.176
+two weekly - gap weekly | average: real 0.04; fair mean -0.00, 90% [-0.13  0.11], fair histories with a value at least as high 0.316
+two weekly - gap weekly | spread: real -0.26; fair mean -0.13, 90% [-0.62  0.15], fair histories with a value at least as high 0.787
+two weekly - gap weekly | loss size: real -0.22; fair mean -0.06, 90% [-0.22  0.09], fair histories with a value at least as high 0.952
+two weekly - gap weekly | worst5: real 0.83; fair mean 0.22, 90% [-0.23  0.78], fair histories with a value at least as high 0.041
+two weekly - gap weekly | miss: real -0.36; fair mean -0.18, 90% [-0.61  0.08], fair histories with a value at least as high 0.865

@@ -1,0 +1,82 @@
+1. the same decision with other hedges, next close
+
+calm 72, TTF (72)
+                 downside  average  spread  fees  cash  below   low  high
+none                0.16     0.12    0.48  0.00  0.00      8  0.02  0.22
+full lock TTF       0.11     0.14    0.48  0.02  0.30     10  0.05  0.23
+half lock TTF       0.10     0.13    0.46  0.01  0.15      8  0.04  0.23
+gap once TTF        0.11     0.07    0.34  0.03  0.29     38  0.00  0.14
+gap weekly TTF      0.07     0.05    0.20  0.07  0.62     33  0.01  0.09
+two once TTF        0.12     0.07    0.32  0.03  0.33     34  0.02  0.13
+two weekly TTF      0.07     0.06    0.22  0.07  0.64     29  0.03  0.10
+
+crisis 22, TTF (22)
+                 downside  average  spread  fees  cash  below   low  high
+none                0.31     0.03    0.70  0.00  0.00      3 -0.08  0.15
+full lock TTF       0.06     0.04    0.29  0.02  0.95      3 -0.02  0.12
+half lock TTF       0.10     0.04    0.30  0.01  0.48      2 -0.02  0.12
+gap once TTF        0.64     0.44    1.71  0.04  1.31     11 -0.37  1.26
+gap weekly TTF      0.68     0.92    1.92  0.07  1.42      8 -0.20  2.05
+two once TTF        0.42     0.58    1.49  0.04  1.51      9  0.16  0.99
+two weekly TTF      0.19     1.02    1.25  0.07  1.24      4  0.40  1.65
+
+45 later cargoes, European LNG price (45)
+                 downside  average  spread  fees  cash  below   low  high
+none                0.65    -0.08    0.71  0.00  0.00     14 -0.29  0.09
+full lock TTF       0.75    -0.22    0.75  0.05  0.66     20 -0.43 -0.04
+half lock TTF       0.68    -0.15    0.69  0.02  0.33     18 -0.35  0.01
+gap once TTF        0.69    -0.17    0.69  0.04  0.40     30 -0.37 -0.03
+gap weekly TTF      0.69    -0.20    0.67  0.07  0.47     33 -0.40 -0.06
+two once TTF        0.54    -0.10    0.57  0.04  0.41     25 -0.24  0.02
+two weekly TTF      0.57    -0.16    0.56  0.08  0.51     31 -0.31 -0.04
+full lock LNG       0.11     0.00    0.21  0.05  0.52     15 -0.06  0.08
+half lock LNG       0.35    -0.04    0.41  0.02  0.26     15 -0.15  0.06
+gap once LNG        0.28    -0.04    0.33  0.04  0.32     29 -0.13  0.03
+gap weekly LNG      0.30    -0.06    0.32  0.07  0.39     29 -0.14  0.01
+two once LNG        0.16     0.03    0.29  0.04  0.34     26 -0.05  0.11
+two weekly LNG      0.17    -0.01    0.23  0.08  0.42     25 -0.07  0.06
+
+without May 2023 (44)
+                 downside  average  spread  fees  cash  below   low  high
+none                0.27     0.01    0.40  0.00  0.00     13 -0.10  0.11
+full lock TTF       0.30    -0.12    0.33  0.05  0.63     19 -0.24  0.00
+half lock TTF       0.22    -0.05    0.28  0.02  0.31     17 -0.14  0.04
+gap once TTF        0.21    -0.07    0.24  0.04  0.38     29 -0.15  0.00
+gap weekly TTF      0.21    -0.10    0.20  0.07  0.45     32 -0.16 -0.04
+two once TTF        0.22    -0.03    0.30  0.04  0.40     24 -0.12  0.06
+two weekly TTF      0.21    -0.08    0.21  0.08  0.50     30 -0.15 -0.02
+full lock LNG       0.11     0.01    0.21  0.05  0.52     14 -0.05  0.09
+half lock LNG       0.15     0.01    0.25  0.02  0.26     14 -0.06  0.09
+gap once LNG        0.13    -0.01    0.21  0.04  0.32     28 -0.06  0.05
+gap weekly LNG      0.12    -0.02    0.17  0.07  0.39     28 -0.06  0.02
+two once LNG        0.13     0.04    0.28  0.04  0.34     25 -0.04  0.13
+two weekly LNG      0.11     0.01    0.19  0.08  0.43     24 -0.04  0.08
+
+2. other assumptions, average N of the main strategy
+  main              {'calm': '+0.06 (72)', 'crisis': '+1.02 (22)', 'LNG': '-0.01 (45)'}
+  same close        {'calm': '+0.10 (72)', 'crisis': '+1.23 (22)', 'LNG': '+0.06 (45)'}
+  two days later    {'calm': '+0.06 (72)', 'crisis': '+0.99 (22)', 'LNG': '-0.02 (45)'}
+  one month         {'calm': '+0.04 (74)', 'crisis': '+0.38 (20)', 'LNG': '-0.02 (47)'}
+  two months        {'calm': '+0.07 (73)', 'crisis': '+0.84 (21)', 'LNG': '-0.00 (46)'}
+  six months        {'calm': '+0.06 (69)', 'crisis': '+1.82 (25)', 'LNG': '+0.05 (42)'}
+  Panama            {'calm': '+0.05 (72)', 'crisis': '+1.04 (22)', 'LNG': '+nan (0)'}
+  shipping 0.60     {'calm': '+0.06 (72)', 'crisis': '+1.19 (22)', 'LNG': '-0.02 (45)'}
+  shipping 2.00     {'calm': '+0.06 (72)', 'crisis': '+0.84 (22)', 'LNG': '+0.04 (45)'}
+  shipping 3.00     {'calm': '+0.05 (72)', 'crisis': '+0.66 (22)', 'LNG': '+0.04 (45)'}
+  fee 0.01          {'calm': '+0.11 (72)', 'crisis': '+1.06 (22)', 'LNG': '+0.04 (45)'}
+  fee 0.05          {'calm': '-0.01 (72)', 'crisis': '+0.95 (22)', 'LNG': '-0.09 (45)'}
+  fee 0.10          {'calm': '-0.15 (72)', 'crisis': '+0.81 (22)', 'LNG': '-0.25 (45)'}
+  half-year window  {'calm': '+0.06 (72)', 'crisis': '+1.06 (22)', 'LNG': '-0.02 (45)'}
+  gap model         {'calm': '+0.05 (72)', 'crisis': '+0.92 (22)', 'LNG': '-0.06 (45)'}
+
+3. invented markets, 45 cargoes, 2,000 histories
+  model right {'W': 0.287, 'true': 0.287, 'unhedged': 0.294, 'N': 0.209, 'spread': 0.396, 'wait_spread': 1.323, 'se': 0.001, 'avg45': 0.045}
+  true volatility 30% lower {'W': 0.287, 'true': 0.16, 'unhedged': 0.164, 'N': 0.091, 'spread': 0.266, 'wait_spread': 0.953, 'se': 0.001, 'avg45': 0.036}
+  mismatched contract {'W': 0.287, 'true': 0.287, 'unhedged': 0.294, 'N': 0.208, 'spread': 0.639, 'wait_spread': 1.323, 'se': 0.003, 'avg45': 0.137}
+  Asia drifts up 30% a year {'W': 0.287, 'true': 0.287, 'unhedged': 0.97, 'N': 0.215, 'spread': 0.402, 'wait_spread': 1.729, 'se': 0.001, 'avg45': 0.044}
+
+4. could a trader tell in advance? $1 rule
+  calm: rule on 24 N +0.12 W 0.41; off 48 N +0.04 W 0.08
+  crisis: rule on 14 N +1.36 W 1.30; off 8 N +0.42 W 0.38
+  LNG: rule on 18 N +0.01 W 0.58; off 27 N -0.02 W 0.09
+  funding the worst running loss for three months at 6%: {'calm': np.float64(0.0045), 'crisis': np.float64(0.0146), 'LNG': np.float64(0.0044)}

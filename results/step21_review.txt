@@ -1,0 +1,41 @@
+1. five weekly schedules
+  lag 0 two weekly - lock: [0.306 0.285 0.233 0.176 0.198] average 0.239
+  lag 0 gap weekly - once: [0.232 0.175 0.096 0.077 0.123] average 0.141
+  lag 1 two weekly - lock: [0.239 0.187 0.13  0.128 0.172] average 0.171
+  lag 1 gap weekly - once: [0.179 0.101 0.026 0.058 0.11 ] average 0.095
+
+2. crisis cargoes at the European LNG price (ACER monthly discount, hedge told of it; it can trade only TTF)
+  largest monthly discount 17.8 $/MMBtu
+  hedge told: this month's average
+  shipping 1.2, lag 0: none -0.04, lock 1.21, weekly 3.08; weekly - lock +1.87, better on 8 of 12, worst -5.1, best 10.3; worst weekly result -3.1, worst lock -12.7
+  shipping 1.2, lag 1: none -0.04, lock 1.22, weekly 2.31; weekly - lock +1.09, better on 7 of 12, worst -7.4, best 8.5; worst weekly result -3.1, worst lock -10.6
+  shipping 3.62, lag 0: none -0.11, lock 0.10, weekly 2.36; weekly - lock +2.26, better on 9 of 12, worst -2.1, best 8.9; worst weekly result -2.1, worst lock -1.9
+  shipping 3.62, lag 1: none -0.11, lock 0.08, weekly 1.60; weekly - lock +1.52, better on 8 of 12, worst -2.5, best 5.5; worst weekly result -2.5, worst lock -2.1
+  hedge told: last completed month
+  shipping 1.2, lag 0: none -0.04, lock 0.25, weekly 1.62; weekly - lock +1.37, better on 8 of 12, worst -7.7, best 6.1; worst weekly result -7.2, worst lock -13.3
+  shipping 1.2, lag 1: none -0.04, lock 0.26, weekly 1.41; weekly - lock +1.15, better on 8 of 12, worst -9.2, best 5.5; worst weekly result -5.8, worst lock -10.8
+  shipping 3.62, lag 0: none -0.11, lock 1.22, weekly 0.99; weekly - lock -0.23, better on 8 of 12, worst -9.7, best 6.4; worst weekly result -5.6, worst lock -4.4
+  shipping 3.62, lag 1: none -0.11, lock 1.09, weekly 0.69; weekly - lock -0.40, better on 7 of 12, worst -10.5, best 5.2; worst weekly result -4.5, worst lock -4.4
+  hedge told: nothing
+  shipping 1.2, lag 0: none -0.04, lock -0.04, weekly 1.75; weekly - lock +1.79, better on 10 of 12, worst -0.6, best 4.5; worst weekly result -3.1, worst lock -6.8
+  shipping 1.2, lag 1: none -0.04, lock -0.04, weekly 1.49; weekly - lock +1.52, better on 10 of 12, worst -0.9, best 4.3; worst weekly result -3.8, worst lock -6.8
+  shipping 3.62, lag 0: none -0.11, lock -0.11, weekly 0.97; weekly - lock +1.09, better on 10 of 12, worst -0.5, best 3.1; worst weekly result -1.3, worst lock -4.4
+  shipping 3.62, lag 1: none -0.11, lock -0.11, weekly 0.73; weekly - lock +0.84, better on 11 of 12, worst -0.7, best 2.5; worst weekly result -1.9, worst lock -4.4
+
+3. sliding scale: share = N((gap - shipping) / (width x TTF)), weekly
+  lag 0: lock 0.126, model 0.366, worst five -0.23
+    width 10%: average 0.336, worst five -0.19; model - scale +0.030 [-0.07  0.12], outside the twelve crisis cargoes +0.027
+    width 20%: average 0.352, worst five -1.10; model - scale +0.014 [-0.16  0.17], outside the twelve crisis cargoes +0.077
+    width 30%: average 0.278, worst five -1.91; model - scale +0.088 [-0.1   0.29], outside the twelve crisis cargoes +0.112
+    width 40%: average 0.217, worst five -2.50; model - scale +0.149 [-0.05  0.39], outside the twelve crisis cargoes +0.135
+  lag 1: lock 0.115, model 0.286, worst five -0.38
+    width 10%: average 0.270, worst five -0.33; model - scale +0.016 [-0.06  0.09], outside the twelve crisis cargoes +0.008
+    width 20%: average 0.300, worst five -0.99; model - scale -0.014 [-0.17  0.13], outside the twelve crisis cargoes +0.041
+    width 30%: average 0.245, worst five -1.74; model - scale +0.042 [-0.13  0.22], outside the twelve crisis cargoes +0.072
+    width 40%: average 0.197, worst five -2.30; model - scale +0.090 [-0.1  0.3], outside the twelve crisis cargoes +0.094
+
+4. earlier cargoes
+  lag 0: 12 cargoes 2018-04 to 2019-03; none -0.15, lock 0.28, gap once 0.16, gap weekly 0.07, gap weekly, one day 0.05, two once 0.15, two weekly 0.07, two weekly, one day 0.06; rule picks weekly on 2, rule average 0.29; without the largest difference: lock 0.06, two weekly 0.06
+  lag 1: 12 cargoes 2018-04 to 2019-03; none -0.15, lock 0.25, gap once 0.13, gap weekly 0.03, gap weekly, one day 0.02, two once 0.12, two weekly 0.04, two weekly, one day 0.02; rule picks weekly on 2, rule average 0.25; without the largest difference: lock 0.03, two weekly 0.02
+
+5. three-month moves against monthly moves: ratio 0.69; fair median 0.85, fair at or below 0.335

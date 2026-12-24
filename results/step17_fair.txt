@@ -1,0 +1,8 @@
+lag 0
+  rule on: 38 cargoes, real gain 0.64, fair mean -0.07, fair at least as high 0.057; share better real 0.84, fair mean 0.70, at least as high 0.070
+  rule on, outside crisis: 25 cargoes, real gain 0.09, fair mean -0.06, fair at least as high 0.282; share better real 0.80, fair mean 0.68, at least as high 0.193
+  rule off: 56 cargoes, real gain -0.03, fair mean -0.05, fair at least as high 0.564; share better real 0.54, fair mean 0.67, at least as high 0.970
+lag 1
+  rule on: 38 cargoes, real gain 0.54, fair mean -0.06, fair at least as high 0.117; share better real 0.82, fair mean 0.68, at least as high 0.096
+  rule on, outside crisis: 25 cargoes, real gain 0.08, fair mean -0.06, fair at least as high 0.312; share better real 0.76, fair mean 0.67, at least as high 0.261
+  rule off: 56 cargoes, real gain -0.08, fair mean -0.05, fair at least as high 0.671; share better real 0.43, fair mean 0.63, at least as high 0.995
