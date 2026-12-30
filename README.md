@@ -1,12 +1,12 @@
-# Hedging a Cargo That Hasn't Picked a Continent: The Europe–Asia Real Option in US LNG
+# How Much Does LNG Flexibility Really Pay? Hedging the Europe–Asia Destination Option
 
-A US LNG cargo can be sold in Europe or Asia, and its owner can decide late. This project asks what keeping that choice open earned after hedging and trading costs. For each cargo it compares waiting, with the choice hedged in futures, against committing to the better region three months ahead. It covers 94 monthly cargoes delivered from April 2019 to January 2027, and the last 45 of those months again at a European LNG price.
+A US LNG cargo can be sold in Europe or Asia, and its owner can decide late. This project asks how much of that choice's value a trader could have kept after hedging and trading costs. For each cargo it compares waiting, with the choice hedged in futures, against committing to the better region three months ahead. It covers 94 monthly cargoes delivered from April 2019 to January 2027, and the last 45 of those months again at a European LNG price.
 
 ![Model value and actual result of waiting](report/sources.png)
 
 **What it finds**
 
-- Waiting earned $1.02 per MMBtu on the 22 cargoes hedged during the gas crisis, $0.06 on the other 72, and nothing on the 45 later cargoes.
+- Waiting earned $1.02 per MMBtu on the 22 cargoes hedged during the gas crisis, $0.06 on the other 72, and lost $0.01 on the 45 later cargoes.
 - Almost all of the crisis gain came from the futures hedge, because the cargoes rarely changed region. About half of it came from simply holding the first day's position, so the result depended on which way prices moved.
 - Outside the crisis, waiting earned far less than the option model's value. Trading fees took about half of the difference there. On the later cargoes, prices moved less than the past year had suggested.
 - Hedging with a European LNG future instead of TTF lowered downside for all six hedges tested, partly because the cargo is assumed to sell at that contract's price. Hedge size, trading frequency, and model mattered less reliably.
