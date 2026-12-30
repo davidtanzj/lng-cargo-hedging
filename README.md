@@ -1,17 +1,18 @@
-# How Much Does LNG Flexibility Really Pay? Hedging the Europe–Asia Destination Option
+# Hedging a Cargo That Can Still Switch: US LNG and the Europe–Asia Real Option
 
-A US LNG cargo can be sold in Europe or Asia, and its owner can decide late. This project asks how much of that choice's value a trader could have kept after hedging and trading costs. For each cargo it compares waiting, with the choice hedged in futures, against committing to the better region three months ahead. It covers 94 monthly cargoes delivered from April 2019 to January 2027, and the last 45 of those months again at a European LNG price.
+A US LNG cargo that can still go to Europe or Asia is harder to hedge than one with a fixed buyer, because the trader doesn't know which price it will earn. This project tests a common trading rule, rolling intrinsic, which hedges Asia only once Asia pays enough to switch, against two option formulas that hedge part of the cargo earlier: Bachelier's, which moves the gap between the two prices in dollars, and Kirk's, which moves each price by its own percentage. It covers 94 monthly cargoes delivered from April 2019 to January 2027, and the last 45 of those months again at a European LNG price. Each rule is measured against committing to the better market on day one, after fees.
 
-![Model value and actual result of waiting](report/sources.png)
+![Average result under the main strategy, after fees](report/sources.png)
 
 **What it finds**
 
-- Outside the crisis, a trader kept about a third of the model's value. Waiting and hedging earned $0.06 per MMBtu on those 72 cargoes against a model value of $0.19, and would have lost money at twice the assumed fee. The last 45 delivery months, repriced at European LNG, lost $0.01 against a model value of $0.29.
-- It paid far more in the crisis, but much of that was direction. Waiting earned $1.02 on the 22 cargoes hedged during the gas crisis, almost all of it from futures. Holding the first day's position alone made $0.58, so over half of the gain came from prices moving the right way.
-- A change of region was worth a lot when it happened. The better region changed for 22 of the 94 cargoes, 20 of them outside the crisis, and the new region typically paid about $1.4 million a cargo more among those 22, before hedging and fees.
-- The hedging contract mattered more reliably than the model. On the 45 repriced cargoes, replacing TTF with a European LNG contract lowered downside for all six hedges tested, partly because the cargo is assumed to sell at that contract's price. Hedge size, trading frequency, and model mattered less reliably.
+- In normal markets the smarter hedge didn't help. On the 72 cargoes outside the crisis, Kirk earned $0.04 per MMBtu less than rolling intrinsic and Bachelier $0.05 less. Their losses were a little smaller, but that difference could be chance.
+- On the last 45 delivery months, repriced at European LNG, Kirk and rolling intrinsic tied to the nearest cent.
+- In the crisis Kirk earned $0.95 per MMBtu more than rolling intrinsic, about $3.5 million a cargo. This is one crisis, its dates were set after seeing the first results, and it is priced on TTF, which was far above the price of delivered LNG at the time. Random price histories give a lead this large about 1% of the time, so it needed an unusual path.
+- The lead came from cargoes the simple rule never hedged. Asia never paid enough for rolling intrinsic to trade on 16 of the 22 crisis cargoes, and those 16 account for all of Kirk's lead.
+- The smarter hedges also had larger losses in the crisis, although the ranges just include zero.
 
-These are backtest results for one stated strategy, and the crisis is a single episode priced on TTF, which was far above the price of delivered LNG at the time. The [report](report/LNG_CargoHedging_Report.pdf) gives the ranges, the checks, and the limits.
+These are backtest results for one stated strategy. The [report](report/LNG_CargoHedging_Report.pdf) gives the ranges, the checks, and the limits.
 
 ## Contents
 
