@@ -6,10 +6,10 @@ A US LNG cargo can be sold in Europe or Asia, and its owner can decide late. Thi
 
 **What it finds**
 
-- Waiting earned $1.02 per MMBtu on the 22 cargoes hedged during the gas crisis, $0.06 on the other 72, and lost $0.01 on the 45 later cargoes.
-- Almost all of the crisis gain came from the futures hedge, because the cargoes rarely changed region. About half of it came from simply holding the first day's position, so the result depended on which way prices moved.
-- Outside the crisis, waiting earned far less than the option model's value. Trading fees took about half of the difference there. On the later cargoes, prices moved less than the past year had suggested.
-- Hedging with a European LNG future instead of TTF lowered downside for all six hedges tested, partly because the cargo is assumed to sell at that contract's price. Hedge size, trading frequency, and model mattered less reliably.
+- Outside the crisis, a trader kept about a third of the model's value. Waiting and hedging earned $0.06 per MMBtu on those 72 cargoes against a model value of $0.19, and would have lost money at twice the assumed fee. The last 45 delivery months, repriced at European LNG, lost $0.01 against a model value of $0.29.
+- It paid far more in the crisis, but much of that was direction. Waiting earned $1.02 on the 22 cargoes hedged during the gas crisis, almost all of it from futures. Holding the first day's position alone made $0.58, so over half of the gain came from prices moving the right way.
+- A change of region was worth a lot when it happened. The better region changed for 22 of the 94 cargoes, 20 of them outside the crisis, and the new region typically paid about $1.4 million a cargo more among those 22, before hedging and fees.
+- The hedging contract mattered more reliably than the model. On the 45 repriced cargoes, replacing TTF with a European LNG contract lowered downside for all six hedges tested, partly because the cargo is assumed to sell at that contract's price. Hedge size, trading frequency, and model mattered less reliably.
 
 These are backtest results for one stated strategy, and the crisis is a single episode priced on TTF, which was far above the price of delivered LNG at the time. The [report](report/LNG_CargoHedging_Report.pdf) gives the ranges, the checks, and the limits.
 
