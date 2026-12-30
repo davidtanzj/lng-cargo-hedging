@@ -60,6 +60,13 @@ for (m in 0:93) {
   rows[[m+1]] <- data.frame(cargo = E, none = base, lock = one("lock", 0, 0), gap_once = one("gap", 0, 0), gap_weekly = weekly("gap", 0), gap_one_day = one("gap", 5, 0),
     two_once = one("two", 0, 0), two_weekly = weekly("two", 0), two_one_day = one("two", 5, 0), gap_once_next = one("gap", 0, 1), gap_weekly_next = weekly("gap", 1), two_weekly_next = weekly("two", 1),
     gap_one_day_next = one("gap", 5, 1), two_one_day_next = one("two", 5, 1), lock_next = one("lock", 0, 1))
+  # rolling intrinsic: all of the cargo to Asia or back once the gap passes shipping by the fee for both legs in and out
+  roll <- function(start) { a <- 0; pnl <- 0
+    for (q in 1:(L-1)) { s <- q - 1
+      if (s == 1 || (s > 1 && (s-1) %% 5 == start)) { h <- j[s] - k[s] - ship; x <- if (h > 4*fee) 1 else if (h < -4*fee) 0 else a; pnl <- pnl - 2*fee*abs(x - a); a <- x }
+      pnl <- pnl - a*(j[q+1]-j[q]) + a*(k[q+1]-k[q]) }
+    base + pnl - 2*fee*a }
+  rows[[m+1]]$rolling_next <- mean(sapply(0:4, roll))
   z <- unname(j - k); whole <- whole + (z[L] - z[1])^2
   small <- small + mean(sapply(0:4, function(o) { at <- unique(c(1, seq(o + 1, L - 1, by = 5), L)); sum(diff(z[at])^2) }))
 }

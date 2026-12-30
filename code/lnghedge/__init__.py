@@ -1,1 +1,1 @@
-"""Hedging a Cargo That Hasn't Picked a Continent: The Europe–Asia Real Option in US LNG."""
+"""Hedging a Cargo That Can Still Switch: US LNG and the Europe–Asia Real Option."""

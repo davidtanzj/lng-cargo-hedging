@@ -38,6 +38,7 @@ python run_step3.py
 python run_step4.py
 python run_step5.py
 python run_step24_waiting.py
+python run_step38_rolling_intrinsic.py
 Rscript ../R/recheck.R ../data/clean/prices_by_delivery.csv ../data/clean/recheck.csv
 ```
 

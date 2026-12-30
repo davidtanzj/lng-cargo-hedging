@@ -1,0 +1,32 @@
+Kirk's average position (Asia sold, Europe bought): {'calm': array([0.31, 0.29]), 'crisis': array([0.33, 0.3 ]), 'LNG': array([0.44, 0.42]), '94': array([0.31, 0.29])}
+largest gap in any cargo's sum: 2.9e-15
+
+crisis: futures 1.06 = first day +0.58 (gap +0.41, level +0.17) + later +0.48 (gap +0.69, level -0.21); P +0.03
+  day1: 90% [0.12 1.03], above zero 14 of 22, median +0.45, best three give +0.55, without them +0.04
+  later: 90% [0.09 0.91], above zero 16 of 22, median +0.40, best three give +0.30, without them +0.21
+  gap fell on 13, mean move -0.07; first-day share 0.00 to 0.95
+  sum of squared weekly moves 117.7, squared total move 36.9; total smaller on 17; ex largest 108.8 / 28.6
+  later part against back-and-forth: rank +0.32 (gap part +0.67); against volatility alone (sumsq): +0.15; against size of total move -0.13
+  later part where total move smaller +0.54, larger +0.27
+  day-one vol kept, same close: result 1.19, model value 0.97 + half-gamma +0.45 = 1.42; correlation of result with theory +0.92, of (result - W) with vol term +0.90; vol term range [-0.32  1.25], above zero 14
+
+calm: futures 0.02 = first day -0.01 (gap -0.02, level +0.01) + later +0.03 (gap +0.03, level +0.00); P +0.12
+  day1: 90% [-0.1   0.07], above zero 30 of 72, median -0.01, best three give +0.04, without them -0.06
+  later: 90% [-0.01  0.08], above zero 40 of 72, median +0.01, best three give +0.03, without them -0.00
+  gap fell on 29, mean move +0.18; first-day share 0.00 to 0.75
+  sum of squared weekly moves 1.2, squared total move 0.6; total smaller on 62; ex largest 1.1 / 0.4
+  later part against back-and-forth: rank +0.44 (gap part +0.53); against volatility alone (sumsq): +0.11; against size of total move -0.20
+  later part where total move smaller +0.08, larger -0.27
+  day-one vol kept, same close: result 0.18, model value 0.19 + half-gamma -0.03 = 0.16; correlation of result with theory +0.86, of (result - W) with vol term +0.88; vol term range [-0.1   0.03], above zero 23
+
+LNG: futures 0.16 = first day +0.15 (gap +0.09, level +0.06) + later +0.01 (gap +0.02, level -0.01); P -0.08
+  day1: 90% [-0.01  0.34], above zero 25 of 45, median +0.01, best three give +0.13, without them +0.02
+  later: 90% [-0.03  0.04], above zero 27 of 45, median +0.01, best three give +0.02, without them -0.01
+  gap fell on 20, mean move -0.06; first-day share 0.00 to 0.90
+  sum of squared weekly moves 1.1, squared total move 0.7; total smaller on 35; ex largest 0.9 / 0.4
+  later part against back-and-forth: rank +0.44 (gap part +0.55); against volatility alone (sumsq): -0.06; against size of total move -0.54
+  later part where total move smaller +0.04, larger -0.11
+  day-one vol kept, same close: result 0.15, model value 0.29 + half-gamma -0.14 = 0.14; correlation of result with theory +0.94, of (result - W) with vol term +0.98; vol term range [-0.24 -0.05], above zero 7
+fair, 1 days together: real 0.58 0.48; first day as high 27%, later as high 28%, means -0.00 +0.02
+fair, 5 days together: real 0.58 0.48; first day as high 27%, later as high 24%, means +0.10 +0.02
+fair, 21 days together: real 0.58 0.48; first day as high 22%, later as high 43%, means +0.14 +0.40

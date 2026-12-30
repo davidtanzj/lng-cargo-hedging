@@ -1,0 +1,19 @@
+1 real history matches: True True
+  crisis: real +0.952, fair mean -0.016 median +0.032 90% [-0.93  0.72]; as high 1.0%, as low 99.0%
+  outside: real -0.036, fair mean -0.016 median -0.014 90% [-0.08  0.04]; as high 71.1%, as low 28.9%
+5 real history matches: True True
+  crisis: real +0.952, fair mean +0.013 median +0.049 90% [-0.76  0.66]; as high 0.8%, as low 99.2%
+  outside: real -0.036, fair mean -0.016 median -0.015 90% [-0.07  0.03]; as high 74.6%, as low 25.4%
+no-trade cargoes 16 Kirk there 1.34 share of lead 1.02
+rule on 38 crisis 14 check Kirk True
+all rule minus rolling +0.20 [+0.02, +0.45] | rule(lock) minus lock +0.22 [+0.04, +0.46]
+calm rule minus rolling +0.01 [-0.01, +0.03] | rule(lock) minus lock +0.02 [-0.01, +0.05]
+crisis rule minus rolling +0.84 [+0.21, +1.49] | rule(lock) minus lock +0.86 [+0.25, +1.50]
+         Kirk         rolling       
+         mean     sum    mean    sum
+group                               
+calm    0.062   4.483   0.098  7.041
+crisis  1.019  22.419   0.067  1.480
+calm picks 24 {'rolling': 0.098, 'Kirk': 0.062, 'rule': 0.105} | rule-rolling +0.01 [-0.01, +0.03] | rule-Kirk +0.04 [+0.01, +0.07] | lead on/off 0.023 -0.065 | downside {'rolling': np.float64(0.11), 'Kirk': np.float64(0.07), 'rule': np.float64(0.05)}
+crisis picks 14 {'rolling': 0.067, 'Kirk': 1.019, 'rule': 0.91} | rule-rolling +0.84 [+0.21, +1.49] | rule-Kirk -0.11 [-0.20, -0.02] | lead on/off 1.325 0.299 | downside {'rolling': np.float64(0.06), 'Kirk': np.float64(0.19), 'rule': np.float64(0.19)}
+LNG picks 18 {'rolling': -0.001, 'Kirk': -0.006, 'rule': 0.029} | rule-rolling +0.03 [-0.02, +0.09] | rule-Kirk +0.03 [+0.01, +0.07] | lead on/off 0.075 -0.057 | downside {'rolling': np.float64(0.12), 'Kirk': np.float64(0.17), 'rule': np.float64(0.15)}
