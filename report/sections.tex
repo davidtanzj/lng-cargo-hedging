@@ -54,7 +54,7 @@ The project uses Bachelier and Kirk to hedge each cargo with futures on the two 
   \item \textbf{What to watch is how close the markets are and how far the gap usually swings.} A rule based on those two picked 38 cargoes for Kirk, where its lead averaged \$0.50, and 56 for rolling intrinsic, where the two were level. I wrote it after seeing the main results, 14 crisis cargoes supply almost all of its gain, and it earned about the same overall as always using Kirk.
 \end{itemize}
 
-Sections~\ref{sec:background} to~\ref{sec:measure} cover the market, the data, and the measure, and Section~\ref{sec:hedges} the hedges. Section~\ref{sec:compare} compares simple with smart and asks how to choose between them. Section~\ref{sec:results} looks at where Kirk's result came from, Section~\ref{sec:fail} at the crisis on LNG prices, and Section~\ref{sec:checks} at the assumptions.
+Sections~\ref{sec:background} to~\ref{sec:measure} cover the market, the data, and the measure, and Section~\ref{sec:hedges} the hedges. Section~\ref{sec:compare} compares simple with smart, and asks how to choose between them and which smart hedge to use. Section~\ref{sec:results} looks at where Kirk's result came from, Section~\ref{sec:fail} at the crisis on LNG prices, and Section~\ref{sec:checks} at the assumptions.
 
 \section{Background and related work}\label{sec:background}
 \subsection{Two markets joined by ships}
@@ -260,8 +260,29 @@ On the 94 cargoes the rule picks Kirk for 38, where Kirk's lead over rolling int
 
 The support is weaker than that sounds. I wrote the rule after seeing the main results, although the \$1 comes from the simulation and wasn't fitted to these cargoes. Of the 38 cargoes, 14 are from the crisis and supply almost all of the gain. On the other 24 Kirk's lead was only \$0.02. Overall the rule earned about the same as always using Kirk (Table~\ref{tab:rule}), a little more outside the crisis and a little less in it. On the later cargoes, repriced at European LNG, it earned \$0.03 more than always using rolling intrinsic, which could be chance \rng{$-$\$0.02}{\$0.09}. The rule is a guide to what to watch, and it needs testing on cargoes it hasn't seen.
 
+\subsection{Which smart hedge}\label{sec:which}
+Choosing a smarter hedge leaves a second choice, between smarter hedges. I compared Kirk and Bachelier directly and added a third, a pull-back hedge, which expects an unusually wide gap to close partly before the deadline. It estimates the usual gap and the speed of the return from the past year of prices, using only what was known on the day. It usually holds a smaller position than the other two. I fixed its rules before running it, although I already knew that the gap in these data tends to reverse.
+
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\linewidth}{Lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Outside the crisis (72)} & \multicolumn{2}{c}{Crisis (22)} & \multicolumn{2}{c}{Later cargoes (45)} \\
+Hedge & Average & Downside & Average & Downside & Average & Downside \\
+\midrule
+Kirk & 0.06 & 0.07 & 1.02 & 0.19 & $-0.01$ & 0.17 \\
+Bachelier & 0.05 & 0.07 & 0.92 & 0.68 & $-0.06$ & 0.30 \\
+Pull-back & 0.06 & 0.08 & 0.36 & 0.03 & $-0.10$ & 0.61 \\
+\bottomrule
+\end{tabularx}
+\caption{Three smarter hedges, adjusted weekly, dollars per MMBtu after fees. The first two groups are priced at TTF and the later cargoes at European LNG. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:which}
+\end{table}
+
+Outside the crisis the choice hardly matters (Table~\ref{tab:which}). In the crisis Kirk and Bachelier earned about the same, but Bachelier had larger losses. Those came almost entirely from three overlapping cargoes delivered from February to April 2023, and without them the two downsides are \$0.05 and \$0.07. Most of the difference comes from Kirk selling slightly more JKM than it buys TTF, which gained as both prices fell. The same tilt would have lost money if prices had risen. The pull-back hedge had the smallest losses in the crisis, but it earned \$0.66 less than Kirk \rng{\$0.16}{\$1.12}. On the later cargoes it had the largest losses, mostly from one cargo delivered in May 2023.
+
+Past results didn't help to choose. Picking whichever of the three had earned most over the last 12 finished cargoes averaged \$0.15 over the 94, against \$0.29 for always using Kirk, and it fell behind in the crisis, when the choice mattered most. I would start with Kirk, because neither alternative reliably beat it and its position adjusts to the level of prices. That is a starting point and not proof that Kirk is best. A desk that cares most about avoiding losses might prefer the pull-back hedge in a crisis, but it would have given up about two thirds of the profit.
+
 \subsection{All seven hedges}
-Rolling intrinsic and the two weekly models aren't the only choices. Table~\ref{tab:hedges} gives the comparison with committing for each hedge, on the cargoes priced at TTF.
+The main comparison covers seven hedges, without the pull-back hedge. Table~\ref{tab:hedges} gives the comparison with committing for each hedge, on the cargoes priced at TTF.
 
 \begin{table}[htbp]\centering\small
 \setlength{\tabcolsep}{4.5pt}
@@ -283,7 +304,7 @@ Kirk, weekly & 0.06 & 0.07 & 0.22 & 0.64 & 1.02 & 0.19 & 1.25 & 1.24 \\
 \caption{Extra result of waiting under each hedge, Europe at TTF, dollars per MMBtu. Cash is the root mean square of each cargo's worst running futures loss. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:hedges}
 \end{table}
 
-Rolling intrinsic did little better than a lock set once and left alone. It earned \$0.04 less outside the crisis, where the difference could be chance, and \$0.02 more in it. The one-time lock traded on only four of the 22 crisis cargoes, because Asia offered the others no profit to fix on day one. Outside the crisis, the two weekly option hedges had the smallest downside and the smallest spread, while the one-time lock had the highest average and needed half the cash. The gap model (Bachelier) was the poorest choice in the crisis. It works in dollars, so when volatility reached about \$27 a year it kept hedging cargoes that were far from switching, and it lost when Europe's premium closed.
+Rolling intrinsic did little better than a lock set once and left alone. It earned \$0.04 less outside the crisis, where the difference could be chance, and \$0.02 more in it. The one-time lock traded on only four of the 22 crisis cargoes, because Asia offered the others no profit to fix on day one. Outside the crisis, the two weekly option hedges had the smallest downside and the smallest spread, while the one-time lock had the highest average and needed half the cash. The weekly gap model (Bachelier) had the largest downside in the crisis. It works in dollars, so when volatility reached about \$27 a year it held larger positions than Kirk on cargoes that were far from switching, and it lost when Europe's premium closed. That explains the smaller part of its extra losses, and Kirk's slightly larger JKM sale explains the rest (Section~\ref{sec:which}).
 
 \section{Where Kirk's result came from}\label{sec:results}
 \subsection{Three very different answers}
@@ -434,7 +455,7 @@ Average earnings came close to the model's value only in the crisis, and there p
 \subsection{Limitations}
 $N$ is the backtested result of one strategy, and nobody is known to have earned it. The positions follow the option's sensitivities, but over half of the crisis futures gain needed prices to move the right way after day one. History offers one crisis and one calmer period, so the report can describe what waiting earned but can't forecast it.
 
-The question and the main measure changed during the work. The study began as a comparison of hedges on average profit, and the one test fixed before any result was seen compared the gap model adjusted weekly with the same model set once. It gave a gain of \$0.23 \rng{\$0.04}{\$0.49} at the signal's own close on the single weekly schedule fixed in advance. That schedule turned out to be the luckiest of five. With a fifth of the cargo on each, the gain is \$0.14, or \$0.09 a day late, and 19\% and 28\% of fair histories do as well. The split into switching, futures, and fees, the crisis dates, the downside measure, the five-day coin tosses, the volatility check, the \$1 rule, the ACER prices, the comparison with rolling intrinsic, and the random histories behind it were all chosen later.
+The question and the main measure changed during the work. The study began as a comparison of hedges on average profit, and the one test fixed before any result was seen compared the gap model adjusted weekly with the same model set once. It gave a gain of \$0.23 \rng{\$0.04}{\$0.49} at the signal's own close on the single weekly schedule fixed in advance. That schedule turned out to be the luckiest of five. With a fifth of the cargo on each, the gain is \$0.14, or \$0.09 a day late, and 19\% and 28\% of fair histories do as well. The split into switching, futures, and fees, the crisis dates, the downside measure, the five-day coin tosses, the volatility check, the \$1 rule, the ACER prices, the comparison with rolling intrinsic, the random histories behind it, and the comparison of smarter hedges were all chosen later.
 
 JKM prices come from a thinly traded contract, and no implied volatility was available. There is no European LNG futures price before December 2022, so the worst months are covered only by TTF, monthly averages, and a scenario. The cargoes are hypothetical and ignore terminal slots, partial cargoes, cancellation, and loading delays, all of which would limit the freedom to switch.
 
