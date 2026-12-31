@@ -1,0 +1,23 @@
+TTF, main: cost $0.13m [-0.01  0.27], gain $3.48m [1.13 5.95]; break-even 3.6% (1 in 28), range 0.0% to 12.1%; no cost in 6% of samples, no gain in 0.0%
+  without the best 1 crisis cargoes: cost $0.13m [-0.01  0.27], gain $2.89m [1.03 4.76]; break-even 4.3% (1 in 23), range 0.0% to 13.5%; no cost in 6% of samples, no gain in 0.0%
+  without the best 3 crisis cargoes: cost $0.13m [-0.01  0.27], gain $1.99m [0.59 3.51]; break-even 6.1% (1 in 16), range 0.0% to 20.4%; no cost in 6% of samples, no gain in 0.0%
+  without the best 5 crisis cargoes: cost $0.13m [-0.01  0.27], gain $1.39m [0.41 2.48]; break-even 8.6% (1 in 12), range 0.0% to 28.1%; no cost in 6% of samples, no gain in 0.1%
+  crisis = the 12 cargoes of 2022: cost $0.13m [-0.01  0.27], gain $5.57m [2.88 8.48]; break-even 2.3% (1 in 44), range 0.0% to 5.9%; no cost in 6% of samples, no gain in 0.0%
+  crisis = the other ten crisis cargoes: cost $0.13m [-0.    0.27], gain $0.98m [0.17 1.81]; break-even 11.7% (1 in 9), range 0.0% to 47.6%; no cost in 6% of samples, no gain in 2.0%
+  ordinary months without 2026: cost $0.09m [-0.06  0.25], gain $3.48m [1.14 5.97]; break-even 2.6% (1 in 39), range 0.0% to 10.3%; no cost in 16% of samples, no gain in 0.0%
+  2026 lead $m -0.36
+  ordinary cost, median $m 0.01
+LNG crisis gain, shipping 1.2, told 0, ordinary cost at TTF: cost $0.13m [-0.01  0.27], gain $5.57m [2.88 8.48]; break-even 2.3% (1 in 44), range 0.0% to 5.9%; no cost in 6% of samples, no gain in 0.0%
+    ordinary cost at LNG futures (42): cost $-0.03m [-0.25  0.17], gain $5.57m [2.82 8.46]; break-even 0.0% (1 in inf), range 0.0% to 3.3%; no cost in 58% of samples, no gain in 0.0%
+LNG crisis gain, shipping 1.2, told 1, ordinary cost at TTF: cost $0.13m [-0.01  0.27], gain $0.88m [-6.07  8.71]; break-even 12.9% (1 in 8), range 0.0% to 100.0%; no cost in 6% of samples, no gain in 45.7%
+    ordinary cost at LNG futures (42): cost $-0.03m [-0.25  0.17], gain $0.88m [-6.07  8.42]; break-even 0.0% (1 in inf), range 0.0% to 100.0%; no cost in 59% of samples, no gain in 45.7%
+LNG crisis gain, shipping 3.62, told 0, ordinary cost at TTF: cost $0.13m [-0.01  0.27], gain $3.07m [1.46 4.66]; break-even 4.1% (1 in 25), range 0.0% to 10.6%; no cost in 6% of samples, no gain in 0.0%
+    ordinary cost at LNG futures (42): cost $-0.03m [-0.25  0.17], gain $3.07m [1.47 4.66]; break-even 0.0% (1 in inf), range 0.0% to 6.1%; no cost in 59% of samples, no gain in 0.0%
+LNG crisis gain, shipping 3.62, told 1, ordinary cost at TTF: cost $0.13m [-0.01  0.27], gain $5.46m [1.55 9.57]; break-even 2.3% (1 in 43), range 0.0% to 9.3%; no cost in 6% of samples, no gain in 0.8%
+    ordinary cost at LNG futures (42): cost $-0.03m [-0.25  0.17], gain $5.46m [1.55 9.64]; break-even 0.0% (1 in inf), range 0.0% to 4.1%; no cost in 59% of samples, no gain in 0.7%
+the months one crisis pays for 589 | pooled downside at crisis share p, Kirk / rolling
+  0% {'Kirk': 0.26, 'Rolling intrinsic': 0.39}
+  4% {'Kirk': 0.29, 'Rolling intrinsic': 0.38}
+  10% {'Kirk': 0.33, 'Rolling intrinsic': 0.37}
+  20% {'Kirk': 0.39, 'Rolling intrinsic': 0.36}
+  23% {'Kirk': 0.41, 'Rolling intrinsic': 0.36}
