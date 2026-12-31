@@ -63,3 +63,35 @@ US Department of Energy & LNG export cargo records, 2016 to October 2026, 12,889
 US Energy Information Administration & \emph{Today in Energy}, voyage times from the US Gulf Coast to Japan \cite{eia} & Voyage to Asia \\
 Intercontinental Exchange (ICE) & Contract page for the European LNG future (Spark) & How the contract settles \\
 \end{longtable}}
+
+\section{Changing one assumption at a time}\label{app:checks}
+Table~\ref{tab:robust} repeats the Kirk hedge with one assumption changed. The crisis result ranges from \$0.38 to \$1.82 and grows with the length of the hedge. In the other months the result stays between \$0.04 and \$0.11 at fees up to the assumed level. In the crisis the fee would have to reach about \$0.39 a leg to remove the average gain.
+
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\linewidth}{Lrrr}
+\toprule
+Change & Other months & Crisis & At LNG prices \\
+\midrule
+Main case (Kirk) & 0.06 & 1.02 & $-0.01$ \\
+Trade at the signal's own close & 0.10 & 1.23 & 0.06 \\
+Trade two days later & 0.06 & 0.99 & $-0.02$ \\
+One-month hedge & 0.04 & 0.38 & $-0.02$ \\
+Two-month hedge & 0.07 & 0.84 & 0.00 \\
+Six-month hedge & 0.06 & 1.82 & 0.05 \\
+Asia via Panama (20 days) & 0.05 & 1.04 & -- \\
+Shipping \$0.60 & 0.06 & 1.19 & $-0.02$ \\
+Shipping \$2.00 & 0.06 & 0.84 & 0.04 \\
+Shipping \$3.00 & 0.05 & 0.66 & 0.04 \\
+Fee \$0.01 per leg & 0.11 & 1.06 & 0.04 \\
+Fee \$0.05 per leg & $-0.01$ & 0.95 & $-0.09$ \\
+Fee \$0.10 per leg & $-0.15$ & 0.81 & $-0.25$ \\
+Half-year volatility window & 0.06 & 1.06 & $-0.02$ \\
+Gap model instead of two-market & 0.05 & 0.92 & $-0.06$ \\
+\bottomrule
+\end{tabularx}
+\caption{Average extra result of waiting, dollars per MMBtu, with one assumption changed from the main case. The number of cargoes in each group changes slightly with the hedge length. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:robust}
+\end{table}
+
+A plain slider does nearly as well as the option formula. If the hedged share slides from nothing to everything as the gap passes shipping, over a width of 10\% of the TTF price, the average over 94 cargoes is \$0.27 and the downside \$0.09, against \$0.29 and \$0.11 for Kirk. At a width of 20\% the downside more than doubles. The formula mainly supplies the width, and I had no way to know beforehand that 10\% was right.
+
+Twelve cargoes delivered from April 2018 to March 2019 were left out of the main sample because their price curves are patchier. On these, waiting with Kirk earned \$0.04 and with a one-time lock \$0.25, and one cargo explains almost all of that difference.
