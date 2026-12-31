@@ -13,7 +13,7 @@
 \begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
 \begin{center}\Large\bfseries Summary\end{center}
 
-{\large A US gas cargo can sail to Europe or Asia. While the trader decides, does a smarter hedge make more than a simple one, and does it protect the cargo better? Not reliably: no smarter hedge kept winning on both once Europe was priced at LNG.\par}
+{\large A US gas cargo can sail to Europe or Asia. While the trader decides, does a smarter hedge make more than a simple one, and does it protect the cargo better? Not reliably. The smarter hedges won big in one crisis and made less in most other months.\par}
 \vfill
 
 \sumhead{How it works}
@@ -45,57 +45,69 @@
 \end{center}
 \vfill
 
-\sumhead{What each hedge made, and how badly it lost when it lost}
+\sumhead{What each hedge gained, and how often and badly it lost}
+Both are measured against fixing the destination on the first day.\vspace{4pt}
 \begin{center}
 \begin{tikzpicture}[font=\small]
     \begin{scope}[xshift=-0.3cm]
-      \node[font=\small\bfseries] at (3.45,3.4) {Average profit per cargo};
-      \fill[ssimple] (0.00,0) rectangle +(0.66,0.27);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (0.33,0.27) {\$0.4m};
-      \fill[ssmart] (0.78,0) rectangle +(0.66,0.14);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (1.11,0.14) {\$0.2m};
-      \fill[sbach] (1.56,0) rectangle +(0.66,0.14);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (1.89,0.14) {\$0.2m};
-      \fill[spull] (2.34,0) rectangle +(0.66,0.14);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (2.67,0.14) {\$0.2m};
-      \fill[ssimple] (3.80,0) rectangle +(0.66,0.14);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (4.13,0.14) {\$0.2m};
-      \fill[ssmart] (4.58,0) rectangle +(0.66,2.50);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (4.91,2.50) {\$3.7m};
-      \fill[sbach] (5.36,0) rectangle +(0.66,2.30);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (5.69,2.30) {\$3.4m};
-      \fill[spull] (6.14,0) rectangle +(0.66,0.88);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (6.47,0.88) {\$1.3m};
-      \draw (-0.1,0) -- (3.1,0) (3.7,0) -- (6.9,0);
-      \node[below,align=center] at (1.5,-0.1) {All other months\\72 cargoes};
-      \node[below,align=center] at (5.3,-0.1) {2021--23 crisis\\22 cargoes};
+      \node[font=\small\bfseries] at (3.75,3.4) {Average gain per cargo};
+      \filldraw[white,draw=black!55] (0.00,0) rectangle +(0.6,0.27);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (0.30,0.27) {\$0.4m};
+      \filldraw[ssimple] (0.72,0) rectangle +(0.6,0.27);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (1.02,0.27) {\$0.4m};
+      \filldraw[ssmart] (1.44,0) rectangle +(0.6,0.14);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (1.74,0.14) {\$0.2m};
+      \filldraw[sbach] (2.16,0) rectangle +(0.6,0.14);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (2.46,0.14) {\$0.2m};
+      \filldraw[spull] (2.88,0) rectangle +(0.6,0.14);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (3.18,0.14) {\$0.2m};
+      \filldraw[white,draw=black!55] (4.05,0) rectangle +(0.6,0.07);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (4.35,0.07) {\$0.1m};
+      \filldraw[ssimple] (4.77,0) rectangle +(0.6,0.14);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (5.07,0.14) {\$0.2m};
+      \filldraw[ssmart] (5.49,0) rectangle +(0.6,2.50);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (5.79,2.50) {\$3.7m};
+      \filldraw[sbach] (6.21,0) rectangle +(0.6,2.30);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (6.51,2.30) {\$3.4m};
+      \filldraw[spull] (6.93,0) rectangle +(0.6,0.88);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (7.23,0.88) {\$1.3m};
+      \draw (-0.1,0) -- (3.6,0) (3.95,0) -- (7.65,0);
+      \node[below,align=center] at (1.75,-0.1) {All other months\\72 cargoes};
+      \node[below,align=center] at (5.8,-0.1) {2021--23 crisis\\22 cargoes};
     \end{scope}
-    \begin{scope}[xshift=7.9cm]
-      \node[font=\small\bfseries] at (3.45,3.4) {Downside per cargo (smaller is better)};
-      \fill[ssimple] (0.00,0) rectangle +(0.66,0.27);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (0.33,0.27) {\$0.4m};
-      \fill[ssmart] (0.78,0) rectangle +(0.66,0.20);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (1.11,0.20) {\$0.3m};
-      \fill[sbach] (1.56,0) rectangle +(0.66,0.14);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (1.89,0.14) {\$0.2m};
-      \fill[spull] (2.34,0) rectangle +(0.66,0.20);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (2.67,0.20) {\$0.3m};
-      \fill[ssimple] (3.80,0) rectangle +(0.66,0.14);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (4.13,0.14) {\$0.2m};
-      \fill[ssmart] (4.58,0) rectangle +(0.66,0.47);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (4.91,0.47) {\$0.7m};
-      \fill[sbach] (5.36,0) rectangle +(0.66,1.69);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (5.69,1.69) {\$2.5m};
-      \fill[spull] (6.14,0) rectangle +(0.66,0.07);
-      \node[above,inner xsep=0,font=\fontsize{7.5}{8}\selectfont] at (6.47,0.07) {\$0.1m};
-      \draw (-0.1,0) -- (3.1,0) (3.7,0) -- (6.9,0);
-      \node[below,align=center] at (1.5,-0.1) {All other months\\72 cargoes};
-      \node[below,align=center] at (5.3,-0.1) {2021--23 crisis\\22 cargoes};
+    \begin{scope}[xshift=8.3cm]
+      \node[font=\small\bfseries] at (3.75,3.4) {Downside per cargo (smaller is better)};
+      \filldraw[white,draw=black!55] (0.00,0) rectangle +(0.6,0.41);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (0.30,0.41) {\$0.6m};
+      \filldraw[ssimple] (0.72,0) rectangle +(0.6,0.27);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (1.02,0.27) {\$0.4m};
+      \filldraw[ssmart] (1.44,0) rectangle +(0.6,0.20);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (1.74,0.20) {\$0.3m};
+      \filldraw[sbach] (2.16,0) rectangle +(0.6,0.14);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (2.46,0.14) {\$0.2m};
+      \filldraw[spull] (2.88,0) rectangle +(0.6,0.20);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (3.18,0.20) {\$0.3m};
+      \filldraw[white,draw=black!55] (4.05,0) rectangle +(0.6,0.81);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (4.35,0.81) {\$1.2m};
+      \filldraw[ssimple] (4.77,0) rectangle +(0.6,0.14);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (5.07,0.14) {\$0.2m};
+      \filldraw[ssmart] (5.49,0) rectangle +(0.6,0.47);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (5.79,0.47) {\$0.7m};
+      \filldraw[sbach] (6.21,0) rectangle +(0.6,1.69);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (6.51,1.69) {\$2.5m};
+      \filldraw[spull] (6.93,0) rectangle +(0.6,0.07);
+      \node[above,inner xsep=0,font=\fontsize{7}{7.5}\selectfont] at (7.23,0.07) {\$0.1m};
+      \draw (-0.1,0) -- (3.6,0) (3.95,0) -- (7.65,0);
+      \node[below,align=center] at (1.75,-0.1) {All other months\\72 cargoes};
+      \node[below,align=center] at (5.8,-0.1) {2021--23 crisis\\22 cargoes};
     \end{scope}
-  \fill[ssimple] (0.6,-1.75) rectangle +(0.35,0.35); \node[right] at (1.0,-1.58) {Simple hedge};
-  \fill[ssmart] (4.4,-1.75) rectangle +(0.35,0.35); \node[right] at (4.800000000000001,-1.58) {Kirk};
-  \fill[sbach] (7.0,-1.75) rectangle +(0.35,0.35); \node[right] at (7.4,-1.58) {Bachelier};
-  \fill[spull] (10.4,-1.75) rectangle +(0.35,0.35); \node[right] at (10.8,-1.58) {Pull-back};
+  \node[right] at (4.55,-1.58) {Simple};
+  \node[right] at (7.3,-1.58) {Smarter:};
+  \filldraw[white,draw=black!55] (0.9,-1.75) rectangle +(0.33,0.33); \node[right] at (1.25,-1.58) {No hedge};
+  \filldraw[ssimple] (4.2,-1.75) rectangle +(0.33,0.33);
+  \filldraw[ssmart] (8.95,-1.75) rectangle +(0.33,0.33); \node[right] at (9.299999999999999,-1.58) {Kirk};
+  \filldraw[sbach] (10.6,-1.75) rectangle +(0.33,0.33); \node[right] at (10.95,-1.58) {Bachelier};
+  \filldraw[spull] (13.0,-1.75) rectangle +(0.33,0.33); \node[right] at (13.35,-1.58) {Pull-back};
 \end{tikzpicture}
 \end{center}
 \vfill
@@ -105,8 +117,10 @@
 \vspace{10pt}
 \sumrow{ssmart}{Gas crisis}{All three made more, led by Kirk with \$3.5m extra per cargo. Kirk and Bachelier also had more downside.}
 \vspace{10pt}
-\sumrow{ssmart}{LNG prices}{Europe is priced at its main gas benchmark above. On 45 of the cargoes repriced at European LNG, no smarter hedge made more than the simple one or had less downside.}
+\sumrow{ssmart}{LNG prices}{The chart values Europe at its main gas price. On 45 of the cargoes revalued at what LNG itself sold for, no smarter hedge made more than the simple one or had less downside.}
 \vfill
+
+\textbf{For a trader.} Start with the simple hedge. It earned no more than no hedge but lost far less. Consider a smarter one when Europe and Asia pay nearly the same and the gap between them has been swinging widely.\vspace{7pt}
 
 \textbf{Main caution.} The cargoes are hypothetical, the big gain comes from one crisis, and the smaller differences could be chance. The pull-back hedge was added after the other results were known.\par
 \endgroup
