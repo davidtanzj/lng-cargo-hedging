@@ -1,0 +1,75 @@
+% One-page summary, placed after the title page.
+\newcommand{\sumhead}[1]{{\large\bfseries #1\par}\vspace{7pt}}
+\newcommand{\sumrow}[3]{\noindent
+  \begin{minipage}[c]{1.65in}\raggedright\fontsize{17}{20}\selectfont\bfseries\color{#1}#2\end{minipage}\hfill
+  \begin{minipage}[c]{4.7in}\raggedright #3\end{minipage}\par}
+
+\definecolor{ssimple}{HTML}{9AA39E}
+\definecolor{ssmart}{HTML}{0F5E7C}
+\definecolor{sink}{HTML}{14304A}
+\clearpage
+\begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\begin{center}\Large\bfseries Summary\end{center}
+
+{\large A US gas cargo can sail to Europe or Asia. While the trader decides, is a smarter hedge worth more than a simple one?\par}
+\vfill
+
+\sumhead{How it works}
+\begin{center}
+\begin{tikzpicture}[font=\small,>={Stealth[length=2.4mm]}]
+  % the choice
+  \node[align=center,font=\small\bfseries] at (2.9,3.15) {The choice};
+  \node[draw=sink,rounded corners=2pt,align=center,inner sep=6pt] (us) at (0.9,1.3) {US cargo\\loaded};
+  \node[draw=sink,rounded corners=2pt,align=center,inner sep=6pt,minimum width=2.1cm] (eu) at (4.9,2.2) {Europe};
+  \node[draw=sink,rounded corners=2pt,align=center,inner sep=6pt,minimum width=2.1cm] (as) at (4.9,0.4) {Asia\\(longer trip)};
+  \draw[->,thick,sink] (us.east) -- (eu.west);
+  \draw[->,thick,sink] (us.east) -- (as.west);
+  % the hedges
+  \begin{scope}[xshift=8.3cm]
+    \node[align=center,font=\small\bfseries] at (3.1,3.15) {Share of the cargo hedged for Asia};
+    \draw[->] (0,0) -- (6.4,0);
+    \draw[->] (0,0) -- (0,2.75);
+    \node[left] at (0,0.05) {None};
+    \node[left] at (0,2.3) {All};
+    \draw[densely dotted] (3.1,0) -- (3.1,2.6);
+    \draw[ssimple,line width=2pt] (0.05,0.05) -- (3.4,0.05) -- (3.4,2.3) -- (6.2,2.3);
+    \draw[ssmart,line width=2pt] plot[domain=0.05:6.2,samples=60] (\x,{0.08+2.2/(1+exp(-1.6*(\x-3.1)))});
+    \node[ssmart,font=\small\bfseries,align=right,anchor=east] at (2.35,1.2) {Smarter:\\bit by bit};
+    \node[ssimple!75!black,font=\small\bfseries,align=left,anchor=west] at (3.6,0.9) {Simple:\\all at once};
+    \node[below,align=center] at (0.9,-0.05) {Asia pays less};
+    \node[below,align=center] at (5.3,-0.05) {Asia pays more};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\vfill
+
+\sumhead{What each hedge earned per cargo}
+\begin{center}
+\begin{tikzpicture}[font=\small,y=0.62cm]
+  \foreach \x/\a/\la/\b/\lb/\t in {
+    0/0.36/\$0.4m/0.23/\$0.2m/{Normal markets\\72 cargoes},
+    5/0.2/\$0.2m/3.7/\$3.7m/{2021--23 gas crisis\\22 cargoes},
+    10/0/About 0/0/About 0/{Last 45 months,\\at European LNG prices}}{
+    \fill[ssimple] (\x,0) rectangle +(1.1,\a);
+    \fill[ssmart] (\x+1.3,0) rectangle +(1.1,\b);
+    \node[above] at (\x+0.45,\a) {\la};
+    \node[above] at (\x+1.95,\b) {\lb};
+    \node[below,align=center] at (\x+1.2,-0.1) {\t};}
+  \draw (-0.6,0) -- (13,0);
+  \fill[ssimple] (-0.4,3.65) rectangle +(0.35,0.45); \node[right] at (0,3.87) {Simple hedge};
+  \fill[ssmart] (-0.4,2.75) rectangle +(0.35,0.45); \node[right] at (0,2.97) {Smarter hedge (Kirk)};
+\end{tikzpicture}
+\end{center}
+\vfill
+
+\sumhead{What I found}\vspace{3pt}
+\sumrow{ssimple!75!black}{\$0.1m less}{In normal markets the smarter hedge earned slightly less per cargo than the simple one.}
+\vspace{11pt}
+\sumrow{ssmart}{\$3.5m more}{In the crisis it earned far more. The whole lead came from 16 cargoes that the simple hedge never touched.}
+\vspace{11pt}
+\sumrow{ssmart}{But fragile}{On the 12 cargoes at the centre of the crisis the lead was \$5.6m, and only \$0.9m once both hedges allowed for the lower price of LNG itself.}
+\vfill
+
+\textbf{Main caution.} The cargoes are hypothetical, and the big gain comes from one crisis, so it may not repeat.\par
+\endgroup
+\clearpage
