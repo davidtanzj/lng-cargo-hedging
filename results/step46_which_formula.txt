@@ -1,0 +1,123 @@
+
+outside crisis (72)
+                                average  downside  spread  worst  losers
+Kirk                               0.06      0.07    0.22  -0.38    29.0
+Bachelier                          0.05      0.07    0.20  -0.33    33.0
+Bachelier scaled                   0.05      0.07    0.20  -0.49    31.0
+Kirk, half-life 63                 0.06      0.08    0.22  -0.43    31.0
+Bachelier, half-life 63            0.05      0.07    0.21  -0.37    35.0
+Kirk, half-life 21                 0.06      0.08    0.22  -0.50    30.0
+Bachelier, half-life 21            0.05      0.08    0.21  -0.59    29.0
+Bachelier scaled, half-life 63     0.05      0.07    0.20  -0.53    31.0
+  all (72): Bachelier - Kirk average -0.01 [-0.04, +0.01], downside -0.01 [-0.03, +0.01] | 0.07 against 0.07 | Bachelier ahead on 32
+  less three largest differences (69): Bachelier - Kirk average -0.00 [-0.03, +0.02], downside -0.01 [-0.04, +0.01] | 0.06 against 0.07 | Bachelier ahead on 32
+  less Bachelier's three worst (69): Bachelier - Kirk average -0.01 [-0.04, +0.01], downside -0.02 [-0.04, +0.00] | 0.03 against 0.05 | Bachelier ahead on 31
+  less each one's own three worst: Bachelier 0.03, Kirk 0.04; all (72): Bachelier - Kirk average -0.01 [-0.04, +0.01], downside -0.01 [-0.03, +0.01] | 0.07 against 0.07 | Bachelier ahead on 32
+   share of Bachelier's squared downside from its worst cargoes [0.36, 0.34, 0.08, 0.05, 0.03]
+   Bachelier scaled - Bachelier: average +0.01 [-0.00, +0.02], downside +0.00 [-0.02, +0.01]; - Kirk: average -0.01 [-0.03, +0.01], downside -0.00 [-0.04, +0.01]
+   Bachelier, half-life 63 - Bachelier: average -0.00 [-0.01, +0.00], downside +0.01 [+0.00, +0.01]; - Kirk: average -0.02 [-0.05, +0.01], downside -0.00 [-0.03, +0.02]
+   Bachelier, half-life 21 - Bachelier: average +0.00 [-0.00, +0.01], downside +0.01 [-0.02, +0.03]; - Kirk: average -0.01 [-0.04, +0.01], downside +0.01 [-0.04, +0.03]
+
+crisis (22)
+                                average  downside  spread  worst  losers
+Kirk                               1.02      0.19    1.25  -0.85     4.0
+Bachelier                          0.92      0.68    1.92  -2.37     8.0
+Bachelier scaled                   0.99      0.64    1.80  -2.22     6.0
+Kirk, half-life 63                 1.05      0.14    1.26  -0.61     3.0
+Bachelier, half-life 63            1.03      0.61    1.98  -2.15     8.0
+Kirk, half-life 21                 1.03      0.13    1.27  -0.61     5.0
+Bachelier, half-life 21            1.05      0.51    1.89  -1.79     8.0
+Bachelier scaled, half-life 63     1.10      0.49    1.74  -1.73     6.0
+  all (22): Bachelier - Kirk average -0.10 [-0.69, +0.44], downside +0.49 [+0.01, +0.77] | 0.68 against 0.19 | Bachelier ahead on 10
+  less three largest differences (19): Bachelier - Kirk average -0.01 [-0.43, +0.41], downside +0.44 [+0.01, +0.69] | 0.65 against 0.20 | Bachelier ahead on 9
+  less Bachelier's three worst (19): Bachelier - Kirk average +0.14 [-0.26, +0.57], downside +0.02 [+0.00, +0.06] | 0.07 against 0.05 | Bachelier ahead on 10
+  less each one's own three worst: Bachelier 0.07, Kirk 0.02; all (22): Bachelier - Kirk average -0.10 [-0.69, +0.44], downside +0.49 [+0.01, +0.77] | 0.68 against 0.19 | Bachelier ahead on 10
+  less Mar-May 2023 (19): Bachelier - Kirk average +0.08 [-0.38, +0.56], downside +0.29 [+0.00, +0.46] | 0.35 against 0.06 | Bachelier ahead on 10
+   share of Bachelier's squared downside from its worst cargoes [0.55, 0.22, 0.22, 0.0, 0.0]
+   Bachelier scaled - Bachelier: average +0.08 [-0.06, +0.19], downside -0.05 [-0.08, +0.03]; - Kirk: average -0.03 [-0.61, +0.49], downside +0.45 [-0.04, +0.70]
+   Bachelier, half-life 63 - Bachelier: average +0.11 [+0.04, +0.19], downside -0.07 [-0.10, -0.01]; - Kirk: average +0.01 [-0.61, +0.59], downside +0.43 [-0.01, +0.66]
+   Bachelier, half-life 21 - Bachelier: average +0.13 [-0.00, +0.26], downside -0.17 [-0.27, +0.02]; - Kirk: average +0.03 [-0.54, +0.56], downside +0.32 [-0.01, +0.49]
+
+later 45, European LNG (45)
+                                average  downside  spread  worst  losers
+Kirk                              -0.01      0.17    0.23  -0.85    25.0
+Bachelier                         -0.06      0.30    0.32  -1.83    29.0
+Bachelier scaled                  -0.05      0.23    0.24  -1.37    28.0
+Kirk, half-life 63                -0.01      0.17    0.22  -0.85    26.0
+Bachelier, half-life 63           -0.06      0.29    0.31  -1.80    29.0
+Kirk, half-life 21                -0.03      0.16    0.19  -0.81    27.0
+Bachelier, half-life 21           -0.06      0.27    0.28  -1.68    28.0
+Bachelier scaled, half-life 63    -0.05      0.21    0.23  -1.26    28.0
+  all (45): Bachelier - Kirk average -0.05 [-0.12, +0.00], downside +0.13 [-0.03, +0.24] | 0.30 against 0.17 | Bachelier ahead on 19
+  less three largest differences (42): Bachelier - Kirk average -0.01 [-0.03, +0.02], downside -0.02 [-0.05, +0.00] | 0.09 against 0.11 | Bachelier ahead on 19
+  less Bachelier's three worst (42): Bachelier - Kirk average -0.02 [-0.06, +0.01], downside -0.02 [-0.05, +0.01] | 0.09 against 0.10 | Bachelier ahead on 18
+  less each one's own three worst: Bachelier 0.09, Kirk 0.08; all (45): Bachelier - Kirk average -0.05 [-0.12, +0.00], downside +0.13 [-0.03, +0.24] | 0.30 against 0.17 | Bachelier ahead on 19
+  less Mar-May 2023 (44): Bachelier - Kirk average -0.03 [-0.08, +0.01], downside +0.01 [-0.03, +0.04] | 0.12 against 0.11 | Bachelier ahead on 19
+   share of Bachelier's squared downside from its worst cargoes [0.85, 0.05, 0.02, 0.02, 0.01]
+   Bachelier scaled - Bachelier: average +0.01 [-0.01, +0.03], downside -0.07 [-0.12, +0.00]; - Kirk: average -0.04 [-0.09, +0.00], downside +0.06 [-0.03, +0.12]
+   Bachelier, half-life 63 - Bachelier: average -0.00 [-0.01, +0.00], downside -0.00 [-0.01, +0.01]; - Kirk: average -0.06 [-0.12, +0.00], downside +0.12 [-0.02, +0.23]
+   Bachelier, half-life 21 - Bachelier: average -0.00 [-0.02, +0.01], downside -0.02 [-0.04, +0.00]; - Kirk: average -0.06 [-0.12, -0.00], downside +0.10 [-0.03, +0.20]
+
+central twelve, TTF (12)
+                                average  downside  spread  worst  losers
+Kirk                               1.52      0.25    1.50  -0.85     2.0
+Bachelier                          1.65      0.81    2.32  -2.37     3.0
+Bachelier scaled                   1.66      0.78    2.19  -2.22     3.0
+Kirk, half-life 63                 1.54      0.18    1.49  -0.61     1.0
+Bachelier, half-life 63            1.80      0.72    2.37  -2.15     3.0
+Kirk, half-life 21                 1.49      0.18    1.48  -0.61     2.0
+Bachelier, half-life 21            1.76      0.59    2.26  -1.79     3.0
+Bachelier scaled, half-life 63     1.82      0.59    2.05  -1.73     3.0
+  all (12): Bachelier - Kirk average +0.13 [-0.66, +0.86], downside +0.56 [+0.00, +0.87] | 0.81 against 0.25 | Bachelier ahead on 7
+  less three largest differences (9): Bachelier - Kirk average +0.34 [-0.29, +0.88], downside +0.47 [+0.00, +0.67] | 0.50 against 0.03 | Bachelier ahead on 6
+  less Bachelier's three worst (9): Bachelier - Kirk average +0.63 [+0.19, +1.04], downside +0.00 [+0.00, +0.00] | 0.00 against 0.00 | Bachelier ahead on 7
+  less each one's own three worst: Bachelier 0.00, Kirk 0.00; all (12): Bachelier - Kirk average +0.13 [-0.66, +0.86], downside +0.56 [+0.00, +0.87] | 0.81 against 0.25 | Bachelier ahead on 7
+   share of Bachelier's squared downside from its worst cargoes [0.71, 0.29, 0.0, 0.0, 0.0]
+   Bachelier scaled - Bachelier: average +0.00 [-0.28, +0.29], downside -0.03 [-0.06, +0.13]; - Kirk: average +0.13 [-0.74, +0.90], downside +0.54 [+0.00, +0.83]
+   Bachelier, half-life 63 - Bachelier: average +0.15 [+0.03, +0.28], downside -0.09 [-0.14, +0.02]; - Kirk: average +0.27 [-0.55, +1.03], downside +0.48 [+0.00, +0.74]
+   Bachelier, half-life 21 - Bachelier: average +0.10 [-0.12, +0.36], downside -0.22 [-0.34, +0.06]; - Kirk: average +0.23 [-0.54, +0.93], downside +0.35 [+0.00, +0.53]
+
+central twelve, LNG prices (12)
+                                average  downside  spread  worst  losers
+Kirk                               1.43      3.13    4.94  -7.69     3.0
+Bachelier                          1.81      3.40    5.57  -8.31     3.0
+Bachelier scaled                   1.64      3.57    5.69  -8.65     3.0
+Kirk, half-life 63                 1.16      3.30    4.94  -8.02     3.0
+Bachelier, half-life 63            1.74      3.44    5.55  -8.40     3.0
+Kirk, half-life 21                 1.05      3.42    4.99  -8.25     3.0
+Bachelier, half-life 21            1.68      3.50    5.55  -8.56     3.0
+Bachelier scaled, half-life 63     1.46      3.68    5.68  -8.84     3.0
+  all (12): Bachelier - Kirk average +0.38 [-0.26, +1.02], downside +0.27 [+0.00, +0.43] | 3.40 against 3.13 | Bachelier ahead on 6
+  less three largest differences (9): Bachelier - Kirk average +0.22 [-0.21, +0.66], downside +0.31 [+0.00, +0.48] | 3.93 against 3.62 | Bachelier ahead on 4
+  less Bachelier's three worst (9): Bachelier - Kirk average +0.70 [+0.21, +1.27], downside +0.00 [+0.00, +0.00] | 0.00 against 0.00 | Bachelier ahead on 6
+  less each one's own three worst: Bachelier 0.00, Kirk 0.00; all (12): Bachelier - Kirk average +0.38 [-0.26, +1.02], downside +0.27 [+0.00, +0.43] | 3.40 against 3.13 | Bachelier ahead on 6
+   share of Bachelier's squared downside from its worst cargoes [0.5, 0.32, 0.18, 0.0, 0.0]
+   Bachelier scaled - Bachelier: average -0.18 [-0.34, +0.02], downside +0.17 [+0.00, +0.26]; - Kirk: average +0.20 [-0.55, +0.93], downside +0.44 [+0.00, +0.66]
+   Bachelier, half-life 63 - Bachelier: average -0.07 [-0.11, -0.03], downside +0.04 [+0.00, +0.06]; - Kirk: average +0.31 [-0.32, +0.93], downside +0.31 [+0.00, +0.49]
+   Bachelier, half-life 21 - Bachelier: average -0.13 [-0.23, -0.03], downside +0.10 [+0.00, +0.16]; - Kirk: average +0.25 [-0.39, +0.89], downside +0.37 [+0.00, +0.58]
+block 1 | outside crisis: downside gap real -0.01, random mean +0.01, 90% [-0.02  0.04], above zero 64%, as high 82.9%, ratio real 0.9, as high 71.6% | average gap real -0.01, random mean +0.00, as low 20%
+block 1 | crisis: downside gap real +0.49, random mean +0.13, 90% [-0.19  0.46], above zero 80%, as high 3.4%, ratio real 3.6, as high 38.8% | average gap real -0.10, random mean +0.01, as low 38%
+block 1 | later 45, European LNG: downside gap real +0.13, random mean +0.02, 90% [-0.03  0.1 ], above zero 70%, as high 2.2%, ratio real 1.8, as high 27.5% | average gap real -0.05, random mean +0.01, as low 9%
+block 1 | central twelve, TTF: downside gap real +0.56, random mean +0.16, 90% [-0.24  0.6 ], above zero 71%, as high 6.7%, ratio real 3.3, as high 50.0% | average gap real +0.13, random mean -0.00, as low 66%
+block 1 | central twelve, LNG prices: downside gap real +0.27, random mean +0.13, 90% [-0.34  0.63], above zero 60%, as high 31.4%, ratio real 1.1, as high 49.6% | average gap real +0.38, random mean -0.01, as low 80%
+block 5 | outside crisis: downside gap real -0.01, random mean +0.00, 90% [-0.03  0.03], above zero 50%, as high 68.8%, ratio real 0.9, as high 62.5% | average gap real -0.01, random mean +0.00, as low 16%
+block 5 | crisis: downside gap real +0.49, random mean +0.15, 90% [-0.16  0.49], above zero 81%, as high 5.1%, ratio real 3.6, as high 34.2% | average gap real -0.10, random mean -0.01, as low 38%
+block 5 | later 45, European LNG: downside gap real +0.13, random mean +0.02, 90% [-0.04  0.1 ], above zero 62%, as high 1.9%, ratio real 1.8, as high 11.9% | average gap real -0.05, random mean +0.00, as low 5%
+block 5 | central twelve, TTF: downside gap real +0.56, random mean +0.16, 90% [-0.21  0.59], above zero 70%, as high 6.0%, ratio real 3.3, as high 46.6% | average gap real +0.13, random mean -0.01, as low 66%
+block 5 | central twelve, LNG prices: downside gap real +0.27, random mean +0.13, 90% [-0.3   0.64], above zero 57%, as high 30.2%, ratio real 1.1, as high 47.3% | average gap real +0.38, random mean +0.00, as low 79%
+block 21 | outside crisis: downside gap real -0.01, random mean -0.01, 90% [-0.03  0.02], above zero 34%, as high 50.2%, ratio real 0.9, as high 44.8% | average gap real -0.01, random mean -0.00, as low 18%
+block 21 | crisis: downside gap real +0.49, random mean +0.21, 90% [-0.11  0.56], above zero 84%, as high 12.0%, ratio real 3.6, as high 32.4% | average gap real -0.10, random mean -0.04, as low 42%
+block 21 | later 45, European LNG: downside gap real +0.13, random mean +0.03, 90% [-0.04  0.14], above zero 58%, as high 8.3%, ratio real 1.8, as high 16.4% | average gap real -0.05, random mean +0.00, as low 6%
+block 21 | central twelve, TTF: downside gap real +0.56, random mean +0.24, 90% [-0.2  0.7], above zero 71%, as high 15.8%, ratio real 3.3, as high 45.7% | average gap real +0.13, random mean -0.03, as low 64%
+block 21 | central twelve, LNG prices: downside gap real +0.27, random mean +0.11, 90% [-0.22  0.65], above zero 51%, as high 24.1%, ratio real 1.1, as high 35.0% | average gap real +0.38, random mean +0.12, as low 68%
+
+calm: average Kirk 0.06, equal-leg Kirk 0.05, Bachelier 0.05; downside 0.07 0.07 0.07; shares 0.30 0.29, Kirk's extra Asia leg 0.02; Bachelier's day-one swing over Kirk's: median 1.16
+  equal-leg Kirk - Bachelier downside +0.00 [-0.01, +0.01] | Kirk - equal-leg Kirk downside +0.01 [-0.01, +0.03]
+
+crisis: average Kirk 1.02, equal-leg Kirk 1.06, Bachelier 0.92; downside 0.19 0.53 0.68; shares 0.31 0.36, Kirk's extra Asia leg 0.04; Bachelier's day-one swing over Kirk's: median 0.99
+  equal-leg Kirk - Bachelier downside -0.15 [-0.24, -0.01] | Kirk - equal-leg Kirk downside -0.34 [-0.53, +0.04]
+
+LNG: average Kirk -0.01, equal-leg Kirk -0.05, Bachelier -0.06; downside 0.17 0.23 0.30; shares 0.43 0.40, Kirk's extra Asia leg 0.02; Bachelier's day-one swing over Kirk's: median 1.23
+  equal-leg Kirk - Bachelier downside -0.06 [-0.11, +0.00] | Kirk - equal-leg Kirk downside -0.07 [-0.13, +0.03]
+
+Bachelier's three costly crisis cargoes together: Kirk less Bachelier 1.64, from unequal legs 1.22, from the size of the position 0.42
