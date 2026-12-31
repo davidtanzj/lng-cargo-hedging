@@ -1,0 +1,26 @@
+same cargoes at TTF 45 {'No hedge': (0.08, 0.19), 'Rolling intrinsic': (0.07, 0.13), 'Bachelier': (0.04, 0.09), 'Kirk': (0.08, 0.08), 'Pull-back': (0.06, 0.1)}
+  at LNG 45 {'No hedge': (-0.08, 0.65), 'Rolling intrinsic': (-0.0, 0.12), 'Bachelier': (-0.06, 0.3), 'Kirk': (-0.01, 0.17), 'Pull-back': (-0.1, 0.61)}
+  TTF, no crisis cargoes 42 {'No hedge': (0.09, 0.19), 'Rolling intrinsic': (0.07, 0.14), 'Bachelier': (0.04, 0.08), 'Kirk': (0.06, 0.09), 'Pull-back': (0.06, 0.1)}
+picks {'Rolling intrinsic': 56, 'Kirk': 38}
+2026 picks {'Rolling intrinsic': 10} rule 0.17 rolling 0.17 Kirk 0.07
+rolling, delay 0 calm average 0.15 downside 0.03 worst -0.1 losers beyond a cent 6 | Kirk 0.1 0.03
+rolling, delay 0 crisis average 0.1 downside 0.04 worst -0.1 losers beyond a cent 3 | Kirk 1.23 0.14
+rolling, delay 0 LNG average 0.11 downside 0.05 worst -0.1 losers beyond a cent 12 | Kirk 0.06 0.05
+rolling, delay 1 calm average 0.1 downside 0.11 worst -0.78 losers beyond a cent 8 | Kirk 0.06 0.07
+rolling, delay 1 crisis average 0.07 downside 0.06 worst -0.25 losers beyond a cent 3 | Kirk 1.02 0.19
+rolling, delay 1 LNG average -0.0 downside 0.12 worst -0.39 losers beyond a cent 15 | Kirk -0.01 0.17
+Kirk average, less rolling average, less rolling downside
+main {'calm': [0.06, -0.04, -0.03], 'crisis': [1.02, 0.95, 0.13], 'LNG': [-0.01, -0.0, 0.05]}
+same close {'calm': [0.1, -0.05, -0.0], 'crisis': [1.23, 1.12, 0.1], 'LNG': [0.06, -0.05, -0.0]}
+two days {'calm': [0.06, -0.03, -0.01], 'crisis': [0.99, 0.9, 0.08], 'LNG': [-0.02, -0.0, 0.02]}
+one month {'calm': [0.04, -0.01, -0.02], 'crisis': [0.38, 0.26, 0.04], 'LNG': [-0.02, -0.02, -0.03]}
+two months {'calm': [0.07, -0.03, -0.01], 'crisis': [0.84, 0.75, 0.03], 'LNG': [-0.0, -0.02, 0.03]}
+six months {'calm': [0.06, -0.08, 0.08], 'crisis': [1.82, 1.63, 0.08], 'LNG': [0.05, 0.02, 0.02]}
+Panama {'calm': [0.05, -0.05, 0.08], 'crisis': [1.04, 0.86, 0.14]}
+ship .60 {'calm': [0.06, 0.01, -0.04], 'crisis': [1.19, 1.09, 0.14], 'LNG': [-0.02, 0.02, 0.02]}
+ship 2 {'calm': [0.06, -0.01, -0.05], 'crisis': [0.84, 0.75, 0.14], 'LNG': [0.04, -0.01, 0.03]}
+ship 3 {'calm': [0.05, 0.0, 0.0], 'crisis': [0.66, 0.59, 0.16], 'LNG': [0.04, -0.0, 0.01]}
+fee .01 {'calm': [0.11, -0.02, -0.04], 'crisis': [1.06, 0.98, 0.14], 'LNG': [0.04, -0.0, 0.05]}
+fee .05 {'calm': [-0.01, -0.05, -0.01], 'crisis': [0.95, 0.9, 0.13], 'LNG': [-0.09, -0.02, 0.04]}
+fee .10 {'calm': [-0.15, -0.14, 0.07], 'crisis': [0.81, 0.81, 0.13], 'LNG': [-0.25, -0.09, 0.07]}
+half year {'calm': [0.06, -0.04, -0.02], 'crisis': [1.06, 0.99, 0.07], 'LNG': [-0.02, -0.02, 0.05]}
