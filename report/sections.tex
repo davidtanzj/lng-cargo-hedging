@@ -1,13 +1,15 @@
 \begin{abstract}
-Most US liquefied natural gas (LNG) is sold without a fixed destination, so a trader who loads a cargo can take it to Europe or, for a higher shipping cost, to Asia. The right to pick the better market is valuable, but it makes the cargo hard to hedge. A trader who hedges a switch to Asia too early can lose money on futures while the cargo still goes to Europe, and one who waits can watch the gain from switching disappear. This report asks whether a smarter hedge handles that problem better than a simple one.
+Most US liquefied natural gas (LNG) is sold without a fixed destination, so a trader who loads a cargo can take it to Europe or, for a higher shipping cost, to Asia. The right to pick the better market is valuable, but it makes the cargo hard to hedge. A trader who hedges a switch to Asia too early can lose money on futures while the cargo still goes to Europe, and one who waits can watch the gain from switching disappear. This report asks two things about the hedge: does a smarter one make more than a simple one, and does it protect the cargo better?
 
-The simple hedge is rolling intrinsic, a common trading rule that does nothing until Asia pays enough to justify the switch and then hedges the whole cargo. The smarter hedges treat the right to switch as an option and hedge part of the cargo earlier, according to how likely the switch is. I test two option formulas: Bachelier's, which follows the gap between the two prices in dollars, and Kirk's, which lets each price move by its own percentage. Using Bloomberg futures prices, I ran all three weekly on 94 hypothetical cargoes, one a month from April 2019 to January 2027, over the three months before each destination had to be fixed. The better market changed for 22 of them in that time. Each result is the profit after fees compared with committing to the better market on day one.
+The simple hedge is rolling intrinsic, a common trading rule that does nothing until Asia pays enough to justify the switch and then hedges the whole cargo. The smarter hedges treat the right to switch as an option and hedge part of the cargo earlier, according to how likely the switch is. I test two option formulas, by Bachelier and by Kirk. Using Bloomberg futures prices, I ran all three weekly on 94 hypothetical cargoes, one a month from April 2019 to January 2027, over the three months before each destination had to be fixed. Each result is the profit after fees compared with committing to the better market on day one. Downside, the measure of protection, is the typical size of the losses, with gains counted as zero.
 
-In normal markets the smarter hedges didn't help. On the 72 cargoes outside the 2021--23 gas crisis, rolling intrinsic earned about \$0.36 million a cargo, Kirk \$0.23 million, and Bachelier \$0.17 million. When the last 45 months were repriced at European LNG futures, rolling intrinsic and Kirk both earned about nothing and Bachelier lost about \$0.2 million.
+Outside the 2021--23 gas crisis the smarter hedges made less but had the smaller downside. On those 72 cargoes downside was about \$0.6 million a cargo with no hedge, \$0.4 million with rolling intrinsic, and \$0.3 million with Kirk, although the last difference could be chance. Rolling intrinsic earned \$0.36 million on average, Kirk \$0.23 million, and Bachelier \$0.17 million.
 
-In the crisis Kirk earned \$3.7 million a cargo and rolling intrinsic \$0.2 million. The whole lead came from 16 of the 22 crisis cargoes, on which Asia never paid enough for the simple rule to trade while Kirk already held a hedge. Only about 1\% of 10,000 random price histories gave a lead that large. The result also relies on valuing European sales at TTF, the Dutch gas benchmark, which was then far above the price of delivered LNG. On the twelve cargoes at the centre of the crisis, Kirk's lead falls from \$5.6 million to \$0.9 million once both hedges allow for LNG prices, and luck alone does as well about half the time.
+In the crisis the order reversed. Kirk earned \$3.7 million a cargo and rolling intrinsic \$0.2 million, but Kirk's downside was \$0.7 million against \$0.2 million. The whole lead came from 16 of the 22 crisis cargoes, on which Asia never paid enough for the simple rule to trade. Only about 1\% of 10,000 random price histories gave a lead that large. It also relies on valuing European sales at TTF, the Dutch gas benchmark, which was then far above the price of delivered LNG. On the twelve cargoes at the centre of the crisis, Kirk's lead falls from \$5.6 million to \$0.9 million once both hedges allow for LNG prices, and luck alone does as well about half the time, although the lead holds up if the trip to Asia costs more. Kirk then has the smaller downside, so the crisis ranking depends on the price used for Europe.
 
-The smarter hedge therefore cost a little in normal markets, and its one large gain came from a single crisis and depended on the price used for Europe. For a desk choosing between them, the signs to watch are how close the two markets are after shipping and how far the gap between them usually swings.
+As a check, I ran 45 of the same cargoes again at European LNG futures prices, which exist only for the later months. There rolling intrinsic and Kirk both earned about nothing, but they cut downside from \$2.4 million to \$0.4 million and \$0.6 million.
+
+A smarter hedge is therefore not a free improvement, because the hedge that made more also had more downside in both periods when Europe is priced at TTF. For a desk choosing between them, the signs to watch are how close the two markets are after shipping and how far the gap between them usually swings.
 \end{abstract}
 
 \section{Introduction}
@@ -39,22 +41,22 @@ Most US LNG is sold without a fixed destination. A trader who loads a cargo on t
 to the value of simply selling in Europe. This is a call option on the gap $J-T$. It is known as a real option, because the right to choose comes from owning something physical and not from a contract bought on an exchange. A typical cargo holds about 3.7 million MMBtu, so ten cents per MMBtu is worth about \$370,000.
 
 \subsection{Question and approach}
-The question is how to hedge a cargo that can still switch, and whether a smarter hedge does it better than a simple one. Here the simple hedge is always rolling intrinsic, and the smarter ones are the Bachelier and Kirk formulas adjusted weekly. A smarter hedge does better if it earns more, or loses less, than rolling intrinsic after fees. Every rule starts with the cargo sold forward in Europe and with the right to switch to Asia still open. Each result is compared with committing to the better region on day one, and is split into what the choice of region paid, what the futures paid, and what the trades cost.
+The question is how to hedge a cargo that can still switch, and whether a smarter hedge does it better than a simple one. Here the simple hedge is always rolling intrinsic, and the smarter ones are the Bachelier and Kirk formulas adjusted weekly. The comparison has two parts: does a smarter hedge make more, and does it protect the cargo better? These are different questions. Suppose one hedge makes \$1 on each of two cargoes, while another makes \$5 on the first and loses \$3 on the second. Both average \$1, but only the second can hurt the trader. I therefore report two numbers for every hedge, the average result and the downside, which measures how badly it lost when it did lose (Section~\ref{sec:judge}). Every rule starts with the cargo sold forward in Europe and with the right to switch to Asia still open. Each result is compared with committing to the better region on day one, and is split into what the choice of region paid, what the futures paid, and what the trades cost.
 
 \subsection{What the project does}
 The project uses Bachelier and Kirk to hedge each cargo with futures on the two markets, and runs rolling intrinsic beside them on the same cargoes and dates, with the same fees. All three rules are checked weekly and trade a day after the signal. Seven hedges are compared in all. The others are a one-time lock of the whole cargo, a lock of half of it, and each formula used once and then left alone. Kirk and rolling intrinsic are also run on 10,000 random price histories, to see how much of the difference could be luck. The analysis is in Python, and the main option-model calculations are rebuilt in R as a check. Sections~\ref{sec:measure} and~\ref{sec:hedges} give the formulas.
 
 \subsection{Main findings}
 \begin{itemize}
-  \item \textbf{In normal markets the smarter hedge didn't help.} On the 72 cargoes outside the crisis, Kirk earned \$0.04 per MMBtu less than rolling intrinsic \rng{\$0.07 less}{\$0.00} and Bachelier \$0.05 less \rng{\$0.08 less}{\$0.02 less}. Their losses were a little smaller, but that difference could be chance.
-  \item \textbf{On the later cargoes, Kirk and rolling intrinsic tied.} On the last 45 delivery months, repriced at European LNG, the difference between them was zero to the nearest cent \rng{$-$\$0.07}{\$0.07}.
-  \item \textbf{In the crisis Kirk earned \$0.95 per MMBtu more \rng{\$0.30}{\$1.60}, about \$3.5 million a cargo.} This is one crisis and may not repeat. I set its dates after seeing the first results, and it is priced on TTF, which was far above the price of delivered LNG. Random prices give a lead this large about 1\% of the time, so it needed an unusual path.
-  \item \textbf{The lead came from cargoes the simple rule never hedged.} Asia never paid enough for rolling intrinsic to trade on 16 of the 22 crisis cargoes, and those 16 account for all of Kirk's lead.
-  \item \textbf{The smarter hedges also had larger losses in the crisis.} Downside was \$0.06 for rolling intrinsic, \$0.19 for Kirk, and \$0.68 for Bachelier, although the ranges for both differences just include zero.
-  \item \textbf{What to watch is how close the markets are and how far the gap usually swings.} A rule based on those two picked 38 cargoes for Kirk, where its lead averaged \$0.50, and 56 for rolling intrinsic, where the two were level. I wrote it after seeing the main results, 14 crisis cargoes supply almost all of its gain, and it earned about the same overall as always using Kirk.
+  \item \textbf{Neither rolling intrinsic nor Kirk won on both questions, in the crisis or in the other months.} With Europe priced at TTF, the one that made more on average was also the one with more downside.
+  \item \textbf{Outside the crisis the smarter hedges protected better and made less.} On those 72 cargoes Kirk's downside was \$0.07 per MMBtu, against \$0.11 for rolling intrinsic and \$0.16 with no hedge. The cut against no hedge is clear \rng{\$0.01}{\$0.15}, but the difference from rolling intrinsic could be chance. Kirk earned \$0.04 less \rng{\$0.07 less}{\$0.00}.
+  \item \textbf{In the crisis Kirk made more and protected less.} It earned \$0.95 more \rng{\$0.30}{\$1.60}, about \$3.5 million a cargo, with a downside of \$0.19 against \$0.06. All of the lead came from 16 of the 22 cargoes, on which Asia never paid enough for rolling intrinsic to trade. This is one crisis and may not repeat. I set its dates after seeing the first results, and it is priced on TTF, which was far above the price of delivered LNG. Random prices give a lead this large about 1\% of the time.
+  \item \textbf{The crisis ranking isn't settled once Europe is priced at LNG.} On the twelve cargoes at the centre of the crisis, Kirk's lead falls from \$5.6 million to \$0.9 million a cargo when both hedges allow for the discount. If Asia costs \$3.62 to reach, the lead is \$5.5 million. Kirk then has the smaller downside of the two, although that could be chance.
+  \item \textbf{At LNG prices, every weekly hedge protected and none made money.} This is a check on 45 of the same 94 cargoes, repriced at European LNG futures. Downside fell from \$0.65 with no hedge to \$0.12 for rolling intrinsic and \$0.17 for Kirk. Both earned about nothing.
+  \item \textbf{What to watch is how close the markets are and how far the gap usually swings.} A rule based on those two did about as well as always using Kirk, but I wrote it after seeing the main results.
 \end{itemize}
 
-Sections~\ref{sec:background} to~\ref{sec:measure} cover the market, the data, and the measure, and Section~\ref{sec:hedges} the hedges. Section~\ref{sec:compare} compares simple with smart, and asks how to choose between them and which smart hedge to use. Section~\ref{sec:results} looks at where Kirk's result came from, Section~\ref{sec:fail} at the crisis on LNG prices, and Section~\ref{sec:checks} at the assumptions.
+Sections~\ref{sec:background} to~\ref{sec:measure} cover the market, the data, and the measure, and Section~\ref{sec:hedges} the hedges. Section~\ref{sec:compare} compares simple with smart on profit and then on protection, and asks how to choose between them and which smart hedge to use. Section~\ref{sec:results} looks at where Kirk's result came from, Section~\ref{sec:fail} at the crisis on LNG prices, and Section~\ref{sec:checks} at the assumptions.
 
 \section{Background and related work}\label{sec:background}
 \subsection{Two markets joined by ships}
@@ -76,7 +78,7 @@ Data & Series & Observations & From & To & Used for \\
 \midrule
 Asian LNG futures (JKM, NYMEX), months 1 to 8 & 8 & 19,870 & Dec 2015 & Dec 2026 & Every test \\
 European gas futures (TTF, ICE), months 1 to 8 & 8 & 22,687 & Dec 2015 & Dec 2026 & Every test \\
-European LNG futures (ICE, Spark), months 1 to 6 & 6 & 6,204 & Dec 2022 & Dec 2026 & Later cargoes \\
+European LNG futures (ICE, Spark), months 1 to 6 & 6 & 6,204 & Dec 2022 & Dec 2026 & LNG-price check \\
 One-year LNG ship hire, weekly & 1 & 463 & Jan 2018 & Dec 2026 & Shipping cost \\
 European LNG futures (Platts), month 1 & 1 & 1,047 & Oct 2022 & Dec 2026 & Not used \\
 European delivered LNG price, EU benchmark & 1 & 923 & Mar 2023 & Dec 2026 & Not used \\
@@ -97,7 +99,9 @@ Exchange and government reference pages & -- & 2 & -- & -- & Contract terms, voy
 Bloomberg's continuous series always point to the nearest contracts, so each jumps to a new delivery month when a contract expires. I relabelled every price with its true delivery month. The JKM contract expires on the 15th of the month before delivery, and the TTF contract two UK business days before the delivery month begins. Each expiry rule was checked against the alternatives by the size of the price jump on the roll date. TTF is converted from euros per megawatt-hour to dollars per MMBtu with the ECB rate and a factor of 3.412142. Since 2019 both curves are complete on 2,005 of 2,065 trading days, and the gaps are mostly US holidays. Missing prices are not filled, so no hedge trades on a day without one. One print was removed: on one day every month of the European LNG future jumped sharply and came back, while related contracts did not move.
 
 \subsection{One calendar per cargo}
-Each cargo is named by its European delivery month and loads on the first business day of that month (Figure~\ref{fig:timeline}). It would reach north-west Europe in about 12 days, my own estimate from the distance, or Japan in 34 days around the Cape of Good Hope \cite{eia}. The Asian sale therefore uses the JKM contract one month later than the TTF contract. JKM contracts settle on an average of daily prices that starts on the 16th of the month two months before delivery, so the destination is fixed just before that, on the 15th, and every hedge closes on that day. The main case starts hedging three months earlier. This gives 94 cargoes, with European delivery from April 2019 to January 2027. The last 45 delivery months, from May 2023, are also run a second time with Europe sold at the European LNG future instead of TTF. I call these the later cargoes. They cover the same months as the end of the main sample, so they aren't new evidence about the period. Their deadline falls about two weeks earlier in each cargo's life, on the last day before that contract starts averaging. A new cargo starts each month, so neighbouring hedges overlap for two months out of three, and the results are not independent.
+Each cargo is named by its European delivery month and loads on the first business day of that month (Figure~\ref{fig:timeline}). It would reach north-west Europe in about 12 days, my own estimate from the distance, or Japan in 34 days around the Cape of Good Hope \cite{eia}. The Asian sale therefore uses the JKM contract one month later than the TTF contract. JKM contracts settle on an average of daily prices that starts on the 16th of the month two months before delivery, so the destination is fixed just before that, on the 15th, and every hedge closes on that day. The main case starts hedging three months earlier. This gives 94 cargoes, with European delivery from April 2019 to January 2027. I report them in two periods, the 22 crisis cargoes and the 72 in all other months. The other months weren't all calm, since they include the closure of the Strait of Hormuz in 2026.
+
+As a check, the last 45 cargoes, from May 2023, are also run a second time with Europe sold at the European LNG future instead of TTF, because that is closer to what an LNG cargo earns. They start there because those futures prices begin only in December 2022. I call these the repriced cargoes. They are not a third period, since 42 of them are already among the 72 and three are among the 22, so they aren't new evidence. Their deadline falls about two weeks earlier in each cargo's life, on the last day before that contract starts averaging. A new cargo starts each month, so neighbouring hedges overlap for two months out of three, and the results are not independent.
 
 \figw{timeline.pdf}{The destination is chosen on 15 May, before the July JKM contract starts averaging. The Asian price belongs to a later month because the voyage is longer.}{fig:timeline}
 
@@ -138,7 +142,7 @@ Asia moves by only \$1, either way & 1.00 or 0.00 & $-0.50$ or 0.50 & 0.50 & 1.0
 \end{table}
 
 \subsection{Checks where the answer is known}
-I ran the same strategy on invented prices for the 45 later cargoes, keeping their real dates, overlaps, starting prices, and volatility estimates (Table~\ref{tab:known}). When the model is right, waiting earns the model value less fees. When true volatility is 30\% lower than the model assumes, the extra result falls with it. A steady rise in Asian prices more than triples what an unhedged owner gains and barely changes the hedged result, so the hedge removes most of the effect of market direction. A hedge contract that follows Europe poorly leaves the average alone and makes single cargoes far less predictable, which is why I report downside and not only averages.
+I ran the same strategy on invented prices for the 45 repriced cargoes, keeping their real dates, overlaps, starting prices, and volatility estimates (Table~\ref{tab:known}). When the model is right, waiting earns the model value less fees. When true volatility is 30\% lower than the model assumes, the extra result falls with it. A steady rise in Asian prices more than triples what an unhedged owner gains and barely changes the hedged result, so the hedge removes most of the effect of market direction. A hedge contract that follows Europe poorly leaves the average alone and makes single cargoes far less predictable, which is why I report downside and not only averages.
 
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrrrr}
@@ -172,7 +176,7 @@ All hedges sell JKM and buy a European contract, a position that gains when the 
   d_{1,2} = \frac{\ln\frac{J}{T+K} \pm \tfrac12 v^2\tau}{v\sqrt{\tau}},\qquad v^2=\sigma_J^2+w^2\sigma_T^2-2\rho w\sigma_J\sigma_T .
   \end{equation}
 \end{itemize}
-Each model hedge is run once, on day one, or adjusted weekly (Figure~\ref{fig:rules}). There are five possible weekly schedules, since the second trade can come one to five trading days after the first, and a weekly hedge here puts a fifth of the cargo on each. The hedged shares are the option's sensitivities to the two prices, so the position is set by the cargo's own exposure on the day and never by past trading profits. Volatility and correlation come from the past year of weekly moves in contracts about three months ahead, using only prices known on the day. For the later cargoes TTF volatility stands in for European LNG, whose own history is too short. Implied volatility would be the natural input, but the terminal had none for either market.
+Each model hedge is run once, on day one, or adjusted weekly (Figure~\ref{fig:rules}). There are five possible weekly schedules, since the second trade can come one to five trading days after the first, and a weekly hedge here puts a fifth of the cargo on each. The hedged shares are the option's sensitivities to the two prices, so the position is set by the cargo's own exposure on the day and never by past trading profits. Volatility and correlation come from the past year of weekly moves in contracts about three months ahead, using only prices known on the day. For the repriced cargoes TTF volatility stands in for European LNG, whose own history is too short. Implied volatility would be the natural input, but the terminal had none for either market.
 
 \figw{rules.pdf}{Invented prices. Left: the lock is all or nothing, while the model hedges a share that rises with the gap and gets closer to all or nothing near the deadline. Right: on one weekly schedule, the hedge sells more as the gap widens and buys back as it narrows.}{fig:rules}
 
@@ -182,56 +186,68 @@ Suppose the gap is \$1.00, shipping costs \$1.20, three months remain, and volat
 \subsection{The main strategy and how it is judged}\label{sec:judge}
 The main strategy is the two-market model adjusted weekly, with every trade made at the close after the one that produced the signal. JKM and TTF settle at different hours, and a day's delay stops the backtest from trading on prices a desk couldn't have had. Where a cargo is sold at the European LNG price, the hedge uses the European LNG future.
 
-I report the average of $N$ and its 90\% range, found by resampling blocks of neighbouring cargoes \cite{kunsch1989}, six at a time for the TTF sample and three for the later cargoes. The ranges aren't adjusted for the number of comparisons made. To compare hedges the main measure is \emph{downside}, the root mean square of negative results after fees. It counts how often and how badly waiting did worse than committing, and ignores gains. Average, spread, fees, and cash needs are shown beside it, because a hedge with the higher average can also carry more risk.
+I report the average of $N$ and its 90\% range, found by resampling blocks of neighbouring cargoes \cite{kunsch1989}, six at a time for the TTF sample and three for the repriced cargoes. The ranges aren't adjusted for the number of comparisons made. The average shows how much a hedge made. \emph{Downside} shows how well it protected the cargo. It is the root mean square of negative results after fees, so it counts how often and how badly waiting did worse than committing, gives large losses more weight, and ignores gains. Two cargoes that made \$5 and lost \$3 have an average of \$1 and a downside of $\sqrt{3^2/2}=\$2.12$. The two are read together, because a hedge with the higher average can also carry more risk, and one that rarely trades can look safe without protecting much.
 
 The crisis group holds the 22 cargoes whose hedge ran on any day from September 2021 to March 2023. They were delivered from October 2021 to July 2023. I drew this line after seeing the first results.
 
 \section{Simple against smart}\label{sec:compare}
-\subsection{Rolling intrinsic against Kirk and Bachelier}\label{sec:rolling}
-Figure~\ref{fig:rolling} and Table~\ref{tab:rolling} compare the three weekly rules on the same cargoes. Outside the crisis rolling intrinsic earned the most. It kept the gains it locked in and paid slightly less in fees, while the models gave up some profit in return for a hedge that was in place earlier. That hedge did lower downside, from \$0.11 to \$0.07, but the range for the difference includes zero.
+Figure~\ref{fig:two} and Table~\ref{tab:rolling} set the three weekly rules beside no hedge on the same cargoes. A better hedge sits higher and further left in the figure. Outside the crisis the hedges line up from low profit and low downside to high profit and high downside, so choosing one meant giving up some of the other.
 
-\figw{rolling.pdf}{Average result against committing on day one, after fees, dollars per MMBtu. Source: Bloomberg; European Central Bank; own calculations.}{fig:rolling}
+\figw{two.pdf}{Average result and downside against committing on day one, after fees, dollars per MMBtu. Each panel has its own scale. The first two are priced at TTF. The third reprices 45 of the same cargoes at European LNG. Source: Bloomberg; European Central Bank; own calculations.}{fig:two}
 
 \begin{table}[htbp]\centering\small
-\begin{tabularx}{\linewidth}{Lrrrrr}
+\begin{tabularx}{\linewidth}{Lrrrrrr}
 \toprule
-Rule & Average & Downside & Cash & \multicolumn{2}{r}{Average less rolling intrinsic} \\
+Rule & Average & \multicolumn{2}{c}{Less rolling intrinsic} & Downside & \multicolumn{2}{c}{Less rolling intrinsic} \\
 \midrule
-\multicolumn{6}{l}{\emph{Outside the crisis, 72 cargoes at TTF}} \\
-Rolling intrinsic & 0.10 & 0.11 & 0.62 & & \\
-Bachelier & 0.05 & 0.07 & 0.62 & $-0.05$ & \rng{$-0.08$}{$-0.02$} \\
-Kirk & 0.06 & 0.07 & 0.64 & $-0.04$ & \rng{$-0.07$}{0.00} \\
+\multicolumn{7}{l}{\emph{All other months, 72 cargoes at TTF}} \\
+No hedge & 0.12 & 0.02 & \rng{$-0.07$}{0.10} & 0.16 & 0.05 & \rng{$-0.01$}{0.14} \\
+Rolling intrinsic & 0.10 & & & 0.11 & & \\
+Bachelier & 0.05 & $-0.05$ & \rng{$-0.08$}{$-0.02$} & 0.07 & $-0.04$ & \rng{$-0.08$}{0.02} \\
+Kirk & 0.06 & $-0.04$ & \rng{$-0.07$}{0.00} & 0.07 & $-0.03$ & \rng{$-0.08$}{0.04} \\
 \midrule
-\multicolumn{6}{l}{\emph{Crisis, 22 cargoes at TTF}} \\
-Rolling intrinsic & 0.07 & 0.06 & 0.96 & & \\
-Bachelier & 0.92 & 0.68 & 1.42 & 0.85 & \rng{$-0.28$}{2.01} \\
-Kirk & 1.02 & 0.19 & 1.24 & 0.95 & \rng{0.30}{1.60} \\
+\multicolumn{7}{l}{\emph{Crisis, 22 cargoes at TTF}} \\
+No hedge & 0.03 & $-0.04$ & \rng{$-0.17$}{0.08} & 0.31 & 0.26 & \rng{0.00}{0.39} \\
+Rolling intrinsic & 0.07 & & & 0.06 & & \\
+Bachelier & 0.92 & 0.85 & \rng{$-0.28$}{2.01} & 0.68 & 0.62 & \rng{$-0.01$}{1.03} \\
+Kirk & 1.02 & 0.95 & \rng{0.30}{1.60} & 0.19 & 0.13 & \rng{$-0.02$}{0.26} \\
 \midrule
-\multicolumn{6}{l}{\emph{Later cargoes, 45 at European LNG}} \\
-Rolling intrinsic & 0.00 & 0.12 & 0.54 & & \\
-Bachelier & $-0.06$ & 0.30 & 0.39 & $-0.06$ & \rng{$-0.15$}{0.02} \\
-Kirk & $-0.01$ & 0.17 & 0.42 & 0.00 & \rng{$-0.07$}{0.07} \\
+\multicolumn{7}{l}{\emph{Check: 45 of the same cargoes at LNG prices}} \\
+No hedge & $-0.08$ & $-0.08$ & \rng{$-0.29$}{0.09} & 0.65 & 0.53 & \rng{0.02}{0.93} \\
+Rolling intrinsic & 0.00 & & & 0.12 & & \\
+Bachelier & $-0.06$ & $-0.06$ & \rng{$-0.15$}{0.02} & 0.30 & 0.18 & \rng{$-0.03$}{0.35} \\
+Kirk & $-0.01$ & 0.00 & \rng{$-0.07$}{0.07} & 0.17 & 0.05 & \rng{$-0.02$}{0.11} \\
 \bottomrule
 \end{tabularx}
-\caption{Weekly rules against committing on day one, dollars per MMBtu, with 90\% resampling ranges. Cash is the root mean square of each cargo's worst running futures loss. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:rolling}
+\caption{Weekly rules against committing on day one, dollars per MMBtu, with 90\% resampling ranges for the differences. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:rolling}
 \end{table}
+
+\subsection{Does a smarter hedge make more?}\label{sec:rolling}
+It made more only in the crisis. Outside it rolling intrinsic earned the most of the three weekly rules, because it kept the gains it locked in and paid slightly less in fees, while the models gave up some profit in return for a hedge that was in place earlier.
 
 Figure~\ref{fig:running} adds the results up cargo by cargo. Outside the crisis rolling intrinsic gained \$26 million in total and Kirk \$16 million. In the crisis the totals were \$5 million and \$82 million, so Kirk finishes ahead only because of that one period.
 
 \figw{smarter.pdf}{Running total against committing on day one, after fees, with cargoes of 3.66 million MMBtu. Each month adds one cargo's result, so what matters is how much a line climbs and not where it ends. Source: Bloomberg; European Central Bank; own calculations.}{fig:running}
 
-The crisis lead has one source. Europe paid so much that Asia never beat it by enough on 16 of the 22 cargoes, so rolling intrinsic never traded and earned nothing from futures. Kirk averaged \$1.34 on those 16. On the six cargoes where rolling intrinsic did trade, it earned \$0.25 against \$0.17 for Kirk. The smarter hedge was paid for being in place while Asia was still far from attractive. This is one crisis, priced on TTF, which was far above the price of delivered LNG at the time.
+The crisis lead has one source. Europe paid so much that Asia never beat it by enough on 16 of the 22 cargoes, so rolling intrinsic never traded and earned nothing from futures. Kirk averaged \$1.34 on those 16. On the six cargoes where rolling intrinsic did trade, it earned \$0.25 against \$0.17 for Kirk. The smarter hedge was paid for being in place while Asia was still far from attractive. This is one crisis, priced on TTF, which was far above the price of delivered LNG at the time. On the twelve cargoes at the centre of it, Kirk's lead was \$1.52, or \$5.6 million a cargo, and it falls to \$0.24, or \$0.9 million, when both hedges allow for LNG prices (Section~\ref{sec:marked}).
 
-Kirk also had more downside than the simple rule in the crisis, \$0.19 against \$0.06, and Bachelier had far more. The ranges for both differences just include zero. Leaving out May 2023 from the later cargoes brings its downside from \$0.30 to \$0.12, close to the other two rules, so its poor showing there rests on one cargo.
+The answer doesn't depend on the ten-cent threshold. On profit, with thresholds of zero, \$0.05, and \$0.20, or with rolling intrinsic checked daily, Kirk's average stays between \$0.04 below and \$0.01 above it outside the crisis, and \$0.95 to \$0.96 above it in the crisis. I set the threshold before running this test, but I had already seen a version of the simple rule with no threshold, so the result wasn't a surprise by then.
 
-The answer doesn't depend on the ten-cent threshold. With thresholds of zero, \$0.05, and \$0.20, or with rolling intrinsic checked daily, Kirk's average stays between \$0.04 below and \$0.01 above it outside the crisis, and \$0.95 to \$0.96 above it in the crisis. I set the threshold before running this test, but I had already seen a version of the simple rule with no threshold, so the result wasn't a surprise by then.
+\subsection{Does it protect better?}\label{sec:protect}
+Outside the crisis it seems to. Kirk cut downside from \$0.16 with no hedge to \$0.07 \rng{\$0.01}{\$0.15}, and Bachelier did about the same. Rolling intrinsic cut it to \$0.11. That cut could be chance, and so could Kirk's advantage over rolling intrinsic. The models swapped a few large losses for many small ones. Kirk lost on 29 of the 72 cargoes and rolling intrinsic on nine, but Kirk's worst loss was \$0.38 and rolling intrinsic's \$0.78.
+
+In the crisis the order flipped. Downside was \$0.06 for rolling intrinsic, \$0.19 for Kirk, and \$0.68 for Bachelier, although the ranges for both differences just include zero. Rolling intrinsic looks safe partly because it did so little. On the 16 cargoes it never traded, Europe led on day one and the cargo was already sold there, so a trader who stayed out of the futures could not do worse than committing. Kirk did trade on those cargoes, and with the chance of a gain came the chance of a loss. On the six where Asia came within reach, the two protected about equally, with downsides of \$0.10 for Kirk and \$0.11 for rolling intrinsic, against \$0.60 with no hedge. This ranking holds at TTF prices only. At LNG prices Kirk had the smaller downside (Section~\ref{sec:marked}).
+
+On the repriced cargoes all three hedges protected. Downside fell from \$0.65 with no hedge to \$0.12 for rolling intrinsic, \$0.17 for Kirk, and \$0.30 for Bachelier. One cargo, delivered in May 2023, drives much of this. Without it the figure is \$0.27 with no hedge and \$0.10 to \$0.12 for the three rules, which leaves nothing to choose between them.
+
+These figures cover only the choice between Europe and Asia. Every rule, including no hedge, starts with the cargo sold forward in Europe, and that sale does most of the protecting. With nothing sold forward, downside outside the crisis would have been \$2.04. Part of that effect is built in, because the sale is priced on the same contract as the cargo.
 
 \subsection{Was the crisis lead luck?}\label{sec:leadluck}
 To see what luck alone could produce, I ran Kirk and rolling intrinsic on 10,000 random histories of the same cargoes. Each keeps the size of every real daily move and lets a coin toss decide its direction, so no trend survives (Section~\ref{sec:luck}). The two rules earn about the same there. Kirk averages \$0.02 less than rolling intrinsic on both groups of cargoes, which fits a market where no futures trade makes money on average. The real result outside the crisis is ordinary, since 29\% of histories are at least as bad for Kirk.
 
 The crisis lead is not ordinary. Only 1.0\% of histories give Kirk a lead of \$0.95 or more, and the share is 0.8\% when five days at a time share a coin toss and 2.7\% with 42 days. What made it rare was the simple rule's result. Rolling intrinsic earned as little as it really did in 0.1\% of histories, or about 1\% with 42 days at a time, because Asia usually comes within reach of some cargoes. In the few histories where it never does, Kirk's average lead is close to the real one, at \$0.87 to \$0.95.
 
-The smarter hedge therefore acted like insurance against the better market never arriving. It may cost a few cents in normal times, and it pays when the right to switch goes unused through a violent market. That happened once in these data. I chose the crisis dates after seeing the first results, so the 1\% makes the lead look more surprising than it is. The runs with 42 days use 4,000 histories.
+The smarter hedge therefore paid when the right to switch went unused through a violent market, and it may cost a few cents of profit the rest of the time. That happened once in these data. I chose the crisis dates after seeing the first results, so the 1\% makes the lead look more surprising than it is. The runs with 42 days use 4,000 histories.
 
 \subsection{Which hedge to use, and what to watch}\label{sec:rule}
 A trader has to choose the hedge before knowing how prices will move. Two things that can be seen on day one should matter: how close the two markets are after shipping, and how far the gap between them usually swings in three months, judged from the past year. If the gap is larger than its usual swing, the better market is unlikely to change. If the swing is small, there is little for a smarter hedge to earn after fees.
@@ -243,22 +259,23 @@ To find where the balance lies I simulated the weekly gap model and a one-time l
 That suggests a rule: use the smarter hedge if the usual swing is at least \$1 and the gap is within one swing of shipping, and use rolling intrinsic otherwise. Suppose the usual swing is \$2. With Asia \$0.50 behind the rule picks Kirk, and with Asia \$5 behind it picks rolling intrinsic.
 
 \begin{table}[htbp]\centering\small
-\begin{tabularx}{\linewidth}{Lrrrr}
+\begin{tabularx}{\linewidth}{Lrrrrrr}
 \toprule
- & Cargoes & Always rolling intrinsic & Always Kirk & Following the rule \\
+ & \multicolumn{2}{c}{Always rolling intrinsic} & \multicolumn{2}{c}{Always Kirk} & \multicolumn{2}{c}{Following the rule} \\
+ & Average & Downside & Average & Downside & Average & Downside \\
 \midrule
-Outside the crisis & 72 & 0.10 & 0.06 & 0.11 \\
-Crisis & 22 & 0.07 & 1.02 & 0.91 \\
-All TTF cargoes & 94 & 0.09 & 0.29 & 0.29 \\
-Later cargoes, at European LNG & 45 & 0.00 & $-0.01$ & 0.03 \\
+All other months (72) & 0.10 & 0.11 & 0.06 & 0.07 & 0.11 & 0.05 \\
+Crisis (22) & 0.07 & 0.06 & 1.02 & 0.19 & 0.91 & 0.19 \\
+All TTF cargoes (94) & 0.09 & 0.10 & 0.29 & 0.11 & 0.29 & 0.10 \\
+Same cargoes at LNG prices (45) & 0.00 & 0.12 & $-0.01$ & 0.17 & 0.03 & 0.15 \\
 \bottomrule
 \end{tabularx}
-\caption{Average result against committing on day one, dollars per MMBtu, after fees. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:rule}
+\caption{Average result and downside against committing on day one, dollars per MMBtu, after fees. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:rule}
 \end{table}
 
 On the 94 cargoes the rule picks Kirk for 38, where Kirk's lead over rolling intrinsic averaged \$0.50. On the 56 where it picks rolling intrinsic, the two came out within \$0.01. Following the rule earned \$0.20 more than always using rolling intrinsic \rng{\$0.02}{\$0.45}.
 
-The support is weaker than that sounds. I wrote the rule after seeing the main results, although the \$1 comes from the simulation and wasn't fitted to these cargoes. Of the 38 cargoes, 14 are from the crisis and supply almost all of the gain. On the other 24 Kirk's lead was only \$0.02. Overall the rule earned about the same as always using Kirk (Table~\ref{tab:rule}), a little more outside the crisis and a little less in it. On the later cargoes, repriced at European LNG, it earned \$0.03 more than always using rolling intrinsic, which could be chance \rng{$-$\$0.02}{\$0.09}. The rule is a guide to what to watch, and it needs testing on cargoes it hasn't seen.
+The support is weaker than that sounds. I wrote the rule after seeing the main results, although the \$1 comes from the simulation and wasn't fitted to these cargoes. Of the 38 cargoes, 14 are from the crisis and supply almost all of the gain. On the other 24 Kirk's lead was only \$0.02. Overall the rule earned about the same as always using Kirk (Table~\ref{tab:rule}), a little more outside the crisis and a little less in it, with similar downside. On the repriced cargoes it earned \$0.03 more than always using rolling intrinsic, which could be chance \rng{$-$\$0.02}{\$0.09}. The rule is a guide to what to watch, and it needs testing on cargoes it hasn't seen.
 
 \subsection{Which smart hedge}\label{sec:which}
 Choosing a smarter hedge leaves a second choice, between smarter hedges. I compared Kirk and Bachelier directly and added a third, a pull-back hedge, which expects an unusually wide gap to close partly before the deadline. It estimates the usual gap and the speed of the return from the past year of prices, using only what was known on the day. It usually holds a smaller position than the other two. I fixed its rules before running it, although I already knew that the gap in these data tends to reverse.
@@ -266,7 +283,7 @@ Choosing a smarter hedge leaves a second choice, between smarter hedges. I compa
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrrrrr}
 \toprule
- & \multicolumn{2}{c}{Outside the crisis (72)} & \multicolumn{2}{c}{Crisis (22)} & \multicolumn{2}{c}{Later cargoes (45)} \\
+ & \multicolumn{2}{c}{All other months (72)} & \multicolumn{2}{c}{Crisis (22)} & \multicolumn{2}{c}{At LNG prices (45)} \\
 Hedge & Average & Downside & Average & Downside & Average & Downside \\
 \midrule
 Kirk & 0.06 & 0.07 & 1.02 & 0.19 & $-0.01$ & 0.17 \\
@@ -274,10 +291,10 @@ Bachelier & 0.05 & 0.07 & 0.92 & 0.68 & $-0.06$ & 0.30 \\
 Pull-back & 0.06 & 0.08 & 0.36 & 0.03 & $-0.10$ & 0.61 \\
 \bottomrule
 \end{tabularx}
-\caption{Three smarter hedges, adjusted weekly, dollars per MMBtu after fees. The first two groups are priced at TTF and the later cargoes at European LNG. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:which}
+\caption{Three smarter hedges, adjusted weekly, dollars per MMBtu after fees. The first two groups are priced at TTF. The third reprices 45 of the same cargoes at European LNG. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:which}
 \end{table}
 
-Outside the crisis the choice hardly matters (Table~\ref{tab:which}). In the crisis Kirk and Bachelier earned about the same, but Bachelier had larger losses. Those came almost entirely from three overlapping cargoes delivered from February to April 2023, and without them the two downsides are \$0.05 and \$0.07. Most of the difference comes from Kirk selling slightly more JKM than it buys TTF, which gained as both prices fell. The same tilt would have lost money if prices had risen. The pull-back hedge had the smallest losses in the crisis, but it earned \$0.66 less than Kirk \rng{\$0.16}{\$1.12}. On the later cargoes it had the largest losses, mostly from one cargo delivered in May 2023.
+Outside the crisis the choice hardly matters (Table~\ref{tab:which}). In the crisis Kirk and Bachelier earned about the same, but Bachelier had larger losses. Those came almost entirely from three overlapping cargoes delivered from February to April 2023, and without them the two downsides are \$0.05 and \$0.07. Most of the difference comes from Kirk selling slightly more JKM than it buys TTF, which gained as both prices fell. The same tilt would have lost money if prices had risen. The pull-back hedge had the smallest losses in the crisis, but it earned \$0.66 less than Kirk \rng{\$0.16}{\$1.12}. On the repriced cargoes it had the largest losses, mostly from one cargo delivered in May 2023.
 
 Past results didn't help to choose. Picking whichever of the three had earned most over the last 12 finished cargoes averaged \$0.15 over the 94, against \$0.29 for always using Kirk, and it fell behind in the crisis, when the choice mattered most. I would start with Kirk, because neither alternative reliably beat it and its position adjusts to the level of prices. That is a starting point and not proof that Kirk is best. A desk that cares most about avoiding losses might prefer the pull-back hedge in a crisis, but it would have given up about two thirds of the profit.
 
@@ -288,7 +305,7 @@ The main comparison covers seven hedges, without the pull-back hedge. Table~\ref
 \setlength{\tabcolsep}{4.5pt}
 \begin{tabularx}{\linewidth}{Lrrrrrrrr}
 \toprule
- & \multicolumn{4}{c}{Outside the crisis (72)} & \multicolumn{4}{c}{Crisis (22)} \\
+ & \multicolumn{4}{c}{All other months (72)} & \multicolumn{4}{c}{Crisis (22)} \\
 Hedge & Average & Downside & Spread & Cash & Average & Downside & Spread & Cash \\
 \midrule
 No hedge & 0.12 & 0.16 & 0.48 & 0.00 & 0.03 & 0.31 & 0.70 & 0.00 \\
@@ -308,14 +325,14 @@ Rolling intrinsic did little better than a lock set once and left alone. It earn
 
 \section{Where Kirk's result came from}\label{sec:results}
 \subsection{Three very different answers}
-This section follows the Kirk hedge alone, to see what it was paid for. Waiting with it earned \$1.02 per MMBtu on the crisis cargoes, about \$3.7 million each (Figure~\ref{fig:sources}). Outside the crisis it paid \$0.06, or \$230,000 a cargo, and the typical cargo gained less than one cent. The later cargoes made nothing. In both of those groups the fees cost at least as much as waiting earned. Table~\ref{tab:N} splits each result into switching, futures, and fees.
+This section follows the Kirk hedge alone, to see what it was paid for. Waiting with it earned \$1.02 per MMBtu on the crisis cargoes, about \$3.7 million each (Figure~\ref{fig:sources}). Outside the crisis it paid \$0.06, or \$230,000 a cargo, and the typical cargo gained less than one cent. The repriced cargoes made nothing. In both of those groups the fees cost at least as much as waiting earned. Table~\ref{tab:N} splits each result into switching, futures, and fees.
 
-\figw{sources.pdf}{Average under the main strategy, after fees. The later group is the last 45 delivery months repriced at European LNG. Source: Bloomberg; European Central Bank; own calculations.}{fig:sources}
+\figw{sources.pdf}{Average under the main strategy, after fees. The third group reprices the last 45 of the same cargoes at European LNG. Source: Bloomberg; European Central Bank; own calculations.}{fig:sources}
 
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrrr}
 \toprule
- & All 94 & Outside crisis & Crisis & Later cargoes \\
+ & All 94 & Other months & Crisis & At LNG prices \\
  & TTF & TTF & TTF & European LNG \\
 \midrule
 Cargoes & 94 & 72 & 22 & 45 \\
@@ -343,7 +360,7 @@ Most cargoes never needed the choice. On day one Europe was the better market fo
 \figw{threads.pdf}{One line per cargo, showing the price gap after shipping on day one and at the deadline. Coloured lines crossed from one region to the other, and grey lines didn't. Distances from the centre line are on a compressed scale. Europe is priced at TTF. Source: Bloomberg; own calculations.}{fig:threads}
 
 \subsection{Hedge or bet?}\label{sec:bet}
-Almost all of the crisis gain was a futures profit, and a futures profit doesn't need a cargo. If the positions were really a hedge of the right to switch, they should lose when switching pays and gain when it doesn't. Figure~\ref{fig:offset} shows that they did. The correlation between the two is $-0.88$ outside the crisis and $-0.95$ on the later cargoes. One crisis cargo, bound for Asia on both dates, gained almost \$3 as Asia's lead widened and lost almost the same on futures. Waiting unhedged would have been much riskier in both groups: the hedge cut the spread of results from \$0.48 to \$0.22 and from \$0.71 to \$0.23.
+Almost all of the crisis gain was a futures profit, and a futures profit doesn't need a cargo. If the positions were really a hedge of the right to switch, they should lose when switching pays and gain when it doesn't. Figure~\ref{fig:offset} shows that they did. The correlation between the two is $-0.88$ outside the crisis and $-0.95$ on the repriced cargoes. One crisis cargo, bound for Asia on both dates, gained almost \$3 as Asia's lead widened and lost almost the same on futures. Waiting unhedged would have been much riskier in both groups: the hedge cut the spread of results from \$0.48 to \$0.22 and from \$0.71 to \$0.23.
 
 \figw{offset.pdf}{One point per cargo, before fees, with values rounded. A hedge that exactly offset switching would put every cargo on the diagonal. Crisis cargoes stacked above zero never switched, and their gain came from the hedge alone. Source: Bloomberg; European Central Bank; own calculations.}{fig:offset}
 
@@ -354,25 +371,25 @@ To see where the futures gain came from, I split it in two. Holding the first da
 The hedge would be expected to profit on a path like this one. In 8\% of 10,000 simulated crises, switching paid about as little as it really did. Waiting still made money before fees in every one of them, \$1.30 on average, and most of it came from the first day's position. That test picks out the histories in which the hedge should win, so it shows consistency and not proof. The crisis gain fits a hedged option, since futures should make money when the right to switch goes unused, but one episode can't separate a working hedge from luck. A trader holding the same futures without a cargo would have made the same money, but would have carried the losses of the paths where Asia won with nothing to offset them.
 
 \subsection{Against the model's value}
-The Kirk hedge earned less than the model's value outside the crisis, \$0.06 against \$0.19, and on the later cargoes, $-$\$0.01 against \$0.29. In the crisis it earned \$1.02 against \$0.97. Changing one step at a time shows what the shortfall is sensitive to, although the split depends on the order of the steps.
+The Kirk hedge earned less than the model's value outside the crisis, \$0.06 against \$0.19, and on the repriced cargoes, $-$\$0.01 against \$0.29. In the crisis it earned \$1.02 against \$0.97. Changing one step at a time shows what the shortfall is sensitive to, although the split depends on the order of the steps.
 
-Fees explain about half of the difference outside the crisis, \$0.07 of \$0.13, and \$0.08 of \$0.30 on the later cargoes. Moving from daily to weekly trading costs more, \$0.11 and \$0.19, because daily trading at the closing price made money from moves that came back within days. Some of that would be impossible to capture, since JKM and TTF don't settle at the same time.
+Fees explain about half of the difference outside the crisis, \$0.07 of \$0.13, and \$0.08 of \$0.30 on the repriced cargoes. Moving from daily to weekly trading costs more, \$0.11 and \$0.19, because daily trading at the closing price made money from moves that came back within days. Some of that would be impossible to capture, since JKM and TTF don't settle at the same time.
 
-On the later cargoes the past year also overstated how much prices would move. With the weekly moves of each cargo's own hedging period in the formula, their day-one value falls from \$0.29 to \$0.16, a drop of \$0.13 \rng{\$0.05}{\$0.22}. Most of the drop comes from cargoes delivered from May 2023 to August 2024, whose past year still included crisis prices. I chose this check after seeing the results, and it uses prices nobody could have known on day one.
+On the repriced cargoes the past year also overstated how much prices would move. With the weekly moves of each cargo's own hedging period in the formula, their day-one value falls from \$0.29 to \$0.16, a drop of \$0.13 \rng{\$0.05}{\$0.22}. Most of the drop comes from cargoes delivered from May 2023 to August 2024, whose past year still included crisis prices. I chose this check after seeing the results, and it uses prices nobody could have known on day one.
 
 \subsection{Could it be chance?}\label{sec:luck}
-I built 10,000 artificial histories by taking each day's real percentage moves in JKM and TTF and flipping the signs of both together at random. For the later cargoes the daily change in the gap between European LNG and TTF gets its own coin toss. The size of every move and the crisis itself stay as they were, but any tendency to trend or reverse is lost. This is what I mean by a fair market. It isn't a model of how traders would price the risk.
+I built 10,000 artificial histories by taking each day's real percentage moves in JKM and TTF and flipping the signs of both together at random. For the repriced cargoes the daily change in the gap between European LNG and TTF gets its own coin toss. The size of every move and the crisis itself stay as they were, but any tendency to trend or reverse is lost. This is what I mean by a fair market. It isn't a model of how traders would price the risk.
 
-The typical fair history pays \$0.17 outside the crisis and \$0.24 on the later cargoes. None of the 10,000 did as badly as the real \$0.06 and $-$\$0.01 (Figure~\ref{fig:fair}). The crisis cargoes sit within the ordinary range, and 15\% of histories earned less.
+The typical fair history pays \$0.17 outside the crisis and \$0.24 on the repriced cargoes. None of the 10,000 did as badly as the real \$0.06 and $-$\$0.01 (Figure~\ref{fig:fair}). The crisis cargoes sit within the ordinary range, and 15\% of histories earned less.
 
 \figw{fair.pdf}{Average extra result in 10,000 simulated histories of each group, dollars per MMBtu, under the main strategy. Red marks the real result. Grey histories toss a coin for every day, and blue ones for five days at a time, which keeps reversals within a week. Source: Bloomberg; European Central Bank; own calculations.}{fig:fair}
 
-Tossing the coin for five days at a time lets reversals within a week survive. The typical history then pays \$0.10 in both groups, and 4\% outside the crisis and under 1\% of the later ones do as badly as reality. In 4,000 histories with 21 days at a time those shares are 16\% and 3\%. Keeping reversals within a week therefore closes over half of the distance between the typical history and the real result (\$0.07 of \$0.11 outside the crisis, and \$0.14 of \$0.25 on the later cargoes). Tossing single days is too generous a benchmark, because it removes reversals that real prices had. The later cargoes remain unusually poor even against the fairer one. None of this explains the gap to $W$ directly, because the model's volatility comes from weekly moves and already leaves out most of what reverses within a week.
+Tossing the coin for five days at a time lets reversals within a week survive. The typical history then pays \$0.10 in both groups, and 4\% outside the crisis and under 1\% of the repriced ones do as badly as reality. In 4,000 histories with 21 days at a time those shares are 16\% and 3\%. Keeping reversals within a week therefore closes over half of the distance between the typical history and the real result (\$0.07 of \$0.11 outside the crisis, and \$0.14 of \$0.25 on the repriced cargoes). Tossing single days is too generous a benchmark, because it removes reversals that real prices had. The repriced cargoes remain unusually poor even against the fairer one. None of this explains the gap to $W$ directly, because the model's volatility comes from weekly moves and already leaves out most of what reverses within a week.
 
 I can't say what caused the reversals. Settlement at different hours, thin JKM trading, and ships chasing a wide gap are all possible. The five-day test was chosen after seeing how much weekly trading cost.
 
 \section{The crisis at European LNG prices}\label{sec:fail}
-\subsection{Marked down to LNG prices}
+\subsection{Marked down to LNG prices}\label{sec:marked}
 The \$1.02 assumes that European sales earned TTF. In 2022 they often didn't. S\&P Global assessed delivered LNG \$17.05 below TTF on 27 July and \$25.05 below on 30 September \cite{sp2022jul,sp2022sep}. The EU energy regulator ACER publishes the average monthly discount for 2022 and 2023, based on ICIS prices \cite{acer}, and it reached \$17.8 per MMBtu in September 2022. I repeated the twelve cargoes delivered from April 2022 to March 2023 with each European sale marked down by that month's figure. On TTF prices all twelve belonged in Europe at the deadline. At ACER's prices four were worth more in Asia, or two when Asia costs \$3.62 more to reach, the freight difference S\&P Global published on 30 September \cite{sp2022sep}. The hedges could still trade only TTF and JKM. This is a scenario and not a backtest. It credits the owner who commits on day one with that month's average LNG price, which nobody knew until the month was over and nobody could have locked with these futures.
 
 \begin{table}[htbp]\centering\small
@@ -385,17 +402,21 @@ No hedge & $-0.04$ & 2.00 & $-0.11$ & 1.28 \\
 \midrule
 \multicolumn{5}{l}{\emph{Hedge knows nothing about the discount}} \\
 Full lock & $-0.04$ & 2.00 & $-0.11$ & 1.28 \\
-Two-market model, weekly & 1.49 & 1.12 & 0.73 & 0.60 \\
+Rolling intrinsic & $-0.04$ & 2.00 & $-0.11$ & 1.28 \\
+Kirk, weekly & 1.49 & 1.12 & 0.73 & 0.60 \\
 \midrule
 \multicolumn{5}{l}{\emph{Hedge knows last month's discount}} \\
 Full lock & 0.26 & 4.55 & 1.09 & 1.28 \\
-Two-market model, weekly & 1.41 & 2.93 & 0.69 & 2.02 \\
+Rolling intrinsic & 1.17 & 5.18 & $-0.80$ & 2.64 \\
+Kirk, weekly & 1.41 & 2.93 & 0.69 & 2.02 \\
 \bottomrule
 \end{tabularx}
 \caption{Extra result of waiting on the twelve cargoes at the centre of the crisis, with Europe at ACER's monthly LNG prices, dollars per MMBtu, next close. Source: Bloomberg; European Central Bank; ACER; own calculations.}\label{tab:acer}
 \end{table}
 
-Waiting still paid on average (Table~\ref{tab:acer}), compared with \$1.52 for the same cargoes at TTF. The risk is another matter. Downside rises from \$0.25 at TTF to between \$0.60 and \$2.93, and telling the hedge last month's discount made it worse, because the discount moved too fast for an old average to help. At shipping of \$1.20 the weekly model earned \$1.41 to \$1.49, and at \$3.62 it earned \$0.69 to \$0.73. At the higher cost a simple lock that used that average earned \$1.09, more than the model's \$0.69, and with less downside. A desk in 2022 could see daily LNG assessments, which I don't have, so this says little about how a well-informed desk would have done.
+With the Kirk hedge, waiting still paid on average (Table~\ref{tab:acer}), compared with \$1.52 for the same cargoes at TTF. The risk is another matter. Kirk's downside rises from \$0.25 at TTF to between \$0.60 and \$2.93, and telling the hedge last month's discount made it worse, because the discount moved too fast for an old average to help. At the higher shipping cost a simple lock that used that average earned more than Kirk, with less downside. A desk in 2022 could see daily LNG assessments, which I don't have, so this says little about how a well-informed desk would have done.
+
+The comparison with rolling intrinsic also changes. A hedge that ignores the discount trades as before, so Kirk keeps its lead of \$1.52 at shipping of \$1.20. When both hedges use last month's discount, Asia looks much closer and rolling intrinsic trades on all twelve cargoes. Kirk's lead then falls to \$0.24 \rng{$-$\$1.67}{\$2.32}, or \$0.9 million a cargo, and 45\% to 55\% of random histories do as well. At shipping of \$3.62 the lead is \$1.49 \rng{\$0.45}{\$2.62}, and 4\% to 13\% do as well. The downside ranking reverses, since Kirk's is smaller in all four cases, by \$0.63 to \$2.24, although each range includes zero. The crisis therefore doesn't show which hedge protects better, because the answer depends on the price used for Europe.
 
 \subsection{Repeating September 2022}
 As a stress test I took the six cargoes with deadlines from July to December 2022, set the extra cost of reaching Asia at \$3.62, and let European LNG fall below TTF by a chosen amount over each hedge. The desk has sold TTF against the whole cargo. A cargo that had to go to Europe would lose the full discount (Figure~\ref{fig:stress}). A cargo free to go to Asia loses \$13.46 on average at the \$25.05 discount, because all six switch. The weekly hedge, even when told of the discount each day, reduces that loss only to \$11.14.
@@ -406,12 +427,12 @@ The right to switch is itself the best protection against a collapse in European
 
 \section{Checks}\label{sec:checks}
 \subsection{Other assumptions}
-The three-way pattern survives every change in Table~\ref{tab:robust} except higher fees. The crisis result ranges from \$0.38 to \$1.82, and it grows with the length of the hedge. Outside the crisis the result stays between \$0.04 and \$0.11 at fees up to the assumed level, and the later cargoes stay within \$0.06 of zero. Fees decide the sign: at \$0.05 a leg, twice the assumption, waiting loses money in both groups. In the crisis the fee would have to reach about \$0.39 a leg to remove the average gain.
+The three-way pattern survives every change in Table~\ref{tab:robust} except higher fees. The crisis result ranges from \$0.38 to \$1.82, and it grows with the length of the hedge. Outside the crisis the result stays between \$0.04 and \$0.11 at fees up to the assumed level, and the repriced cargoes stay within \$0.06 of zero. Fees decide the sign: at \$0.05 a leg, twice the assumption, waiting loses money in both groups. In the crisis the fee would have to reach about \$0.39 a leg to remove the average gain.
 
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrr}
 \toprule
-Change & Outside crisis & Crisis & Later cargoes \\
+Change & Other months & Crisis & At LNG prices \\
 \midrule
 Main case & 0.06 & 1.02 & $-0.01$ \\
 Trade at the signal's own close & 0.10 & 1.23 & 0.06 \\
@@ -443,19 +464,21 @@ Trading volume is the main practical limit. One cargo is about 366 JKM contracts
 Cash is the second limit. The hedge's worst running loss was \$3.41 per MMBtu, or about \$12.5 million on one cargo. That leaves out the forward sale of Europe, which is part of both choices. If it is made with futures, the desk would have faced calls of up to \$237 million on one cargo in 2022, and more than \$50 million on 15 of the 94. The results also assume the euro side of the TTF position is hedged.
 
 \subsection{Rebuilding the results in R}
-The calendars, volatility estimates, formulas, and hedging loop were rebuilt in base R from the cleaned prices. All 94 TTF cargoes match the Python results for fourteen versions of the hedges, and all 45 later cargoes match for seven, to within a millionth of a dollar. These checks catch coding mistakes. They share the same definitions, so they can't catch a poor choice of method.
+The calendars, volatility estimates, formulas, and hedging loop were rebuilt in base R from the cleaned prices. All 94 TTF cargoes match the Python results for fourteen versions of the hedges, and all 45 repriced cargoes match for seven, to within a millionth of a dollar. These checks catch coding mistakes. They share the same definitions, so they can't catch a poor choice of method.
 
 \section{Discussion and conclusion}\label{sec:concl}
-A cargo that can still switch needs a hedge that keeps changing, but the smarter way of changing it paid off only in the gas crisis. In calmer markets rolling intrinsic earned slightly more than either option model, or the same, and needed no volatility estimate. Kirk's lead in the crisis came from cargoes on which Asia never came within reach, because only the option model held a hedge there at all. That is one crisis, dated after the first results and priced on TTF, and random prices rarely produce a lead as large. A desk choosing between the two is deciding whether a few cents per MMBtu in normal markets is a fair price for that protection, and one episode can't settle it. The signs to watch are how close the two markets are after shipping and how far the gap between them usually swings (Section~\ref{sec:rule}).
+A cargo that can still switch needs a hedge that keeps changing, and the choice of hedge depends on whether the trader wants profit or protection. Outside the crisis the smarter hedges had the smaller downside and made slightly less. In the crisis, with Europe priced at TTF, Kirk made far more and took more risk to do it, because it held a hedge on cargoes that Asia never came close to winning. At LNG prices its lead was much smaller in one of the two shipping cases, and its downside was the smaller of the two. That is one crisis, dated after the first results. On the repriced cargoes rolling intrinsic protected at least as well as Kirk, earned the same, and needed no volatility estimate.
 
-With the Kirk hedge, keeping a US LNG cargo's destination open earned about a dollar per MMBtu in the gas crisis and close to nothing on the later cargoes. In between, outside the crisis, it earned a few cents. The crisis money came almost entirely from futures, as the right to switch lost its value and the hedge against it gained. That is how a hedged option is meant to pay, but it also means the gain depended on being hedged, on the path prices took, and on trading in markets that were under great strain.
+The smarter hedge is therefore not a free improvement. A desk that mainly wants to avoid losses gave up a few cents per MMBtu for a smaller downside outside the crisis, but whether that hedge also protects better in a crisis depends on the price used for Europe, and one episode can't settle it. The signs to watch are how close the two markets are after shipping and how far the gap between them usually swings (Section~\ref{sec:rule}).
 
-Average earnings came close to the model's value only in the crisis, and there partly because prices moved the hedge's way. Outside it, fees took about half of the difference, and the answer changes sign if trading costs twice what I assumed. On the later cargoes the past year overstated how much prices would move from week to week, and the rest of the shortfall is only partly explained. The cost of hedging therefore belongs in any price paid for flexibility, and last year's volatility can be a poor guide after a crisis.
+With the Kirk hedge, keeping a US LNG cargo's destination open earned about a dollar per MMBtu in the gas crisis and close to nothing on the repriced cargoes. In between, outside the crisis, it earned a few cents. The crisis money came almost entirely from futures, as the right to switch lost its value and the hedge against it gained. That is how a hedged option is meant to pay, but it also means the gain depended on being hedged, on the path prices took, and on trading in markets that were under great strain.
+
+Average earnings came close to the model's value only in the crisis, and there partly because prices moved the hedge's way. Outside it, fees took about half of the difference, and the answer changes sign if trading costs twice what I assumed. On the repriced cargoes the past year overstated how much prices would move from week to week, and the rest of the shortfall is only partly explained. The cost of hedging therefore belongs in any price paid for flexibility, and last year's volatility can be a poor guide after a crisis.
 
 \subsection{Limitations}
-$N$ is the backtested result of one strategy, and nobody is known to have earned it. The positions follow the option's sensitivities, but over half of the crisis futures gain needed prices to move the right way after day one. History offers one crisis and one calmer period, so the report can describe what waiting earned but can't forecast it.
+$N$ is the backtested result of one strategy, and nobody is known to have earned it. The positions follow the option's sensitivities, but over half of the crisis futures gain needed prices to move the right way after day one. History offers one crisis of this kind, so the report can describe what waiting earned but can't forecast it.
 
-The question and the main measure changed during the work. The study began as a comparison of hedges on average profit, and the one test fixed before any result was seen compared the gap model adjusted weekly with the same model set once. It gave a gain of \$0.23 \rng{\$0.04}{\$0.49} at the signal's own close on the single weekly schedule fixed in advance. That schedule turned out to be the luckiest of five. With a fifth of the cargo on each, the gain is \$0.14, or \$0.09 a day late, and 19\% and 28\% of fair histories do as well. The split into switching, futures, and fees, the crisis dates, the downside measure, the five-day coin tosses, the volatility check, the \$1 rule, the ACER prices, the comparison with rolling intrinsic, the random histories behind it, and the comparison of smarter hedges were all chosen later.
+The question and the main measure changed during the work. The study began as a comparison of hedges on average profit, and the one test fixed before any result was seen compared the gap model adjusted weekly with the same model set once. It gave a gain of \$0.23 \rng{\$0.04}{\$0.49} at the signal's own close on the single weekly schedule fixed in advance. That schedule turned out to be the luckiest of five. With a fifth of the cargo on each, the gain is \$0.14, or \$0.09 a day late, and 19\% and 28\% of fair histories do as well. The split into switching, futures, and fees, the crisis dates, the downside measure, the five-day coin tosses, the volatility check, the \$1 rule, the ACER prices and the comparison of hedges at them, the comparison with rolling intrinsic, the random histories behind it, and the comparison of smarter hedges were all chosen later.
 
 JKM prices come from a thinly traded contract, and no implied volatility was available. There is no European LNG futures price before December 2022, so the worst months are covered only by TTF, monthly averages, and a scenario. The cargoes are hypothetical and ignore terminal slots, partial cargoes, cancellation, and loading delays, all of which would limit the freedom to switch.
 

@@ -11,7 +11,7 @@
 \begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
 \begin{center}\Large\bfseries Summary\end{center}
 
-{\large A US gas cargo can sail to Europe or Asia. While the trader decides, is a smarter hedge worth more than a simple one?\par}
+{\large A US gas cargo can sail to Europe or Asia. While the trader decides, does a smarter hedge make more than a simple one, and does it protect the cargo better?\par}
 \vfill
 
 \sumhead{How it works}
@@ -43,33 +43,39 @@
 \end{center}
 \vfill
 
-\sumhead{What each hedge earned per cargo}
+\sumhead{What each hedge made, and how badly it lost when it lost}
 \begin{center}
-\begin{tikzpicture}[font=\small,y=0.62cm]
-  \foreach \x/\a/\la/\b/\lb/\t in {
-    0/0.36/\$0.4m/0.23/\$0.2m/{Normal markets\\72 cargoes},
-    5/0.2/\$0.2m/3.7/\$3.7m/{2021--23 gas crisis\\22 cargoes},
-    10/0/About 0/0/About 0/{Last 45 months,\\at European LNG prices}}{
-    \fill[ssimple] (\x,0) rectangle +(1.1,\a);
-    \fill[ssmart] (\x+1.3,0) rectangle +(1.1,\b);
-    \node[above] at (\x+0.45,\a) {\la};
-    \node[above] at (\x+1.95,\b) {\lb};
-    \node[below,align=center] at (\x+1.2,-0.1) {\t};}
-  \draw (-0.6,0) -- (13,0);
-  \fill[ssimple] (-0.4,3.65) rectangle +(0.35,0.45); \node[right] at (0,3.87) {Simple hedge};
-  \fill[ssmart] (-0.4,2.75) rectangle +(0.35,0.45); \node[right] at (0,2.97) {Smarter hedge (Kirk)};
+\begin{tikzpicture}[font=\small,y=0.56cm]
+  \foreach \px/\ti/\d in {-0.2/{Average profit per cargo}/a,7.9/{Downside per cargo, on a larger scale}/b}{
+    \begin{scope}[xshift=\px cm]
+      \node[font=\small\bfseries] at (3.3,5.15) {\ti};
+      \if a\d
+        \def\rows{0/0.36/\$0.4m/0.23/\$0.2m/{All other\\months},2.35/0.24/\$0.2m/3.73/\$3.7m/{2021--23\\crisis},5.1/0/0/0/0/{Check at\\LNG prices}}
+      \else
+        \def\rows{0/1.55/\$0.4m/1.06/\$0.3m/{All other\\months},2.35/0.84/\$0.2m/2.77/\$0.7m/{2021--23\\crisis},5.1/1.75/\$0.4m/2.45/\$0.6m/{Check at\\LNG prices}}
+      \fi
+      \foreach \x/\h/\la/\q/\lb/\t in \rows {
+        \fill[ssimple] (\x,0) rectangle +(0.95,\h);
+        \fill[ssmart] (\x+1.0,0) rectangle +(0.95,\q);
+        \node[above,inner xsep=0,font=\footnotesize] at (\x+0.44,\h) {\la};
+        \node[above,inner xsep=0,font=\footnotesize] at (\x+1.51,\q) {\lb};
+        \node[below,align=center] at (\x+0.97,-0.1) {\t};}
+      \draw (-0.2,0) -- (4.5,0) (4.9,0) -- (7.25,0);
+    \end{scope}}
+  \fill[ssimple] (3.6,-3.0) rectangle +(0.35,0.45); \node[right] at (4.0,-2.78) {Simple hedge};
+  \fill[ssmart] (7.0,-3.0) rectangle +(0.35,0.45); \node[right] at (7.4,-2.78) {Smarter hedge (Kirk)};
 \end{tikzpicture}
 \end{center}
 \vfill
 
 \sumhead{What I found}\vspace{3pt}
-\sumrow{ssimple!75!black}{\$0.1m less}{In normal markets the smarter hedge earned slightly less per cargo than the simple one.}
+\sumrow{ssimple!75!black}{Other months}{The smarter hedge made \$0.1m less per cargo but had the smaller downside, \$0.3m against \$0.4m. With no hedge it was \$0.6m. These are the 72 cargoes outside the crisis.}
 \vspace{11pt}
-\sumrow{ssmart}{\$3.5m more}{In the crisis it earned far more. The whole lead came from 16 cargoes that the simple hedge never touched.}
+\sumrow{ssmart}{Gas crisis}{It made \$3.5m more but had the larger downside. At LNG prices the lead on the 12 worst-hit cargoes fell from \$5.6m to \$0.9m, and its downside became the smaller one.}
 \vspace{11pt}
-\sumrow{ssmart}{But fragile}{On the 12 cargoes at the centre of the crisis the lead was \$5.6m, and only \$0.9m once both hedges allowed for the lower price of LNG itself.}
+\sumrow{ssmart}{The trade-off}{At European gas prices, neither hedge won on both profit and protection.}
 \vfill
 
-\textbf{Main caution.} The cargoes are hypothetical, and the big gain comes from one crisis, so it may not repeat.\par
+\textbf{Main caution.} The 94 cargoes are hypothetical, the check reuses 45 of them, the big gain comes from one crisis, and the gap in downside between the two hedges could be chance.\par
 \endgroup
 \clearpage
