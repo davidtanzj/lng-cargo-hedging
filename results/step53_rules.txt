@@ -1,0 +1,92 @@
+undone 1, swing 1: until less rolling by distance {-2.0: -0.01, -1.5: -0.02, -1.0: -0.03, -0.5: -0.04, 0.0: -0.02, 0.5: 0.0, 1.0: 0.0, 1.5: -0.0, 2.0: 0.0}
+undone 1, swing 2: until less rolling by distance {-2.0: -0.01, -1.5: -0.02, -1.0: -0.02, -0.5: -0.03, 0.0: -0.01, 0.5: 0.0, 1.0: 0.0, 1.5: -0.0, 2.0: 0.0}
+undone 1, swing 4: until less rolling by distance {-2.0: -0.0, -1.5: -0.01, -1.0: -0.02, -0.5: -0.04, 0.0: -0.01, 0.5: 0.0, 1.0: 0.0, 1.5: 0.0, 2.0: -0.0}
+undone 1: average less rolling intrinsic {'kirk': (-0.008, [-0.012, -0.007, -0.005]), 'until': (-0.01, [-0.012, -0.01, -0.009]), 'distance': (-0.004, [-0.006, -0.004, -0.003]), 'split': (-0.004, [-0.006, -0.004, -0.002])}
+undone 0.5, swing 1: until less rolling by distance {-2.0: 0.0, -1.5: 0.01, -1.0: 0.02, -0.5: -0.01, 0.0: -0.07, 0.5: -0.03, 1.0: -0.01, 1.5: -0.0, 2.0: 0.0}
+undone 0.5, swing 2: until less rolling by distance {-2.0: 0.0, -1.5: 0.03, -1.0: 0.06, -0.5: 0.02, 0.0: -0.11, 0.5: -0.07, 1.0: -0.01, 1.5: -0.0, 2.0: 0.0}
+undone 0.5, swing 4: until less rolling by distance {-2.0: 0.0, -1.5: 0.01, -1.0: 0.13, -0.5: 0.06, 0.0: -0.21, 0.5: -0.13, 1.0: -0.02, 1.5: -0.0, 2.0: 0.0}
+undone 0.5: average less rolling intrinsic {'kirk': (-0.014, [-0.009, -0.009, -0.024]), 'until': (-0.012, [-0.01, -0.008, -0.017]), 'distance': (0.008, [0.002, 0.009, 0.013]), 'split': (-0.007, [-0.005, -0.004, -0.012])}
+
+delay 0 | other months (72), starts a swing behind on 27; rolling 0.152 / 0.029
+  kirk      0.103 / 0.026  less rolling: average -0.05 [-0.08, -0.01], downside -0.00 [-0.02, +0.01]
+  until     0.095 / 0.041  less rolling: average -0.06 [-0.10, -0.02], downside +0.01 [+0.00, +0.02]
+  distance  0.139 / 0.031  less rolling: average -0.01 [-0.03, +0.00], downside +0.00 [+0.00, +0.01]
+  split     0.128 / 0.015  less rolling: average -0.02 [-0.04, -0.01], downside -0.01 [-0.02, -0.00]
+
+delay 0 | crisis (22), starts a swing behind on 4; rolling 0.102 / 0.036
+  kirk      1.226 / 0.138  less rolling: average +1.12 [+0.41, +1.79], downside +0.10 [-0.04, +0.20]
+  until     1.224 / 0.133  less rolling: average +1.12 [+0.40, +1.80], downside +0.10 [+0.00, +0.19]
+  distance  0.215 / 0.064  less rolling: average +0.11 [+0.00, +0.24], downside +0.03 [+0.00, +0.08]
+  split     0.664 / 0.065  less rolling: average +0.56 [+0.20, +0.89], downside +0.03 [-0.03, +0.09]
+
+delay 0 | 2022 (12), starts a swing behind on 2; rolling 0.029 / 0.000
+  kirk      1.790 / 0.186  less rolling: average +1.76 [+0.94, +2.56], downside +0.19 [+0.00, +0.31]
+  until     1.802 / 0.174  less rolling: average +1.77 [+0.96, +2.56], downside +0.17 [+0.00, +0.30]
+  distance  0.073 / 0.073  less rolling: average +0.04 [-0.05, +0.18], downside +0.07 [+0.00, +0.10]
+  split     0.910 / 0.086  less rolling: average +0.88 [+0.47, +1.28], downside +0.09 [+0.00, +0.15]
+
+delay 0 | 2026 (10), starts a swing behind on 4; rolling 0.369 / 0.000
+  kirk      0.233 / 0.008  less rolling: average -0.14 [-0.19, -0.07], downside +0.01 [+0.00, +0.01]
+  until     0.238 / 0.008  less rolling: average -0.13 [-0.20, -0.06], downside +0.01 [+0.00, +0.01]
+  distance  0.322 / 0.000  less rolling: average -0.05 [-0.12, +0.03], downside +0.00 [+0.00, +0.00]
+  split     0.301 / 0.004  less rolling: average -0.07 [-0.10, -0.04], downside +0.00 [+0.00, +0.01]
+
+delay 0 | LNG futures test (45), starts a swing behind on 13; rolling 0.112 / 0.052
+  kirk      0.063 / 0.052  less rolling: average -0.05 [-0.14, +0.04], downside -0.00 [-0.02, +0.02]
+  until     0.056 / 0.057  less rolling: average -0.06 [-0.10, -0.02], downside +0.00 [+0.00, +0.01]
+  distance  0.102 / 0.052  less rolling: average -0.01 [-0.03, +0.00], downside +0.00 [+0.00, +0.00]
+  split     0.087 / 0.036  less rolling: average -0.02 [-0.07, +0.02], downside -0.02 [-0.03, -0.00]
+
+delay 1 | other months (72), starts a swing behind on 27; rolling 0.098 / 0.106
+  kirk      0.062 / 0.072  less rolling: average -0.04 [-0.07, +0.00], downside -0.03 [-0.08, +0.04]
+  until     0.048 / 0.121  less rolling: average -0.05 [-0.09, -0.01], downside +0.01 [+0.00, +0.05]
+  distance  0.088 / 0.107  less rolling: average -0.01 [-0.02, +0.00], downside +0.00 [+0.00, +0.01]
+  split     0.080 / 0.081  less rolling: average -0.02 [-0.04, +0.00], downside -0.03 [-0.04, +0.01]
+
+delay 1 | crisis (22), starts a swing behind on 4; rolling 0.067 / 0.057
+  kirk      1.019 / 0.189  less rolling: average +0.95 [+0.30, +1.60], downside +0.13 [-0.02, +0.26]
+  until     1.039 / 0.191  less rolling: average +0.97 [+0.33, +1.61], downside +0.13 [+0.00, +0.26]
+  distance  0.186 / 0.060  less rolling: average +0.12 [+0.03, +0.23], downside +0.00 [+0.00, +0.03]
+  split     0.543 / 0.105  less rolling: average +0.48 [+0.15, +0.80], downside +0.05 [-0.01, +0.13]
+
+delay 1 | 2022 (12), starts a swing behind on 2; rolling 0.003 / 0.000
+  kirk      1.525 / 0.247  less rolling: average +1.52 [+0.79, +2.32], downside +0.25 [+0.00, +0.43]
+  until     1.525 / 0.247  less rolling: average +1.52 [+0.79, +2.32], downside +0.25 [+0.00, +0.43]
+  distance  0.081 / 0.027  less rolling: average +0.08 [-0.01, +0.23], downside +0.03 [+0.00, +0.04]
+  split     0.764 / 0.123  less rolling: average +0.76 [+0.39, +1.16], downside +0.12 [+0.00, +0.21]
+
+delay 1 | 2026 (10), starts a swing behind on 4; rolling 0.166 / 0.018
+  kirk      0.067 / 0.114  less rolling: average -0.10 [-0.17, -0.03], downside +0.10 [-0.01, +0.14]
+  until     0.036 / 0.126  less rolling: average -0.13 [-0.19, -0.06], downside +0.11 [+0.07, +0.14]
+  distance  0.151 / 0.018  less rolling: average -0.02 [-0.06, +0.02], downside +0.00 [+0.00, +0.00]
+  split     0.117 / 0.051  less rolling: average -0.05 [-0.09, -0.01], downside +0.03 [-0.00, +0.05]
+
+delay 1 | LNG futures test (45), starts a swing behind on 13; rolling -0.001 / 0.119
+  kirk      -0.006 / 0.167  less rolling: average -0.00 [-0.07, +0.07], downside +0.05 [-0.02, +0.11]
+  until     -0.034 / 0.125  less rolling: average -0.03 [-0.07, -0.00], downside +0.01 [-0.01, +0.03]
+  distance  -0.012 / 0.119  less rolling: average -0.01 [-0.02, -0.00], downside +0.00 [+0.00, +0.00]
+  split     -0.004 / 0.129  less rolling: average -0.00 [-0.03, +0.03], downside +0.01 [-0.03, +0.04]
+
+other months (72)
+  rolling: average / downside by days of delay {0: (0.15, 0.03), 1: (0.1, 0.11), 2: (0.08, 0.08), 3: (0.06, 0.08)} | delay 0 less delay 1: average +0.05 [+0.02, +0.09] downside -0.08 [-0.14, +0.00]
+  kirk: average / downside by days of delay {0: (0.1, 0.03), 1: (0.06, 0.07), 2: (0.06, 0.07), 3: (0.05, 0.07)} | delay 0 less delay 1: average +0.04 [+0.01, +0.07] downside -0.05 [-0.08, -0.01]
+  Kirk weekly less Kirk once: once 0.07 / 0.12 | average -0.01 [-0.05, +0.03] downside -0.05 [-0.08, -0.02]
+  rolling less no hedge: average -0.02 [-0.10, +0.07] downside -0.05 [-0.14, +0.01]
+
+crisis (22)
+  rolling: average / downside by days of delay {0: (0.1, 0.04), 1: (0.07, 0.06), 2: (0.09, 0.09), 3: (0.05, 0.13)} | delay 0 less delay 1: average +0.03 [+0.01, +0.06] downside -0.02 [-0.04, +0.01]
+  kirk: average / downside by days of delay {0: (1.23, 0.14), 1: (1.02, 0.19), 2: (0.99, 0.17), 3: (0.96, 0.2)} | delay 0 less delay 1: average +0.21 [+0.05, +0.39] downside -0.05 [-0.08, +0.00]
+  Kirk weekly less Kirk once: once 0.58 / 0.42 | average +0.44 [+0.06, +0.87] downside -0.23 [-0.51, +0.03]
+  rolling less no hedge: average +0.04 [-0.08, +0.17] downside -0.26 [-0.39, +0.00]
+
+all 94 (94)
+  rolling: average / downside by days of delay {0: (0.14, 0.03), 1: (0.09, 0.1), 2: (0.08, 0.08), 3: (0.06, 0.09)} | delay 0 less delay 1: average +0.05 [+0.02, +0.08] downside -0.07 [-0.12, -0.00]
+  kirk: average / downside by days of delay {0: (0.37, 0.07), 1: (0.29, 0.11), 2: (0.27, 0.1), 3: (0.26, 0.11)} | delay 0 less delay 1: average +0.08 [+0.03, +0.14] downside -0.04 [-0.06, -0.02]
+  Kirk weekly less Kirk once: once 0.19 / 0.23 | average +0.09 [-0.01, +0.24] downside -0.12 [-0.23, -0.01]
+  rolling less no hedge: average -0.00 [-0.07, +0.06] downside -0.11 [-0.20, -0.02]
+
+LNG futures test (45)
+  rolling: average / downside by days of delay {0: (0.11, 0.05), 1: (-0.0, 0.12), 2: (-0.02, 0.16), 3: (-0.06, 0.36)} | delay 0 less delay 1: average +0.11 [+0.05, +0.19] downside -0.07 [-0.09, -0.04]
+  kirk: average / downside by days of delay {0: (0.06, 0.05), 1: (-0.01, 0.17), 2: (-0.02, 0.18), 3: (-0.04, 0.35)} | delay 0 less delay 1: average +0.07 [+0.04, +0.10] downside -0.12 [-0.19, -0.05]
+  Kirk weekly less Kirk once: once 0.03 / 0.16 | average -0.03 [-0.07, +0.00] downside +0.01 [-0.03, +0.04]
+  rolling less no hedge: average +0.08 [-0.09, +0.29] downside -0.53 [-0.93, -0.02]
