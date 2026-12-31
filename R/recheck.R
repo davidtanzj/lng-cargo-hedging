@@ -97,7 +97,13 @@ if (length(U) && ncol(U) > 0) {
         pnl <- pnl - a*(j[q+1]-j[q]) + b*(leg[q+1]-leg[q]) }
       P + pnl - fee*(abs(a) + abs(b)) }
     wk <- function(leg) mean(sapply(0:4, function(s) run("two", leg, 5, s)))
-    out[[E]] <- data.frame(cargo = E, none = P, lock_ttf = run("lock", k, 0), lock_lng = run("lock", u, 0), two_once_ttf = run("two", k, 0), two_once_lng = run("two", u, 0), two_weekly_ttf = wk(k), two_weekly_lng = wk(u)) }
+    wk_gap <- mean(sapply(0:4, function(z) run("gap", u, 5, z)))
+    roll <- mean(sapply(0:4, function(z) { a <- 0; pnl <- 0
+      for (q in 1:(L-1)) { s <- q - 1
+        if (s == 1 || (s > 1 && (s-1) %% 5 == z)) { h <- j[s] - u[s] - ship; x <- if (h > 4*fee) 1 else if (h < -4*fee) 0 else a; pnl <- pnl - 2*fee*abs(x - a); a <- x }
+        pnl <- pnl - a*(j[q+1]-j[q]) + a*(u[q+1]-u[q]) }
+      P + pnl - 2*fee*a }))
+    out[[E]] <- data.frame(cargo = E, rolling_lng = roll, gap_weekly_lng = wk_gap, none = P, lock_ttf = run("lock", k, 0), lock_lng = run("lock", u, 0), two_once_ttf = run("two", k, 0), two_once_lng = run("two", u, 0), two_weekly_ttf = wk(k), two_weekly_lng = wk(u)) }
   r2 <- do.call(rbind, out); cat("\nEuropean LNG price,", nrow(r2), "cargoes\n")
   print(round(t(sapply(r2[-1], function(x) c(average = mean(x), spread = sd(x), downside = sqrt(mean(pmin(x, 0)^2))))), 3))
   write.csv(r2, sub("\\.csv$", "_lng.csv", args[2]), row.names = FALSE)
