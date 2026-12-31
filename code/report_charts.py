@@ -41,9 +41,9 @@ leg(2.35, 5.93, "Europe, 12 days: June TTF price", c["europe"]); leg(1.45, 6.65,
 
 # hedge share, made-up numbers
 f, A = plt.subplots(1, 2, figsize=(10, 3.7), gridspec_kw=dict(wspace=.3)); g = np.linspace(-4, 6, 400)
-a = A[0]; a.plot(g, 100 * (g > 1.2), color=c["simple"], lw=1.6, drawstyle="steps-mid"); a.text(-1.2, 89, "Lock", color=c["simple"], fontsize=13, **BOLD)
+a = A[0]; a.plot([-4, 1.3, 1.3], [0, 0, 100], color=c["simple"], lw=1.6); a.plot([1.1, 1.1, 6], [0, 100, 100], color=c["simple"], lw=1.6); a.text(.8, 88, "Rolling\nintrinsic", color=c["simple"], fontsize=13, ha="right", va="center", **BOLD)
 for sd, cc in ((2, c["smart"]), (.7, c["steps"][1])): a.plot(g, 100 * norm.cdf((g - 1.2) / sd), color=cc, lw=1.6)
-a.annotate("Model,\n3 months left", (-1.2, 100 * norm.cdf(-1.2)), (-3.95, 48), color=c["smart"], arrowprops=dict(arrowstyle="-", color=c["mute"]), **BOLD); a.annotate("Model, days left", (.65, 22), (1.9, 12), color=c["steps"][2], arrowprops=dict(arrowstyle="-", color=c["mute"]), **BOLD)
+a.annotate("Bachelier,\n3 months left", (-1.2, 100 * norm.cdf(-1.2)), (-3.95, 48), color=c["smart"], arrowprops=dict(arrowstyle="-", color=c["mute"]), **BOLD); a.annotate("Bachelier, days left", (.65, 22), (1.9, 12), color=c["steps"][2], arrowprops=dict(arrowstyle="-", color=c["mute"]), **BOLD)
 a.set_xlabel("Asia minus Europe, $ per MMBtu"); a.set_ylabel("Share of the cargo hedged, %"); clean(a)
 a = A[1]; days = np.arange(64); rng = np.random.default_rng(4); path = .8 + np.r_[0, np.cumsum(rng.standard_normal(63) * .28)]; path = path + np.interp(days, [0, 25, 63], [0, 1.8 - path[25] + .9, 0.4 - path[-1] + .2]); step = days // 5 * 5; share = 100 * norm.cdf((path[step] - 1.2) / (2 * np.sqrt(np.maximum(63 - step, 1) / 63)))
 a.step(days, share, where="post", color=c["smart"], lw=1.6); a.set_ylabel("Share hedged, %", color=c["smart"]); a.set_ylim(0, 100); a.set_xlabel("Trading days since the hedge began"); b = a.twinx(); b.spines["right"].set_visible(True); b.plot(days, path, color=c["europe"], lw=1.6); b.axhline(1.2, color=c["europe"], lw=1, ls=(0, (4, 3))); b.set_ylim(-3, 5); b.set_ylabel("Asia minus Europe, $", color=c["europe"]); b.text(63, 1.32, "shipping", color=c["europe"], ha="right", fontsize=10); clean(a); save(f, "rules")
