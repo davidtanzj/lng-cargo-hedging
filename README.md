@@ -21,7 +21,7 @@ These are backtest results for one stated strategy. The [report](report/LNG_Carg
 |---|---|
 | `report/` | The report (PDF and LaTeX source) and its figures |
 | `code/lnghedge/` | Contract calendars, cargo timelines, hedging engine, waiting against committing, fair-market and invented-market simulators |
-| `code/run_step*.py` | Scripts for the main steps of the analysis; those for the pull-back hedge and the latest checks are not included yet |
+| `code/run_step*.py` | Scripts for the main steps of the analysis |
 | `code/tests/` | Tests |
 | `R/recheck.R` | The main results rebuilt independently in base R |
 | `results/` | Printed output and simulation tables that contain no market data |
@@ -40,6 +40,9 @@ python run_step4.py
 python run_step5.py
 python run_step24_waiting.py
 python run_step38_rolling_intrinsic.py
+python run_step47_pull_back.py main
+python run_step50_final_focus.py
+python run_step51_review_checks.py
 Rscript ../R/recheck.R ../data/clean/prices_by_delivery.csv ../data/clean/recheck.csv
 ```
 
