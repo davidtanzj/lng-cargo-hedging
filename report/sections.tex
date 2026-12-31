@@ -5,7 +5,7 @@ The simple hedge is rolling intrinsic, a common trading rule that does nothing u
 
 No smarter hedge reliably beat the simple one on both counts. In the 72 months outside the 2021--23 gas crisis, all three made \$0.1 million to \$0.2 million less per cargo than rolling intrinsic, with slightly smaller downside. In the crisis all three made more. Kirk earned \$3.7 million a cargo and rolling intrinsic \$0.2 million, but Kirk's downside was \$0.7 million against \$0.2 million.
 
-The crisis alone was not enough for a smarter hedge to pay. In 2022 Asian and European prices came apart, and Kirk's gain came from those cargoes. In 2026, after the Strait of Hormuz closed, the two prices rose together and Kirk earned less than the simple rule.
+The crisis alone was not enough for a smarter hedge to pay. In 2022 Asian and European prices came apart, and most of Kirk's gain came from those cargoes. In 2026, after the Strait of Hormuz closed, the two prices rose together and Kirk earned less than the simple rule.
 
 These results value European sales at TTF, the Dutch gas benchmark, and the ranking changes at LNG prices. On 45 of the cargoes repriced at European LNG futures, no smarter hedge made more than rolling intrinsic or had less downside. In the crisis itself, delivered LNG was far cheaper than TTF. On the twelve worst-hit cargoes Kirk's lead falls from \$5.6 million to as little as \$0.9 million, although Kirk then has the smaller downside.
 
@@ -161,7 +161,7 @@ Each model hedge is adjusted weekly (Figure~\ref{fig:rules}). There are five pos
 \subsection{A worked example}
 Suppose the gap is \$1.00, shipping costs \$1.20, three months remain, and volatility is \$4 a year. The expected three-month swing is $4\times\sqrt{0.25}=\$2$, so the model hedges $\Phi(-0.2/2)=46\%$ of the cargo and values the choice at \$0.70. A month later the gap is \$3.00. The hedge has lost $0.46\times\$2.00=\$0.92$, and the model raises it to 86.5\%. By the deadline the gap has fallen to \$1.50, so the larger hedge earns $0.865\times\$1.50=\$1.30$, and going to Asia pays \$0.30. The total is \$0.68, close to the \$0.70 the choice was worth on day one. An unhedged cargo would have earned \$0.30, and one hedged only once \$0.07. The adjusted hedge earned more because it was larger when the gap fell than when it rose.
 
-Rolling intrinsic would have done better here. It waits at first, then locks in $\$3.00-\$1.20=\$1.80$ when the gap reaches \$3.00. This path suits it, because the gap goes well past shipping and then falls back. Had the gap dropped from \$1.00 to zero and stayed there, rolling intrinsic would have earned nothing, and the model's hedge would have gained \$0.46 or more. Which hedge wins depends on whether Asia ever pays enough to switch.
+Rolling intrinsic would have done better here. It waits at first, then locks in $\$3.00-\$1.20=\$1.80$ when the gap reaches \$3.00. This path suits it, because the gap goes well past shipping and then falls back. Had the gap dropped from \$1.00 to zero and stayed there, rolling intrinsic would have earned nothing, and the model's hedge would have gained about \$0.46. Which hedge wins depends on whether Asia ever pays enough to switch.
 
 \subsection{The main strategy and how it is judged}\label{sec:judge}
 The main strategy is the two-market model adjusted weekly, with every trade made at the close after the one that produced the signal. JKM and TTF settle at different hours, and a day's delay stops the backtest from trading on prices a desk couldn't have had. Where a cargo is sold at the European LNG price, the hedge uses the European LNG future.
@@ -246,13 +246,13 @@ To see what luck alone could produce, I built 10,000 artificial histories. Each 
 \toprule
 Result & Real & Typical & Random histories as extreme \\
 \midrule
-Crisis: Kirk less rolling intrinsic & 0.95 & $-0.02$ & 1.0\% as high \\
-Crisis: Kirk alone & 1.02 & 1.42 & 15\% as low \\
+Crisis: Kirk less rolling intrinsic & 0.95 & 0.03 & 1.0\% as high \\
+Crisis: Kirk alone & 1.02 & 1.37 & 15\% as low \\
 Other months: Kirk less rolling intrinsic & $-0.04$ & $-0.02$ & 29\% as low \\
 Other months: Kirk alone & 0.06 & 0.17 & none as low \\
 \bottomrule
 \end{tabularx}
-\caption{Real average results against 10,000 random histories, dollars per MMBtu, Europe at TTF. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:luck}
+\caption{Real average results against 10,000 random histories, whose typical value is the median, dollars per MMBtu, Europe at TTF. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:luck}
 \end{table}
 
 Kirk's own crisis profit was ordinary. What was rare was the simple rule earning almost nothing, which happened in only 0.1\% of histories, because Asia usually comes within reach of some cargoes. In the few histories where it never does, Kirk's lead is close to the real one, at \$0.87 to \$0.95. The lead stays rare, at 0.8\% to 2.7\%, when 5 to 42 days at a time share a coin toss. I chose the crisis dates after seeing the first results, so even 1\% makes it look more surprising than it is.
@@ -309,7 +309,7 @@ Same cargoes at LNG prices (45) & 0.00 & 0.12 & $-0.01$ & 0.17 & 0.03 & 0.15 \\
 
 On the 94 cargoes the rule picks Kirk for 38, where Kirk's lead over rolling intrinsic averaged \$0.50. On the 56 where it picks rolling intrinsic, the two came out within \$0.01. Following the rule earned \$0.20 more than always using rolling intrinsic \rng{\$0.02}{\$0.45}.
 
-The rule would also have told 2022 and 2026 apart. In 2026 the usual swing was below \$1 when the hedges began, and the rule picked rolling intrinsic for all ten cargoes, where it earned \$0.17 against \$0.07 for Kirk.
+The rule would also have told 2022 and 2026 apart. In 2026 the usual swing was about \$1 or less when the hedges began, and the rule picked rolling intrinsic for all ten cargoes, where it earned \$0.17 against \$0.07 for Kirk.
 
 The support is weaker than that sounds. I wrote the rule after seeing the main results, although the \$1 comes from the simulation and wasn't fitted to these cargoes. Of the 38 cargoes, 14 are from the crisis and supply almost all of the gain. On the other 24 Kirk's lead was only \$0.02. Overall the rule earned about the same as always using Kirk (Table~\ref{tab:rule}), a little more outside the crisis and a little less in it, with similar downside. On the repriced cargoes it earned \$0.03 more than always using rolling intrinsic, which could be chance \rng{$-$\$0.02}{\$0.09}. The rule is a guide to what to watch, and it needs testing on cargoes it hasn't seen.
 
