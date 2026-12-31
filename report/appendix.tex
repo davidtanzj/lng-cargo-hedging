@@ -58,7 +58,7 @@ Q3 2026 & Int.\ Energy Agency & Gas Market Report & Diversions to Asia in 2026 \
 \toprule Source & Data or page & Used for \\ \midrule \endhead
 \bottomrule \endfoot
 European Central Bank & EUR/USD daily reference rate, December 2015 to December 2026, 2,833 days & Converting TTF to dollars \\
-EU energy regulator (ACER) & Average monthly gap between European LNG and TTF, January 2022 to December 2023, 24 months, based on ICIS prices \cite{acer} & Crisis at LNG prices \\
+EU energy regulator (ACER) & Average monthly gap between European LNG and TTF, January 2022 to December 2023, 24 months, based on ICIS prices \cite{acer} & Crisis LNG test \\
 US Department of Energy & LNG export cargo records, 2016 to October 2026, 12,889 records, of which 9,482 were used & Cargo size \\
 US Energy Information Administration & \emph{Today in Energy}, voyage times from the US Gulf Coast to Japan \cite{eia} & Voyage to Asia \\
 Intercontinental Exchange (ICE) & Contract page for the European LNG future (Spark) & How the contract settles \\
@@ -70,7 +70,7 @@ Table~\ref{tab:robust} compares Kirk with rolling intrinsic again, with one assu
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrrrrr}
 \toprule
- & \multicolumn{2}{c}{Other months} & \multicolumn{2}{c}{Crisis} & \multicolumn{2}{c}{At LNG prices} \\
+ & \multicolumn{2}{c}{Other months} & \multicolumn{2}{c}{Crisis} & \multicolumn{2}{c}{LNG futures test} \\
 Change & Average & Downside & Average & Downside & Average & Downside \\
 \midrule
 Main case & $-0.04$ & $-0.03$ & 0.95 & 0.13 & 0.00 & 0.05 \\
@@ -96,7 +96,7 @@ A plain slider does nearly as well as the option formula. If the hedged share sl
 
 Twelve cargoes delivered from April 2018 to March 2019 were left out of the main sample because their price curves are patchier. On these, waiting with Kirk earned \$0.04 and with a one-time lock \$0.25, and one cargo explains almost all of that difference.
 
-Table~\ref{tab:acerall} gives the other hedges in the crisis at LNG prices (Section~\ref{sec:fail}). With last month's discount the pull-back hedge has the smallest downside of the four weekly rules, and Bachelier the highest average.
+Table~\ref{tab:acerall} gives the other hedges in the crisis LNG test (Section~\ref{sec:fail}). With last month's discount the pull-back hedge has the smallest downside of the four weekly rules, and Bachelier the highest average.
 
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrrr}
@@ -115,5 +115,5 @@ Bachelier & 1.79 & 3.33 & 0.89 & 2.59 \\
 Pull-back & 0.58 & 1.75 & 0.12 & 1.21 \\
 \bottomrule
 \end{tabularx}
-\caption{The remaining hedges on the twelve cargoes at the centre of the crisis, with Europe at ACER's monthly LNG prices, dollars per MMBtu. Source: Bloomberg; European Central Bank; ACER; own calculations.}\label{tab:acerall}
+\caption{The remaining hedges in the crisis LNG test: 12 cargoes, with Europe at ACER's monthly LNG prices, dollars per MMBtu. Source: Bloomberg; European Central Bank; ACER; own calculations.}\label{tab:acerall}
 \end{table}
