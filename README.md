@@ -1,16 +1,17 @@
-# Hedging a Cargo That Can Still Switch: US LNG and the Europe–Asia Real Option
+# Hedging an LNG Cargo That Can Still Switch: Simple vs Smart on the Europe–Asia Real Option
 
-A US LNG cargo that can still go to Europe or Asia is harder to hedge than one with a fixed buyer, because the trader doesn't know which price it will earn. This project tests a common trading rule, rolling intrinsic, which hedges Asia only once Asia pays enough to switch, against two option formulas that hedge part of the cargo earlier: Bachelier's, which moves the gap between the two prices in dollars, and Kirk's, which moves each price by its own percentage. It covers 94 monthly cargoes delivered from April 2019 to January 2027, and the last 45 of those months again at a European LNG price. Each rule is measured against committing to the better market on day one, after fees.
+Most US LNG cargoes can go to Europe or, for a higher shipping cost, to Asia. That choice makes them hard to hedge, because the trader doesn't know which price the cargo will earn. This project asks whether a smarter hedge makes more than a simple one, and whether it protects the cargo better.
 
-![Average result under the main strategy, after fees](report/sources.png)
+The simple hedge is rolling intrinsic, a common trading rule that hedges Asia only once Asia pays enough to switch. The smarter hedges cover part of the cargo earlier: the option formulas of Bachelier and Kirk, and a pull-back hedge that expects unusual price gaps to close. The pull-back hedge was added after the other results were known. All of them, and no hedge, were run weekly on 94 hypothetical cargoes, one a month from April 2019 to January 2027. Each result is the profit after fees compared with committing to the better market on day one. Downside is the typical size of the losses, with gains counted as zero.
+
+![Average gain and downside of each hedge, in the crisis and in all other months](report/summary.png)
 
 **What it finds**
 
-- In normal markets the smarter hedge didn't help. On the 72 cargoes outside the crisis, Kirk earned $0.04 per MMBtu less than rolling intrinsic and Bachelier $0.05 less. Their losses were a little smaller, but that difference could be chance.
-- On the last 45 delivery months, repriced at European LNG, Kirk and rolling intrinsic tied to the nearest cent.
-- In the crisis Kirk earned $0.95 per MMBtu more than rolling intrinsic, about $3.5 million a cargo. This is one crisis, its dates were set after seeing the first results, and it is priced on TTF, which was far above the price of delivered LNG at the time. Random price histories give a lead this large about 1% of the time, so it needed an unusual path.
-- The lead came from cargoes the simple rule never hedged. Asia never paid enough for rolling intrinsic to trade on 16 of the 22 crisis cargoes, and those 16 account for all of Kirk's lead.
-- The smarter hedges also had larger losses in the crisis, although the ranges just include zero.
+- No smarter hedge reliably beat the simple one on both profit and protection.
+- In the 72 months outside the 2021–23 gas crisis, all three smarter hedges made $0.1 million to $0.2 million less per cargo, with slightly smaller downside.
+- In the crisis all three made more. Kirk earned about $3.5 million a cargo more than rolling intrinsic, but its downside was also larger. This is one crisis, and its dates were set after the first results.
+- These figures value European sales at TTF, the Dutch gas price. On 45 of the cargoes repriced at European LNG futures, no smarter hedge beat rolling intrinsic. On twelve crisis cargoes at delivered LNG prices, Kirk's lead falls from $5.6 million to as little as $0.9 million, although its downside is then the smaller of the two. That gap in downside could be chance.
 
 These are backtest results for one stated strategy. The [report](report/LNG_CargoHedging_Report.pdf) gives the ranges, the checks, and the limits.
 
@@ -20,7 +21,7 @@ These are backtest results for one stated strategy. The [report](report/LNG_Carg
 |---|---|
 | `report/` | The report (PDF and LaTeX source) and its figures |
 | `code/lnghedge/` | Contract calendars, cargo timelines, hedging engine, waiting against committing, fair-market and invented-market simulators |
-| `code/run_step*.py` | One script per step of the analysis |
+| `code/run_step*.py` | Scripts for the main steps of the analysis; those for the pull-back hedge and the latest checks are not included yet |
 | `code/tests/` | Tests |
 | `R/recheck.R` | The main results rebuilt independently in base R |
 | `results/` | Printed output and simulation tables that contain no market data |
