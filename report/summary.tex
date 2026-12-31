@@ -11,7 +11,7 @@
 \begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
 \begin{center}\Large\bfseries Summary\end{center}
 
-{\large A US gas cargo can sail to Europe or Asia. While the trader decides, does a smarter hedge beat a simple one? In the 2021--23 gas crisis it did: the Kirk hedge made \$3.5m more per cargo, with more downside. In the other months it cost about \$0.13m a cargo.\par}
+{\large A US gas cargo can sail to Europe or Asia. While the trader decides, does a smarter hedge (delta hedging) beat a simple one (rolling intrinsic)? In the 2021--23 gas crisis it did: the Kirk hedge made \$3.5m more per cargo, with more downside. In the other months it cost about \$0.13m a cargo.\par}
 \vfill
 
 \sumhead{How it works}
@@ -35,8 +35,8 @@
     \draw[densely dotted] (3.1,0) -- (3.1,2.6);
     \draw[ssimple,line width=2pt] (0.05,0.05) -- (3.4,0.05) -- (3.4,2.3) -- (6.2,2.3);
     \draw[ssmart,line width=2pt] plot[domain=0.05:6.2,samples=60] (\x,{0.08+2.2/(1+exp(-1.6*(\x-3.1)))});
-    \node[ssmart,font=\small\bfseries,align=right,anchor=east] at (2.35,1.2) {Smarter:\\bit by bit};
-    \node[ssimple!75!black,font=\small\bfseries,align=left,anchor=west] at (3.6,0.9) {Simple:\\all at once};
+    \node[ssmart,font=\small\bfseries,align=left,anchor=west] at (0.1,1.6) {Smarter\\{\footnotesize\mdseries(delta hedging)}\\bit by bit};
+    \node[ssimple!75!black,font=\small\bfseries,align=left,anchor=west] at (3.6,0.95) {Simple\\{\footnotesize\mdseries(rolling intrinsic)}\\all at once};
     \node[below,align=center] at (0.9,-0.05) {Asia pays less};
     \node[below,align=center] at (5.3,-0.05) {Asia pays more};
   \end{scope}
@@ -91,11 +91,11 @@ Compared with fixing the destination on day one. Europe is priced at TTF, its ma
       \node[below,align=center] at (1.75,-0.1) {All other months\\72 cargoes};
       \node[below,align=center] at (5.8,-0.1) {2021--23 crisis\\22 cargoes};
     \end{scope}
-  \filldraw[white,draw=black!55] (2.4,-1.75) rectangle +(0.33,0.33); \node[right] at (2.75,-1.58) {No hedge};
-  \filldraw[ssimple] (5.5,-1.75) rectangle +(0.33,0.33); \node[right] at (5.85,-1.58) {Simple};
-  \filldraw[ssmart] (9.8,-1.75) rectangle +(0.33,0.33); \node[right] at (10.15,-1.58) {Kirk};
-  \filldraw[sbach] (11.5,-1.75) rectangle +(0.33,0.33); \node[right] at (11.85,-1.58) {Bachelier};
-  \node[right] at (8.1,-1.58) {Smarter:};
+  \filldraw[white,draw=black!55] (0.4,-1.75) rectangle +(0.33,0.33); \node[anchor=base west] at (0.75,-1.69) {No hedge};
+  \filldraw[ssimple] (3.3,-1.75) rectangle +(0.33,0.33); \node[anchor=base west] at (3.65,-1.69) {Simple (rolling intrinsic)};
+  \filldraw[ssmart] (12.35,-1.75) rectangle +(0.33,0.33); \node[anchor=base west] at (12.7,-1.69) {Kirk};
+  \filldraw[sbach] (13.85,-1.75) rectangle +(0.33,0.33); \node[anchor=base west] at (14.2,-1.69) {Bachelier};
+  \node[anchor=base west] at (8.05,-1.69) {Smarter (delta hedging):};
 \end{tikzpicture}\par}
 \vfill
 
