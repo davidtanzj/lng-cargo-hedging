@@ -65,33 +65,55 @@ Intercontinental Exchange (ICE) & Contract page for the European LNG future (Spa
 \end{longtable}\addtocounter{table}{-1}}
 
 \section{Changing one assumption at a time}\label{app:checks}
-Table~\ref{tab:robust} repeats the Kirk hedge with one assumption changed. The crisis result ranges from \$0.38 to \$1.82 and grows with the length of the hedge. In the other months the result stays between \$0.04 and \$0.11 at fees up to the assumed level. In the crisis the fee would have to reach about \$0.39 a leg to remove the average gain.
+Table~\ref{tab:robust} compares Kirk with rolling intrinsic again, with one assumption changed for both. Kirk makes more in the crisis every time, by \$0.26 to \$1.63, and always with more downside. In the other months it is never ahead by more than \$0.01.
 
 \begin{table}[htbp]\centering\small
-\begin{tabularx}{\linewidth}{Lrrr}
+\begin{tabularx}{\linewidth}{Lrrrrrr}
 \toprule
-Change & Other months & Crisis & At LNG prices \\
+ & \multicolumn{2}{c}{Other months} & \multicolumn{2}{c}{Crisis} & \multicolumn{2}{c}{At LNG prices} \\
+Change & Average & Downside & Average & Downside & Average & Downside \\
 \midrule
-Main case (Kirk) & 0.06 & 1.02 & $-0.01$ \\
-Trade at the signal's own close & 0.10 & 1.23 & 0.06 \\
-Trade two days later & 0.06 & 0.99 & $-0.02$ \\
-One-month hedge & 0.04 & 0.38 & $-0.02$ \\
-Two-month hedge & 0.07 & 0.84 & 0.00 \\
-Six-month hedge & 0.06 & 1.82 & 0.05 \\
-Asia via Panama (20 days) & 0.05 & 1.04 & -- \\
-Shipping \$0.60 & 0.06 & 1.19 & $-0.02$ \\
-Shipping \$2.00 & 0.06 & 0.84 & 0.04 \\
-Shipping \$3.00 & 0.05 & 0.66 & 0.04 \\
-Fee \$0.01 per leg & 0.11 & 1.06 & 0.04 \\
-Fee \$0.05 per leg & $-0.01$ & 0.95 & $-0.09$ \\
-Fee \$0.10 per leg & $-0.15$ & 0.81 & $-0.25$ \\
-Half-year volatility window & 0.06 & 1.06 & $-0.02$ \\
-Gap model instead of two-market & 0.05 & 0.92 & $-0.06$ \\
+Main case & $-0.04$ & $-0.03$ & 0.95 & 0.13 & 0.00 & 0.05 \\
+Trade at the signal's own close & $-0.05$ & 0.00 & 1.12 & 0.10 & $-0.05$ & 0.00 \\
+Trade two days later & $-0.03$ & $-0.01$ & 0.90 & 0.08 & 0.00 & 0.02 \\
+One-month hedge & $-0.01$ & $-0.02$ & 0.26 & 0.04 & $-0.02$ & $-0.03$ \\
+Two-month hedge & $-0.03$ & $-0.01$ & 0.75 & 0.03 & $-0.02$ & 0.03 \\
+Six-month hedge & $-0.08$ & 0.08 & 1.63 & 0.08 & 0.02 & 0.02 \\
+Asia via Panama (20 days) & $-0.05$ & 0.08 & 0.86 & 0.14 & -- & -- \\
+Shipping \$0.60 & 0.01 & $-0.04$ & 1.09 & 0.14 & 0.02 & 0.02 \\
+Shipping \$2.00 & $-0.01$ & $-0.05$ & 0.75 & 0.14 & $-0.01$ & 0.03 \\
+Shipping \$3.00 & 0.00 & 0.00 & 0.59 & 0.16 & 0.00 & 0.01 \\
+Fee \$0.01 per leg & $-0.02$ & $-0.04$ & 0.98 & 0.14 & 0.00 & 0.05 \\
+Fee \$0.05 per leg & $-0.05$ & $-0.01$ & 0.90 & 0.13 & $-0.02$ & 0.04 \\
+Fee \$0.10 per leg & $-0.14$ & 0.07 & 0.81 & 0.13 & $-0.09$ & 0.07 \\
+Half-year volatility window & $-0.04$ & $-0.02$ & 0.99 & 0.07 & $-0.02$ & 0.05 \\
 \bottomrule
 \end{tabularx}
-\caption{Average extra result of waiting, dollars per MMBtu, with one assumption changed from the main case. The number of cargoes in each group changes slightly with the hedge length. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:robust}
+\caption{Kirk less rolling intrinsic, dollars per MMBtu. A positive average favours Kirk, and a positive downside favours rolling intrinsic. The number of cargoes changes slightly with the hedge length. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:robust}
 \end{table}
 
 A plain slider does nearly as well as the option formula. If the hedged share slides from nothing to everything as the gap passes shipping, over a width of 10\% of the TTF price, the average over 94 cargoes is \$0.27 and the downside \$0.09, against \$0.29 and \$0.11 for Kirk. At a width of 20\% the downside more than doubles. The formula mainly supplies the width, and I had no way to know beforehand that 10\% was right.
 
 Twelve cargoes delivered from April 2018 to March 2019 were left out of the main sample because their price curves are patchier. On these, waiting with Kirk earned \$0.04 and with a one-time lock \$0.25, and one cargo explains almost all of that difference.
+
+Table~\ref{tab:acerall} gives the other hedges in the crisis at LNG prices (Section~\ref{sec:fail}). With last month's discount the pull-back hedge has the smallest downside of the four weekly rules, and Bachelier the highest average.
+
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\linewidth}{Lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Shipping \$1.20} & \multicolumn{2}{c}{Shipping \$3.62} \\
+ & Average & Downside & Average & Downside \\
+\midrule
+\multicolumn{5}{l}{\emph{Hedge knows nothing about the discount}} \\
+One-time lock & $-0.04$ & 2.00 & $-0.11$ & 1.28 \\
+Bachelier & 1.61 & 1.73 & 0.78 & 1.14 \\
+Pull-back & 0.39 & 1.97 & 0.00 & 1.28 \\
+\midrule
+\multicolumn{5}{l}{\emph{Hedge knows last month's discount}} \\
+One-time lock & 0.26 & 4.55 & 1.09 & 1.28 \\
+Bachelier & 1.79 & 3.33 & 0.89 & 2.59 \\
+Pull-back & 0.58 & 1.75 & 0.12 & 1.21 \\
+\bottomrule
+\end{tabularx}
+\caption{The remaining hedges on the twelve cargoes at the centre of the crisis, with Europe at ACER's monthly LNG prices, dollars per MMBtu. Source: Bloomberg; European Central Bank; ACER; own calculations.}\label{tab:acerall}
+\end{table}
