@@ -8,9 +8,10 @@ The simple hedge is rolling intrinsic, a common trading rule that hedges Asia on
 
 **What it finds**
 
-- No smarter hedge reliably beat the simple one on both profit and protection.
-- In the 72 months outside the 2021–23 gas crisis, all three smarter hedges made $0.1 million to $0.2 million less per cargo, with slightly smaller downside.
-- In the crisis all three made more. Kirk earned about $3.5 million a cargo more than rolling intrinsic, but its downside was also larger. This is one crisis, and its dates were set after the first results.
+- In the 2021–23 gas crisis all three smarter hedges made more than the simple one. Kirk made about $3.5 million a cargo more than rolling intrinsic, but its downside was also larger. This is one crisis, and its dates were set after the first results.
+- In the other 72 months all three made $0.1 million to $0.2 million less per cargo, with slightly smaller downside.
+- On average profit, Kirk matches rolling intrinsic if about one cargo in 28 meets a crisis like that, or one in eight on a cautious reading.
+- No smarter hedge was reliably better on both profit and protection.
 - These figures value European sales at TTF, the Dutch gas price. On 45 of the cargoes repriced at European LNG futures, no smarter hedge beat rolling intrinsic. On twelve crisis cargoes at delivered LNG prices, Kirk's lead falls from $5.6 million to as little as $0.9 million, although its downside is then the smaller of the two. That gap in downside could be chance.
 
 These are backtest results for one stated strategy. The [report](report/LNG_CargoHedging_Report.pdf) gives the ranges, the checks, and the limits.
