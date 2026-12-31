@@ -267,6 +267,32 @@ The crisis lead is not ordinary. Only 1.0\% of histories give Kirk a lead of \$0
 
 The smarter hedge therefore paid when the right to switch went unused through a violent market, and it may cost a few cents of profit the rest of the time. That happened once in these data. I chose the crisis dates after seeing the first results, so the 1\% makes the lead look more surprising than it is. The runs with 42 days use 4,000 histories.
 
+\subsection{Two crises, two results}\label{sec:crises}
+The 94 cargoes run through two supply shocks, and the smarter hedge paid in only one of them (Table~\ref{tab:crises}). On the 13 cargoes delivered from April 2022 to April 2023, Kirk earned \$1.45 and rolling intrinsic nothing. On the ten delivered from April 2026 to January 2027, after the Strait of Hormuz closed, Kirk earned \$0.10 less than rolling intrinsic \rng{\$0.17 less}{\$0.03 less} and had more downside. The 2026 cargoes are part of the 72 in the other months.
+
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\linewidth}{Lrrrr}
+\toprule
+ & \multicolumn{2}{c}{2022 (13 cargoes)} & \multicolumn{2}{c}{2026 (10 cargoes)} \\
+ & Average & Downside & Average & Downside \\
+\midrule
+No hedge & 0.00 & 0.00 & 0.22 & 0.00 \\
+Rolling intrinsic & 0.00 & 0.00 & 0.17 & 0.02 \\
+Bachelier & 1.41 & 0.88 & 0.12 & 0.05 \\
+Kirk & 1.45 & 0.24 & 0.07 & 0.11 \\
+Pull-back & 0.40 & 0.04 & 0.12 & 0.03 \\
+\midrule
+Cargoes that changed region & \multicolumn{2}{r}{0} & \multicolumn{2}{r}{5} \\
+Asia's move when Europe moved 10\% & \multicolumn{2}{r}{7.7\%} & \multicolumn{2}{r}{9.7\%} \\
+\bottomrule
+\end{tabularx}
+\caption{The two crises, Europe at TTF, dollars per MMBtu after fees. The last row is measured on the largest quarter of weekly moves from March to December of each year. Source: Bloomberg; European Central Bank; own calculations.}\label{tab:crises}
+\end{table}
+
+What matters to this option is how far the two prices move apart, and not how high they go. In 2022 they came apart. The yearly volatility of the ratio of the Asian price to the European one was 58\% from March to December, against 14\% in the same months of 2026. An evenly balanced three-month choice between the two markets was worth about \$5.23 per MMBtu in the first crisis and \$0.59 in the second. Lower prices explain part of that, but as a share of the gas price the value still fell from 11.7\% to 2.8\%.
+
+The likely reason is which supply was lost. Russian pipeline gas to Europe fell by about half in 2022 \cite{iea2022}, and Asia had never received that gas. The closure of Hormuz took out almost a fifth of the world's LNG \cite{iea2026}, which both regions buy, so they bid against each other and their prices rose together. Two crises can't prove this. They do show that a violent market is no reason by itself to expect a smarter hedge to pay.
+
 \subsection{Which hedge to use, and what to watch}\label{sec:rule}
 A trader has to choose the hedge before knowing how prices will move. Two things that can be seen on day one should matter: how close the two markets are after shipping, and how far the gap between them usually swings in three months, judged from the past year. If the gap is larger than its usual swing, the better market is unlikely to change. If the swing is small, there is little for a smarter hedge to earn after fees.
 
