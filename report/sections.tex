@@ -3,9 +3,9 @@ Most US liquefied natural gas (LNG) is sold without a fixed destination, so a tr
 
 The simple hedge is rolling intrinsic, a common trading rule that does nothing until Asia pays enough to justify the switch and then hedges the whole cargo. The smarter hedges hedge part of the cargo earlier, according to how likely the switch is. I test three: the option formulas of Bachelier and Kirk, and a pull-back hedge, added later, that expects unusual price gaps to close. Using Bloomberg futures prices, I ran them weekly on 94 hypothetical cargoes, one a month from April 2019 to January 2027, over the three months before each destination had to be fixed. Each result is the profit after fees compared with committing to the better market on day one. Downside, the measure of protection, is the typical size of the losses, with gains counted as zero.
 
-No smarter hedge reliably beat the simple one on both counts. In the 72 months outside the 2021--23 gas crisis, all three made \$0.1 million to \$0.2 million less per cargo than rolling intrinsic, with slightly smaller downside. In the crisis all three made more. Kirk earned \$3.7 million a cargo and rolling intrinsic \$0.2 million, but Kirk's downside was \$0.7 million against \$0.2 million.
+In the 2021--23 gas crisis all three smarter hedges made more than the simple one. Kirk led with \$3.7 million a cargo against \$0.2 million, although its downside was also larger, at \$0.7 million against \$0.2 million. In the other 72 months the smarter hedges cost \$0.1 million to \$0.2 million a cargo in lost profit, with slightly smaller downside. None of them was reliably better on both profit and protection.
 
-The crisis alone was not enough for a smarter hedge to pay. In 2022 Asian and European prices came apart, and most of Kirk's gain came from those cargoes. In 2026, after the Strait of Hormuz closed, the two prices rose together and Kirk earned less than the simple rule.
+Kirk paid when Asian and European prices came apart. That happened in 2022, and most of its gain came from those cargoes. In 2026, after the Strait of Hormuz closed, the two prices rose together and Kirk earned less than the simple rule.
 
 These results value European sales at TTF, the Dutch gas benchmark, and the picture is less clear at LNG prices. On the 45 cargoes that can be repriced at European LNG futures, no smarter hedge made more than rolling intrinsic or had less downside, although a single cargo explains much of that extra downside. In the crisis itself, delivered LNG was far cheaper than TTF. On the 12 worst-hit cargoes Kirk's lead falls from \$5.6 million to as little as \$0.9 million, although Kirk then has the smaller downside.
 
@@ -194,7 +194,7 @@ I report the average of $N$ and its 90\% range, found by resampling blocks of ne
 The crisis group holds the 22 cargoes whose hedge ran on any day from September 2021 to March 2023. They were delivered from October 2021 to July 2023. I drew this line after seeing the first results.
 
 \section{Simple against smart}\label{sec:compare}
-The crisis and the other months tell opposite stories (Figure~\ref{fig:two}). In the other 72 months all three smarter hedges made less than rolling intrinsic, with slightly smaller downside. In the crisis all three made more, and Kirk and Bachelier had more downside. A better hedge sits higher and further left in the figure, and none sits there in every panel.
+The crisis and the other months tell opposite stories (Figure~\ref{fig:two}). In the crisis all three smarter hedges made more than rolling intrinsic, and Kirk and Bachelier had more downside. In the other 72 months all three made less, with slightly smaller downside. A better hedge sits higher and further left in the figure, and none sits there in every panel.
 
 An average over all 94 cargoes hides this. It puts Kirk \$0.20 ahead of rolling intrinsic, but almost all of that comes from the 22 crisis cargoes, and the range includes zero (Table~\ref{tab:rolling}). The same table shows what rolling intrinsic is good for. It earned about the same as no hedge in both periods. Its downside was far smaller in the crisis, \$0.06 against \$0.31, and about a third smaller in the other months, \$0.11 against \$0.16, where the difference could be chance.
 
@@ -238,7 +238,7 @@ Pull-back & $-0.10$ & $-0.10$ & \rng{$-0.30$}{0.06} & 0.61 & 0.49 & \rng{$-0.03$
 \end{table}
 
 \subsection{Does a smarter hedge make more?}\label{sec:rolling}
-It made more only in the crisis. In the other months rolling intrinsic earned more than all three smarter hedges, because it kept the gains it locked in and paid slightly less in fees, while the models gave up some profit in return for a hedge that was in place earlier.
+In the crisis it did, and Kirk made \$0.95 more per MMBtu than rolling intrinsic. In the other months rolling intrinsic earned more than all three smarter hedges, because it kept the gains it locked in and paid slightly less in fees, while the models gave up some profit in return for a hedge that was in place earlier.
 
 Figure~\ref{fig:running} adds the results up cargo by cargo. In the other months rolling intrinsic gained \$26 million in total and Kirk \$16 million. In the crisis the totals were \$5 million and \$82 million, so Kirk finishes ahead only because of that one period.
 
@@ -318,9 +318,7 @@ Kirk's own crisis profit was ordinary. What was rare was the simple rule earning
 In the other months Kirk earned less than every random history, but that comparison is too harsh. Real prices often reversed within a week, and coin tosses don't. When five days share a toss, 5\% of histories do as badly, and with 21 days 16\% do. I can't say what caused the reversals. Settlement at different hours, thin JKM trading, and ships chasing a wide gap are all possible.
 
 \subsection{How often must prices split apart for Kirk to pay?}\label{sec:rule}
-A trader would like to know on day one which hedge will win, and I found no reliable way to tell. I tried four rules, based on how close the two markets start, how widely the gap has been swinging, whether Asia already pays enough, and an even split between the hedges. None beat always using rolling intrinsic both in simulated markets and outside the crisis.
-
-A trader can still judge how often such a crisis comes. In the other months Kirk made about \$0.13 million less per cargo than rolling intrinsic, and in the crisis \$3.48 million more. On average profit the two are level when about one cargo in 28 meets a crisis like 2021--23. If crises like that come more often, Kirk earns more on average, and if they are rarer, rolling intrinsic does. With one cargo a month and a crisis of 22 months, one in 28 means a crisis about every 50 years.
+Whether Kirk is worth its regular cost depends on how often a crisis like 2021--23 comes. In the other months Kirk made about \$0.13 million less per cargo than rolling intrinsic, and in the crisis \$3.48 million more. On average profit the two are level when about one cargo in 28 meets a crisis like 2021--23. If crises like that come more often, Kirk earns more on average, and if they are rarer, rolling intrinsic does. With one cargo a month and a crisis of 22 months, one in 28 means a crisis about every 50 years.
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\linewidth}{Lrrrr}
 \toprule
@@ -343,6 +341,8 @@ Worst of the four cases & 0.13 & 0.88 & 1 in 8 & none \\
 The estimate is rough (Table~\ref{tab:rule}). The range runs from zero, because Kirk may cost nothing in the other months, up to one cargo in eight, or a crisis about every 15 years. It rests on a single crisis, so the true uncertainty is wider than resampling can show. In the worst case at LNG prices, Kirk's gain can't be told apart from zero, and neither can the break-even.
 
 The kind of crisis matters. Kirk needs Asian and European prices to split apart, as they did in 2022. In 2026 they rose together, Kirk made \$0.36 million less per cargo, and those months count here as part of its cost. The break-even also covers average profit only. In the crisis Kirk's downside was \$0.7 million against \$0.2 million, so a desk that cares most about its losses has less reason to use Kirk than the break-even suggests.
+
+Timing the crisis is harder than judging how often one comes. I found no reliable way to tell on day one which hedge will win. I tried four rules, based on how close the two markets start, how widely the gap has been swinging, whether Asia already pays enough, and an even split between the hedges. None beat always using rolling intrinsic both in simulated markets and outside the crisis.
 
 \section{Was Kirk's gain a hedge or a bet?}\label{sec:results}\label{sec:bet}
 Table~\ref{tab:N} splits Kirk's result into the choice of region, the futures, and the fees. The crisis gain was almost all futures. In the other months and in the LNG futures test, the fees cost at least as much as waiting earned.
@@ -416,7 +416,7 @@ The comparison of profits holds up when one assumption at a time is changed (App
 The calendars, volatility estimates, formulas, and hedging loop were rebuilt in base R from the cleaned prices. All 94 cargoes in the TTF test match the Python results for fourteen versions of the hedges, and all 45 in the LNG futures test match for eight, to within a millionth of a dollar. Both sets include rolling intrinsic, Kirk, and Bachelier. The pull-back hedge and the crisis LNG test were not rebuilt. These checks catch coding mistakes. They share the same definitions, so they can't catch a poor choice of method.
 
 \section{Discussion and conclusion}\label{sec:concl}
-No smarter hedge reliably beat rolling intrinsic on both profit and protection. In the 72 months outside the crisis all three made a few cents less per MMBtu with slightly smaller downside. In the crisis all three made more, and Kirk made \$0.95 more, but that was one episode. When Asian and European prices rose together in 2026, Kirk fell behind again. Which hedge protects better isn't settled, because the answer changes with the price used for Europe and, in the LNG futures test, with a single cargo.
+In the 2021--23 crisis all three smarter hedges made more than rolling intrinsic, and Kirk made \$0.95 more per MMBtu, with more downside. In the other 72 months they cost a few cents per MMBtu, with slightly smaller downside. The crisis was one episode, and no smarter hedge was reliably better on both profit and protection. When Asian and European prices rose together in 2026, Kirk fell behind again. Which hedge protects better isn't settled, because the answer changes with the price used for Europe and, in the LNG futures test, with a single cargo.
 
 For a desk, rolling intrinsic is a reasonable default. It is simple, needs no volatility estimate, and lost less in the crisis than Kirk or Bachelier, although those gaps could be chance. A lock set once did as well here, although it can't respond if Asia becomes the better market later. I found no reliable sign on day one that a smarter hedge will pay. High prices alone are not enough, as 2026 showed. What a desk can judge is how often Asian and European prices will split apart. At TTF prices Kirk's average profit catches up if about one cargo in 28 meets a crisis like 2021--23, or one in eight on a cautious reading, and its crisis downside is larger. That figure rests on one crisis and is much less certain at LNG prices.
 
