@@ -1,9 +1,8 @@
 % One-page summary, placed after the title page.
 \newcommand{\sumhead}[1]{{\large\bfseries #1\par}\vspace{7pt}}
-\newcommand{\sumrow}[3]{\noindent
-  \begin{minipage}[c]{1.65in}\raggedright\fontsize{17}{20}\selectfont\bfseries\color{#1}#2\end{minipage}\hfill
-  \begin{minipage}[c]{4.7in}\raggedright #3\end{minipage}\par}
-
+\newcommand{\sumrow}[2]{\noindent
+  \begin{minipage}[t]{1.15in}\raggedright\textbf{#1}\end{minipage}\hfill
+  \begin{minipage}[t]{5.35in}\raggedright #2\strut\end{minipage}\par}
 \definecolor{ssimple}{HTML}{9AA39E}
 \definecolor{ssmart}{HTML}{0F5E7C}
 \definecolor{sink}{HTML}{14304A}
@@ -17,7 +16,8 @@
 \vfill
 
 \sumhead{How it works}
-\begin{center}
+\vspace{2pt}
+{\centering
 \begin{tikzpicture}[font=\small,>={Stealth[length=2.4mm]},y=0.88cm]
   % the choice
   \node[align=center,font=\small\bfseries] at (2.9,3.15) {The choice};
@@ -41,13 +41,12 @@
     \node[below,align=center] at (0.9,-0.05) {Asia pays less};
     \node[below,align=center] at (5.3,-0.05) {Asia pays more};
   \end{scope}
-\end{tikzpicture}
-\end{center}
+\end{tikzpicture}\par}
 \vfill
 
 \sumhead{What each hedge gained, and how often and badly it lost}
-Both are measured against fixing the destination on the first day.\vspace{4pt}
-\begin{center}
+Compared with fixing the destination on day one. Europe is priced at TTF, its main gas price.\par\vspace{10pt}
+{\centering
 \begin{tikzpicture}[font=\small]
     \begin{scope}[xshift=-0.3cm]
       \node[font=\small\bfseries] at (3.75,2.95) {Average gain, \$ million a cargo};
@@ -108,20 +107,19 @@ Both are measured against fixing the destination on the first day.\vspace{4pt}
   \filldraw[ssmart] (8.95,-1.75) rectangle +(0.33,0.33); \node[right] at (9.299999999999999,-1.58) {Kirk};
   \filldraw[sbach] (10.6,-1.75) rectangle +(0.33,0.33); \node[right] at (10.95,-1.58) {Bachelier};
   \filldraw[spull] (13.0,-1.75) rectangle +(0.33,0.33); \node[right] at (13.35,-1.58) {Pull-back};
-\end{tikzpicture}
-\end{center}
+\end{tikzpicture}\par}
 \vfill
 
-\sumhead{What I found}\vspace{3pt}
-\sumrow{ssimple!75!black}{Other months}{All three smarter hedges made \$0.1m to \$0.2m less per cargo than the simple one, with slightly smaller downside.}
-\vspace{8pt}
-\sumrow{ssmart}{Gas crisis}{All three made more, led by Kirk with \$3.5m extra per cargo. Kirk and Bachelier also had more downside.}
-\vspace{8pt}
-\sumrow{ssmart}{LNG prices}{The chart prices Europe at TTF, its main gas price. Two smaller tests use European LNG prices. On 45 cargoes from May 2023 no smarter hedge beat the simple one. On 12 crisis cargoes Kirk beat it on both, though the gap in downside could be chance.}
+\sumhead{What I found}\vspace{2pt}
+\sumrow{Other months}{All three smarter hedges made \$0.1m to \$0.2m less per cargo than the simple one, with slightly smaller downside.}
+\vspace{10pt}
+\sumrow{Gas crisis}{All three made more, led by Kirk with \$3.5m extra per cargo. Kirk and Bachelier also had more downside.}
+\vspace{10pt}
+\sumrow{LNG prices}{With Europe at LNG prices, no smarter hedge won on 45 cargoes from May 2023. Kirk did on 12 crisis cargoes, but its gap in downside could be chance.}
 \vfill
 
-\textbf{For a trader.} Start with the simple hedge. It earned about the same as no hedge and lost less, mostly in the crisis. I found no reliable sign on day one that a smarter one will pay.\vspace{7pt}
-
-\textbf{Main caution.} The cargoes are hypothetical, the big gain comes from one crisis, and the smaller differences could be chance. The pull-back hedge was added after the other results were known.\par
+\sumrow{For a trader}{Start with the simple hedge. It earned about as much as no hedge and lost less, mostly in the crisis. I found no reliable day-one sign that a smarter one will pay.}
+\vspace{10pt}
+\sumrow{Main caution}{The cargoes are hypothetical, the big gain is from one crisis, and small differences could be chance. I added pull-back after seeing the others.}
 \endgroup
 \clearpage
