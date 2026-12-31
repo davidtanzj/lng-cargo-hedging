@@ -1,0 +1,1 @@
+12 cargoes: rolling intrinsic 0.063, Kirk 0.036, lock 0.245; Kirk less rolling -0.028, without the largest difference +0.001
