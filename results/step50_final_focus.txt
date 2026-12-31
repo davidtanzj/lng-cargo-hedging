@@ -34,12 +34,12 @@ LNG futures without May 2023 (44)
   Kirk               +0.01 / 0.11  ($+0.0m / $0.4m)  worst -0.38 losers 24  less rolling: average +0.01 [-0.06, +0.07], downside +0.01 [-0.03, +0.05]
   Pull-back          -0.01 / 0.20  ($-0.0m / $0.7m)  worst -1.10 losers 26  less rolling: average -0.02 [-0.12, +0.08], downside +0.10 [-0.04, +0.21]
 
-2022 crisis (13)
+2022 crisis (12)
   No hedge           +0.00 / 0.00  ($+0.0m / $0.0m)  worst +0.00 losers 0  less rolling: average -0.00 [-0.01, +0.00], downside +0.00 [+0.00, +0.00]
   Rolling intrinsic  +0.00 / 0.00  ($+0.0m / $0.0m)  worst +0.00 losers 0
-  Bachelier          +1.41 / 0.88  ($+5.2m / $3.2m)  worst -2.37 losers 4  less rolling: average +1.41 [-0.08, +2.81], downside +0.88 [+0.00, +1.35]
-  Kirk               +1.45 / 0.24  ($+5.3m / $0.9m)  worst -0.85 losers 2  less rolling: average +1.44 [+0.67, +2.24], downside +0.24 [+0.00, +0.41]
-  Pull-back          +0.40 / 0.04  ($+1.5m / $0.1m)  worst -0.12 losers 3  less rolling: average +0.40 [+0.10, +0.76], downside +0.04 [+0.01, +0.06]
+  Bachelier          +1.65 / 0.81  ($+6.1m / $3.0m)  worst -2.37 losers 3  less rolling: average +1.65 [+0.29, +3.01], downside +0.81 [+0.00, +1.26]
+  Kirk               +1.52 / 0.25  ($+5.6m / $0.9m)  worst -0.85 losers 2  less rolling: average +1.52 [+0.79, +2.32], downside +0.25 [+0.00, +0.43]
+  Pull-back          +0.43 / 0.04  ($+1.6m / $0.1m)  worst -0.12 losers 2  less rolling: average +0.43 [+0.12, +0.82], downside +0.04 [+0.00, +0.06]
 
 2026 crisis (10)
   No hedge           +0.22 / 0.00  ($+0.8m / $0.0m)  worst +0.00 losers 0  less rolling: average +0.05 [-0.12, +0.24], downside -0.02 [-0.03, +0.00]
@@ -54,7 +54,7 @@ LNG futures without May 2023 (44)
   Bachelier          +0.05 / 0.06  ($+0.2m / $0.2m)  worst -0.19 losers 4  less rolling: average -0.05 [-0.10, +0.00], downside +0.02 [-0.04, +0.09]
   Kirk               -0.00 / 0.14  ($-0.0m / $0.5m)  worst -0.38 losers 6  less rolling: average -0.11 [-0.21, -0.02], downside +0.10 [-0.02, +0.20]
   Pull-back          +0.06 / 0.05  ($+0.2m / $0.2m)  worst -0.14 losers 3  less rolling: average -0.05 [-0.10, +0.00], downside +0.01 [-0.04, +0.07]
-2022 starts 2021-12-15 2022-12-15 ends 2022-03-15 2023-03-15 moved 0
+2022 starts 2021-12-15 2022-11-15 ends 2022-03-15 2023-02-15 moved 0
 2026 starts 2025-12-12 2026-09-15 ends 2026-03-13 2026-12-15 moved 5
 
 ACER, shipping 1.2, told 0 (12)

@@ -6,9 +6,9 @@ from run_step50_final_focus import cargo, C, down
 out = sys.argv[1]; r = pd.DataFrame([cargo(c) for c in C]); c = use("page"); plt.rcParams["font.size"] = 11.5
 K = [("No hedge", "No hedge", "#FFFFFF"), ("Rolling intrinsic", "Rolling\nintrinsic", "#9AA39E"), ("Bachelier", "Bachelier", c["simple"]), ("Kirk", "Kirk", c["smart"]), ("Pull-back", "Pull-back", c["europe"])]
 R, L_, T, B = (9, 0, "left", "center"), (-9, 0, "right", "center"), (0, 9, "center", "bottom"), (0, -9, "center", "top")
-P = [("crisis", "Crisis\n22 cargoes", (0, .8), (-.1, 1.25), [0, .4, .8], [0, .5, 1], {"No hedge": R, "Rolling intrinsic": (9, 3, "left", "bottom"), "Bachelier": T, "Kirk": R, "Pull-back": R}),
-     ("calm", "All other months\n72 cargoes", (0, .2), (0, .16), [0, .1, .2], [0, .05, .1, .15], {"No hedge": T, "Rolling intrinsic": T, "Bachelier": B, "Kirk": (-2, 9, "center", "bottom"), "Pull-back": R}),
-     ("LNG", "45 of the same cargoes\nat LNG prices", (0, .8), (-.12, .06), [0, .4, .8], [-.1, -.05, 0, .05], {"No hedge": T, "Rolling intrinsic": (-8, 9, "left", "bottom"), "Bachelier": T, "Kirk": R, "Pull-back": (-9, -3, "right", "center")})]
+P = [("crisis", "TTF test:\ncrisis (22)", (0, .8), (-.1, 1.25), [0, .4, .8], [0, .5, 1], {"No hedge": R, "Rolling intrinsic": (9, 3, "left", "bottom"), "Bachelier": T, "Kirk": R, "Pull-back": R}),
+     ("calm", "TTF test: all\nother months (72)", (0, .2), (0, .16), [0, .1, .2], [0, .05, .1, .15], {"No hedge": T, "Rolling intrinsic": T, "Bachelier": B, "Kirk": (-2, 9, "center", "bottom"), "Pull-back": R}),
+     ("LNG", "LNG futures\ntest (45)", (0, .8), (-.12, .06), [0, .4, .8], [-.1, -.05, 0, .05], {"No hedge": T, "Rolling intrinsic": (-8, 9, "left", "bottom"), "Bachelier": T, "Kirk": R, "Pull-back": (-9, -3, "right", "center")})]
 f, ax = plt.subplots(1, 3, figsize=(9.6, 3.6)); f.subplots_adjust(wspace=.36); p = ax[2].get_position(); ax[2].set_position([p.x0 + .035, p.y0, p.width, p.height])
 for a, (g, t, xl, yl, xt, yt, L) in zip(ax, P):
     z = r[r.group == g]

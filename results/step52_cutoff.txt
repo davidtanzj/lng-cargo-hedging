@@ -1,0 +1,36 @@
+
+undone 1
+  main: gain above 5 cents from a swing of never; gain at swings {0.25: -0.05, 0.42: -0.03, 0.7: -0.02, 1.18: -0.0, 1.97: 0.01, 3.3: 0.02}
+  Europe at $6: gain above 5 cents from a swing of never; gain at swings {0.25: -0.05, 0.42: -0.03, 0.7: -0.02, 1.18: 0.0, 1.97: 0.01}
+  Europe at $30: gain above 5 cents from a swing of never; gain at swings {0.25: -0.05, 0.42: -0.03, 0.7: -0.02, 1.18: -0.01, 1.97: 0.0, 3.3: 0.0, 5.53: 0.01, 9.26: 0.0}
+  correlation 0.95: gain above 5 cents from a swing of never; gain at swings {0.25: -0.05, 0.42: -0.03, 0.7: -0.01, 1.18: 0.0, 1.97: 0.01, 3.3: 0.02}
+  gap model instead of Kirk: never
+  swing 0.5: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.01, -1: -0.03, -0.5: -0.04, 0: -0.03, 0.5: -0.01, 1: -0.01, 2: -0.0} | at zero: average, downside {'none': (0.2, 0.0), 'kirk': (0.09, 0.01), 'gap': (0.09, 0.01), 'rolling': (0.12, 0.0)}
+  swing 1: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.01, -1: -0.03, -0.5: -0.03, 0: -0.01, 0.5: 0.0, 1: -0.01, 2: -0.0} | at zero: average, downside {'none': (0.4, 0.0), 'kirk': (0.29, 0.0), 'gap': (0.29, 0.0), 'rolling': (0.3, 0.0)}
+  swing 2: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.0, -1: -0.02, -0.5: -0.02, 0: 0.01, 0.5: 0.01, 1: -0.01, 2: -0.0} | at zero: average, downside {'none': (0.8, 0.0), 'kirk': (0.69, 0.0), 'gap': (0.69, 0.0), 'rolling': (0.68, 0.0)}
+  swing 3: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.0, -1: -0.02, -0.5: -0.02, 0: 0.01, 0.5: 0.02, 1: -0.01, 2: -0.0} | at zero: average, downside {'none': (1.19, 0.0), 'kirk': (1.09, 0.01), 'gap': (1.09, 0.0), 'rolling': (1.07, 0.01)}
+  swing 4: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.0, -1: -0.02, -0.5: -0.03, 0: 0.02, 0.5: 0.02, 1: -0.0, 2: -0.0} | at zero: average, downside {'none': (1.59, 0.0), 'kirk': (1.48, 0.03), 'gap': (1.48, 0.01), 'rolling': (1.46, 0.01)}
+
+undone 0.5
+  main: gain above 5 cents from a swing of never; gain at swings {0.25: -0.07, 0.42: -0.06, 0.7: -0.08, 1.18: -0.11, 1.97: -0.18, 3.3: -0.31}
+  Europe at $6: gain above 5 cents from a swing of never; gain at swings {0.25: -0.06, 0.42: -0.06, 0.7: -0.07, 1.18: -0.1, 1.97: -0.16}
+  Europe at $30: gain above 5 cents from a swing of never; gain at swings {0.25: -0.07, 0.42: -0.07, 0.7: -0.08, 1.18: -0.12, 1.97: -0.19, 3.3: -0.33, 5.53: -0.56, 9.26: -0.95}
+  correlation 0.95: gain above 5 cents from a swing of never; gain at swings {0.25: -0.06, 0.42: -0.06, 0.7: -0.07, 1.18: -0.09, 1.97: -0.15, 3.3: -0.26}
+  gap model instead of Kirk: never
+  swing 0.5: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.0, -1: -0.01, -0.5: -0.04, 0: -0.07, 0.5: -0.01, 1: 0.01, 2: 0.0} | at zero: average, downside {'none': (0.11, 0.0), 'kirk': (0.07, 0.01), 'gap': (0.07, 0.01), 'rolling': (0.14, 0.0)}
+  swing 1: Kirk less rolling by distance in swings {-3: 0.0, -2: 0.0, -1: 0.01, -0.5: -0.04, 0: -0.1, 0.5: -0.01, 1: 0.03, 2: 0.0} | at zero: average, downside {'none': (0.21, 0.0), 'kirk': (0.26, 0.0), 'gap': (0.26, 0.01), 'rolling': (0.35, 0.0)}
+  swing 2: Kirk less rolling by distance in swings {-3: 0.0, -2: 0.0, -1: 0.05, -0.5: -0.06, 0: -0.18, 0.5: -0.01, 1: 0.06, 2: 0.0} | at zero: average, downside {'none': (0.43, 0.0), 'kirk': (0.63, 0.01), 'gap': (0.63, 0.01), 'rolling': (0.81, 0.01)}
+  swing 3: Kirk less rolling by distance in swings {-3: -0.0, -2: 0.0, -1: 0.08, -0.5: -0.08, 0: -0.28, 0.5: -0.02, 1: 0.09, 2: 0.0} | at zero: average, downside {'none': (0.64, 0.0), 'kirk': (1.0, 0.02), 'gap': (1.01, 0.01), 'rolling': (1.28, 0.01)}
+  swing 4: Kirk less rolling by distance in swings {-3: -0.0, -2: 0.0, -1: 0.11, -0.5: -0.1, 0: -0.37, 0.5: -0.02, 1: 0.11, 2: 0.0} | at zero: average, downside {'none': (0.84, 0.0), 'kirk': (1.37, 0.05), 'gap': (1.39, 0.01), 'rolling': (1.75, 0.01)}
+
+undone 0.36
+  main: gain above 5 cents from a swing of never; gain at swings {0.25: -0.07, 0.42: -0.08, 0.7: -0.1, 1.18: -0.16, 1.97: -0.28, 3.3: -0.48}
+  Europe at $6: gain above 5 cents from a swing of never; gain at swings {0.25: -0.07, 0.42: -0.07, 0.7: -0.1, 1.18: -0.15, 1.97: -0.25}
+  Europe at $30: gain above 5 cents from a swing of never; gain at swings {0.25: -0.07, 0.42: -0.08, 0.7: -0.11, 1.18: -0.18, 1.97: -0.29, 3.3: -0.51, 5.53: -0.88, 9.26: -1.49}
+  correlation 0.95: gain above 5 cents from a swing of never; gain at swings {0.25: -0.07, 0.42: -0.07, 0.7: -0.09, 1.18: -0.13, 1.97: -0.22, 3.3: -0.4}
+  gap model instead of Kirk: never
+  swing 0.5: Kirk less rolling by distance in swings {-3: -0.0, -2: -0.0, -1: -0.0, -0.5: -0.04, 0: -0.09, 0.5: 0.0, 1: 0.01, 2: 0.0} | at zero: average, downside {'none': (0.09, 0.0), 'kirk': (0.06, 0.01), 'gap': (0.06, 0.01), 'rolling': (0.15, 0.0)}
+  swing 1: Kirk less rolling by distance in swings {-3: 0.0, -2: 0.0, -1: 0.03, -0.5: -0.03, 0: -0.14, 0.5: 0.01, 1: 0.04, 2: 0.0} | at zero: average, downside {'none': (0.17, 0.0), 'kirk': (0.24, 0.01), 'gap': (0.24, 0.01), 'rolling': (0.38, 0.0)}
+  swing 2: Kirk less rolling by distance in swings {-3: 0.0, -2: 0.0, -1: 0.08, -0.5: -0.04, 0: -0.28, 0.5: 0.01, 1: 0.08, 2: 0.0} | at zero: average, downside {'none': (0.35, 0.0), 'kirk': (0.6, 0.01), 'gap': (0.6, 0.01), 'rolling': (0.88, 0.0)}
+  swing 3: Kirk less rolling by distance in swings {-3: -0.0, -2: 0.0, -1: 0.13, -0.5: -0.06, 0: -0.43, 0.5: 0.02, 1: 0.12, 2: 0.0} | at zero: average, downside {'none': (0.51, 0.0), 'kirk': (0.96, 0.02), 'gap': (0.97, 0.01), 'rolling': (1.39, 0.01)}
+  swing 4: Kirk less rolling by distance in swings {-3: -0.0, -2: 0.0, -1: 0.16, -0.5: -0.06, 0: -0.58, 0.5: 0.04, 1: 0.14, 2: 0.0} | at zero: average, downside {'none': (0.68, 0.0), 'kirk': (1.31, 0.07), 'gap': (1.34, 0.01), 'rolling': (1.89, 0.01)}

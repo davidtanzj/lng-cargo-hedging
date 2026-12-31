@@ -44,8 +44,8 @@ def show(lab, z, b):
 if __name__ == "__main__":
     r = pd.DataFrame([cargo(c) for c in C]); T = r[r.group != "LNG"].sort_values("cargo"); L = r[r.group == "LNG"]
     show("other months", r[r.group == "calm"], 6); show("crisis", r[r.group == "crisis"], 6); show("all 94", T, 6); show("LNG futures", L, 3); show("LNG futures without May 2023", L[L.cargo != "2023-05"], 3)
-    show("2022 crisis", T[(T.cargo >= "2022-04") & (T.cargo <= "2023-04")], 3); show("2026 crisis", T[(T.cargo >= "2026-04")], 3); show("2026 at LNG futures", L[L.cargo >= "2026-04"], 3)
-    for a, b_, l in (("2022-04", "2023-04", "2022"), ("2026-04", "2027-01", "2026")): z = T[(T.cargo >= a) & (T.cargo <= b_)]; print(l, "starts", z.start.min(), z.start.max(), "ends", z.end.min(), z.end.max(), "moved", z.moved.sum())
+    show("2022 crisis", T[(T.cargo >= "2022-04") & (T.cargo <= "2023-03")], 3); show("2026 crisis", T[(T.cargo >= "2026-04")], 3); show("2026 at LNG futures", L[L.cargo >= "2026-04"], 3)
+    for a, b_, l in (("2022-04", "2023-03", "2022"), ("2026-04", "2027-01", "2026")): z = T[(T.cargo >= a) & (T.cargo <= b_)]; print(l, "starts", z.start.min(), z.start.max(), "ends", z.end.min(), z.end.max(), "moved", z.moved.sum())
     W = [c for c in C if c[0] == "crisis" and "2022-04" <= c[1] <= "2023-03"]
     for ship in (1.2, 3.62):
         for told in (0, 1): show(f"ACER, shipping {ship}, told {told}", pd.DataFrame([cargo(c, ship, True, told) for c in W]), 3)
