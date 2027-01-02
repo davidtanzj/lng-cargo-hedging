@@ -1,4 +1,4 @@
-# Hedging an LNG Cargo That Can Still Switch: Simple vs Smart on the Europe–Asia Real Option
+# Hedging an Undecided LNG Cargo: Simple vs Smart on the Europe–Asia Real Option
 
 Most US LNG cargoes can go to Europe or, for a higher shipping cost, to Asia. That choice makes them hard to hedge, because the trader doesn't know which price the cargo will earn. This project asks whether a smarter hedge makes more than a simple one, and whether it protects the cargo better.
 
